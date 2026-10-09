@@ -1,4 +1,4 @@
-import { Puzzle, Wrench } from "lucide-react";
+import { Gamepad2, Puzzle, Wrench } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/routing";
@@ -13,6 +13,7 @@ const CHROME_STORE_URL =
 
 export async function SiteHeader() {
   const t = await getTranslations("categories");
+  const tGames = await getTranslations("games");
 
   return (
     <header className="site-header sticky top-0 z-40 w-full">
@@ -50,6 +51,14 @@ export async function SiteHeader() {
             <Puzzle className="h-3.5 w-3.5" />
             <span className="hidden lg:inline">Add to Chrome</span>
           </a>
+          <Link
+            href="/games"
+            aria-label={tGames("title")}
+            className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full border border-primary/30 bg-primary/10 px-2.5 text-xs font-semibold text-primary transition-colors hover:bg-primary/15"
+          >
+            <Gamepad2 className="h-4 w-4" />
+            <span className="hidden sm:inline">{tGames("title")}</span>
+          </Link>
           <LanguageSwitcher />
           <ThemeToggle />
         </div>

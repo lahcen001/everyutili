@@ -9,5 +9,3 @@ export function getGameTools(): ToolConfig[] {
   return games.slice().sort((a, b) => b.priority - a.priority);
 }
 
-/** Games pinned on the home page banner. */
-export const HOME_GAME_SLUGS = ["sudoku", "block-stacker", "minesweeper", "snake-game", "game-2048", "connect-four"] as const;

@@ -10143,10 +10143,7 @@
     "metaTitle": "Jeux en ligne gratuits – Jouez dans votre navigateur, sans téléchargement",
     "metaDescription": "Jouez gratuitement en ligne : Sudoku, Block Stacker, Démineur, Snake, 2048, Puissance 4 et plus. Sans pub, sans inscription, hors ligne sur mobile.",
     "subtitle": "{count} jeux gratuits qui tournent sur votre appareil. Sans inscription ni téléchargement, et disponibles hors ligne une fois installés.",
-    "search": "Rechercher un jeu",
-    "bannerTitle": "Jouer",
-    "bannerBody": "{count} jeux gratuits : casse-têtes, classiques et entraînement cérébral. Sans inscription, hors ligne.",
-    "playNow": "Tous les jeux"
+    "search": "Rechercher un jeu"
   },
   "recentTools": {
     "heading": "Utilisés Récemment",

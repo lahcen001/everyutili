@@ -7,6 +7,8 @@ import { CATEGORIES, type ToolCategory, getToolsByCategory } from "@/config/tool
 import { routing } from "@/i18n/routing";
 import { getLocalizedTool } from "@/lib/tool-content";
 import { buildLanguageAlternates } from "@/lib/alternates";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildCollectionSchema } from "@/lib/schema";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ToolGrid, type ToolGridEntry } from "@/components/tools/ToolGrid";
 
@@ -53,10 +55,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
   setRequestLocale(locale);
 
-  const [tCategories, tCommon, tGroups] = await Promise.all([
+  const [tCategories, tCommon, tGroups, tCrumbs] = await Promise.all([
     getTranslations({ locale, namespace: "categories" }),
     getTranslations({ locale, namespace: "common" }),
     getTranslations({ locale, namespace: "toolGroups" }),
+    getTranslations({ locale, namespace: "breadcrumbs" }),
   ]);
   const groupLabels =
     category === "focus-study"
@@ -82,8 +85,20 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     group: tool.group,
   }));
 
+  const jsonLd = buildCollectionSchema(
+    locale,
+    `/tools/${category}`,
+    label,
+    description,
+    tCrumbs("home"),
+    toolConfigs.map((tool) => ({ name: tool.name, path: `/tools/${tool.category}/${tool.slug}` }))
+  );
+
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
+      {jsonLd.map((data, i) => (
+        <JsonLd key={i} data={data} />
+      ))}
       <Breadcrumbs items={[{ label }]} />
       <h1 className="mt-4 text-3xl font-extrabold tracking-tight">{label}</h1>
       <p className="mt-2 max-w-2xl text-muted-foreground">{description}</p>

@@ -1,4 +1,5 @@
 import type { ToolConfig } from "@/config/tools";
+import { isGameTool } from "@/lib/games";
 import type { LocalizedToolContent } from "@/lib/tool-content";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://everyutili.com";
@@ -22,7 +23,7 @@ export function buildWebApplicationSchema(
     name: tool.name,
     url: `${SITE_URL}/${locale}/tools/${tool.category}/${tool.slug}`,
     inLanguage: locale,
-    applicationCategory: "UtilitiesApplication",
+    applicationCategory: isGameTool(tool.slug) ? "GameApplication" : "UtilitiesApplication",
     operatingSystem: "All",
     offers: {
       "@type": "Offer",
@@ -94,4 +95,56 @@ export function buildBreadcrumbSchema(
       },
     ],
   };
+}
+
+/** The site itself, shown once on each home page. */
+export function buildWebSiteSchema(locale: string, description: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "EveryUtili",
+    url: `${SITE_URL}/${locale}`,
+    inLanguage: locale,
+    description,
+  };
+}
+
+/** A list page (a category or the games page): the page, the tools on it, and where it sits in the site. */
+export function buildCollectionSchema(
+  locale: string,
+  path: string,
+  name: string,
+  description: string,
+  homeLabel: string,
+  items: { name: string; path: string }[]
+) {
+  const url = `${SITE_URL}/${locale}${path}`;
+  const page = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name,
+    description,
+    url,
+    inLanguage: locale,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: items.length,
+      itemListElement: items.map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: item.name,
+        url: `${SITE_URL}/${locale}${item.path}`,
+      })),
+    },
+  };
+  const crumbs = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    inLanguage: locale,
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: homeLabel, item: `${SITE_URL}/${locale}` },
+      { "@type": "ListItem", position: 2, name, item: url },
+    ],
+  };
+  return [page, crumbs] as const;
 }

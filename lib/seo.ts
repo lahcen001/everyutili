@@ -10,6 +10,9 @@ import {
   buildBreadcrumbSchema,
 } from "@/lib/schema";
 
+/** " | EveryUtili" */
+const BRAND_SUFFIX_LENGTH = 13;
+
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://everyutili.com";
 
 /**
@@ -47,7 +50,8 @@ export function generateToolMetadata(
   const pathForLocale = (l: string) => `/${l}/tools/${tool.category}/${tool.slug}`;
 
   return {
-    title: content.seoTitle,
+    // Search results cut titles at about 60 characters: when the brand suffix would push it past that, leave the suffix off.
+    title: content.seoTitle.length + BRAND_SUFFIX_LENGTH > 60 ? { absolute: content.seoTitle } : content.seoTitle,
     description: content.metaDescription,
     keywords: content.keywords,
     alternates: {

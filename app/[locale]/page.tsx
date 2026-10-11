@@ -10,6 +10,8 @@ import { routing } from "@/i18n/routing";
 import { getLocalizedTool } from "@/lib/tool-content";
 import { buildLanguageAlternates } from "@/lib/alternates";
 import { Link } from "@/i18n/routing";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildWebSiteSchema } from "@/lib/schema";
 import { HeroSection } from "@/components/home/HeroSection";
 import { RecentToolsShelf } from "@/components/home/RecentToolsShelf";
 import { CategoryToolSection } from "@/components/home/CategoryToolSection";
@@ -80,6 +82,7 @@ export default async function Home({ params }: HomeProps) {
 
   return (
     <div>
+      <JsonLd data={buildWebSiteSchema(locale, tSite("metaDescription"))} />
       <HeroSection
         tagline={tSite("tagline")}
         description={tSite("heroDescription")}

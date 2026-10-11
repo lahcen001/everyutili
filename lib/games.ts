@@ -9,3 +9,7 @@ export function getGameTools(): ToolConfig[] {
   return games.slice().sort((a, b) => b.priority - a.priority);
 }
 
+
+export function isGameTool(slug: string): boolean {
+  return getGameTools().some((t) => t.slug === slug);
+}

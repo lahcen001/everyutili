@@ -478,3 +478,10 @@ html[data-lite="true"] *::after {
 html[data-lite="true"] [class*="animate-"]:not([class*="animate-spin"]):not([class*="animate-pulse"]) {
   animation: none !important;
 }
+
+/* Buy Me a Coffee floating button: keep it above the mobile bottom nav */
+@media (max-width: 767px) {
+  #bmc-wbtn {
+    bottom: calc(80px + env(safe-area-inset-bottom)) !important;
+  }
+}

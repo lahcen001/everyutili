@@ -484,7 +484,7 @@
         },
         {
           "question": "¿Por qué mi navegador muestra una vista previa en blanco para los archivos HEIC antes de convertirlos?",
-          "answer": "La mayoría de los navegadores de escritorio no pueden renderizar de forma nativa imágenes HEIC en una etiqueta `<img>`, así que es posible que veas una miniatura en blanco o rota hasta que el archivo se convierta realmente."
+          "answer": "La mayoría de los navegadores de escritorio no pueden renderizar de forma nativa imágenes HEIC en una etiqueta `'<img>'`, así que es posible que veas una miniatura en blanco o rota hasta que el archivo se convierta realmente."
         }
       ],
       "comparisonTable": {
@@ -1498,7 +1498,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Codificador y Decodificador de Imágenes Base64 – Herramienta Online Gratis",
-      "metaDescription": "Convierte imágenes a Base64 como URI de datos, cadena sin formato, etiqueta <img>, CSS o Markdown, y decodifica Base64 de nuevo a imagen con el tipo de archivo correcto. Gratis y privado.",
+      "metaDescription": "Convierte imágenes a Base64 como URI de datos, cadena sin formato, etiqueta '<img>', CSS o Markdown, y decodifica Base64 de nuevo a imagen con el tipo de archivo correcto. Gratis y privado.",
       "h1": "Codificador de Imágenes Base64",
       "subheading": "Convierte imágenes en URI de datos Base64 y fragmentos listos para pegar, o decodifica Base64 de nuevo a imagen, todo en tu navegador.",
       "keywords": [
@@ -1558,8 +1558,8 @@
           "answer": "Incrustarla evita una solicitud de red aparte, lo que resulta útil para iconos pequeños en CSS/HTML o imágenes integradas en correos, aunque aumenta el tamaño del archivo que las contiene."
         },
         {
-          "question": "¿Puede darme una etiqueta <img> o CSS?",
-          "answer": "Sí. Elige Etiqueta <img>, Fondo CSS o Markdown para copiar un fragmento listo para pegar que ya incluye el URI de datos y, en el caso de <img>, el ancho y el alto de la imagen."
+          "question": "¿Puede darme una etiqueta '<img>' o CSS?",
+          "answer": "Sí. Elige Etiqueta '<img>', Fondo CSS o Markdown para copiar un fragmento listo para pegar que ya incluye el URI de datos y, en el caso de '<img>', el ancho y el alto de la imagen."
         }
       ]
     },

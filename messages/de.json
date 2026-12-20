@@ -484,7 +484,7 @@
         },
         {
           "question": "Warum zeigt mein Browser vor der Konvertierung eine leere Vorschau für HEIC-Dateien?",
-          "answer": "Die meisten Desktop-Browser können HEIC-Bilder nicht nativ in einem `<img>`-Tag darstellen, sodass Sie bis zur eigentlichen Konvertierung möglicherweise eine leere oder fehlerhafte Miniaturansicht sehen."
+          "answer": "Die meisten Desktop-Browser können HEIC-Bilder nicht nativ in einem `'<img>'`-Tag darstellen, sodass Sie bis zur eigentlichen Konvertierung möglicherweise eine leere oder fehlerhafte Miniaturansicht sehen."
         }
       ],
       "comparisonTable": {
@@ -1498,7 +1498,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Base64-Bild-Encoder & -Decoder – Kostenloses Online-Tool",
-      "metaDescription": "Wandle Bilder in Base64 als Data-URI, Rohstring, <img>-Tag, CSS oder Markdown um und dekodiere Base64 mit dem richtigen Dateityp zurück in ein Bild. Kostenlos und privat.",
+      "metaDescription": "Wandle Bilder in Base64 als Data-URI, Rohstring, '<img>'-Tag, CSS oder Markdown um und dekodiere Base64 mit dem richtigen Dateityp zurück in ein Bild. Kostenlos und privat.",
       "h1": "Base64-Bild-Encoder",
       "subheading": "Verwandle Bilder in Base64-Data-URIs und einfügefertige Snippets oder dekodiere Base64 zurück in ein Bild – komplett in deinem Browser.",
       "keywords": [
@@ -1558,8 +1558,8 @@
           "answer": "Das Einbetten vermeidet eine separate Netzwerkanfrage, was bei kleinen Icons in CSS/HTML oder Inline-Bildern in E-Mails nützlich ist, erhöht aber die Größe der enthaltenden Datei."
         },
         {
-          "question": "Kann ich damit einen <img>-Tag oder CSS erhalten?",
-          "answer": "Ja. Wähle <img>-Tag, CSS-Hintergrund oder Markdown, um ein einfügefertiges Snippet zu kopieren, das bereits die Data-URI und – bei <img> – Breite und Höhe des Bildes enthält."
+          "question": "Kann ich damit einen '<img>'-Tag oder CSS erhalten?",
+          "answer": "Ja. Wähle '<img>'-Tag, CSS-Hintergrund oder Markdown, um ein einfügefertiges Snippet zu kopieren, das bereits die Data-URI und – bei '<img>' – Breite und Höhe des Bildes enthält."
         }
       ]
     },

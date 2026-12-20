@@ -484,7 +484,7 @@
         },
         {
           "question": "Porque é que o meu navegador mostra uma pré-visualização em branco para ficheiros HEIC antes de converter?",
-          "answer": "A maioria dos navegadores de computador não consegue renderizar nativamente imagens HEIC numa tag `<img>`, por isso pode ver uma miniatura em branco ou quebrada até o ficheiro ser efetivamente convertido."
+          "answer": "A maioria dos navegadores de computador não consegue renderizar nativamente imagens HEIC numa tag `'<img>'`, por isso pode ver uma miniatura em branco ou quebrada até o ficheiro ser efetivamente convertido."
         }
       ],
       "comparisonTable": {
@@ -1498,7 +1498,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Codificador e Decodificador de Imagem Base64 – Ferramenta Online Grátis",
-      "metaDescription": "Converta imagens em Base64 como data URI, string bruta, tag <img>, CSS ou Markdown, e decodifique Base64 de volta para uma imagem com o tipo de arquivo correto. Grátis e privado.",
+      "metaDescription": "Converta imagens em Base64 como data URI, string bruta, tag '<img>', CSS ou Markdown, e decodifique Base64 de volta para uma imagem com o tipo de arquivo correto. Grátis e privado.",
       "h1": "Codificador de Imagem Base64",
       "subheading": "Transforme imagens em data URIs Base64 e trechos prontos para colar, ou decodifique Base64 de volta para uma imagem — inteiramente no seu navegador.",
       "keywords": [
@@ -1558,8 +1558,8 @@
           "answer": "A incorporação evita uma requisição de rede separada, o que é útil para ícones pequenos em CSS/HTML ou imagens embutidas em e-mails, embora aumente o tamanho do arquivo que a contém."
         },
         {
-          "question": "Ele pode me dar uma tag <img> ou CSS?",
-          "answer": "Sim. Escolha tag <img>, fundo CSS ou Markdown para copiar um trecho pronto para colar que já inclui a data URI e, no caso do <img>, a largura e a altura da imagem."
+          "question": "Ele pode me dar uma tag '<img>' ou CSS?",
+          "answer": "Sim. Escolha tag '<img>', fundo CSS ou Markdown para copiar um trecho pronto para colar que já inclui a data URI e, no caso do '<img>', a largura e a altura da imagem."
         }
       ]
     },

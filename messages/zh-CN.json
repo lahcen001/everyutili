@@ -484,7 +484,7 @@
         },
         {
           "question": "为什么转换前浏览器对 HEIC 文件显示的预览是空白的？",
-          "answer": "大多数桌面浏览器无法原生在 `<img>` 标签中渲染 HEIC 图片，因此在文件真正完成转换之前，你可能会看到空白或损坏的缩略图。"
+          "answer": "大多数桌面浏览器无法原生在 `'<img>'` 标签中渲染 HEIC 图片，因此在文件真正完成转换之前，你可能会看到空白或损坏的缩略图。"
         }
       ],
       "comparisonTable": {
@@ -1498,7 +1498,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Base64 图片编码解码器 – 免费在线工具",
-      "metaDescription": "将图片转换为 Base64,可输出为 data URI、原始字符串、<img> 标签、CSS 或 Markdown,并将 Base64 解码还原为具有正确文件类型的图片。免费且注重隐私。",
+      "metaDescription": "将图片转换为 Base64,可输出为 data URI、原始字符串、'<img>' 标签、CSS 或 Markdown,并将 Base64 解码还原为具有正确文件类型的图片。免费且注重隐私。",
       "h1": "Base64 图片编码器",
       "subheading": "将图片转换为 Base64 data URI 和可直接粘贴的代码片段,或将 Base64 解码还原为图片 — 全程在浏览器中完成。",
       "keywords": [
@@ -1558,8 +1558,8 @@
           "answer": "嵌入可以避免单独的网络请求,这对 CSS/HTML 中的小图标或邮件内嵌图片很有用,不过会增加所属文件的大小。"
         },
         {
-          "question": "可以直接给我 <img> 标签或 CSS 吗?",
-          "answer": "可以。选择 <img> 标签、CSS 背景或 Markdown,即可复制现成的代码片段,其中已包含 data URI;对于 <img>,还包含图片的宽度和高度。"
+          "question": "可以直接给我 '<img>' 标签或 CSS 吗?",
+          "answer": "可以。选择 '<img>' 标签、CSS 背景或 Markdown,即可复制现成的代码片段,其中已包含 data URI;对于 '<img>',还包含图片的宽度和高度。"
         }
       ]
     },

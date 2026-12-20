@@ -484,7 +484,7 @@
         },
         {
           "question": "Mengapa browser saya menampilkan pratinjau kosong untuk file HEIC sebelum dikonversi?",
-          "answer": "Sebagian besar browser desktop tidak dapat merender gambar HEIC secara native dalam tag `<img>`, sehingga Anda mungkin melihat thumbnail kosong atau rusak hingga file benar-benar dikonversi."
+          "answer": "Sebagian besar browser desktop tidak dapat merender gambar HEIC secara native dalam tag `'<img>'`, sehingga Anda mungkin melihat thumbnail kosong atau rusak hingga file benar-benar dikonversi."
         }
       ],
       "comparisonTable": {
@@ -1498,7 +1498,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Encoder & Decoder Gambar Base64 – Alat Online Gratis",
-      "metaDescription": "Ubah gambar menjadi Base64 sebagai data URI, string mentah, tag <img>, CSS, atau Markdown, dan dekode Base64 kembali menjadi gambar dengan jenis file yang benar. Gratis dan privat.",
+      "metaDescription": "Ubah gambar menjadi Base64 sebagai data URI, string mentah, tag '<img>', CSS, atau Markdown, dan dekode Base64 kembali menjadi gambar dengan jenis file yang benar. Gratis dan privat.",
       "h1": "Encoder Gambar Base64",
       "subheading": "Ubah gambar menjadi data URI Base64 dan cuplikan siap tempel, atau dekode Base64 kembali menjadi gambar — sepenuhnya di browser Anda.",
       "keywords": [
@@ -1558,8 +1558,8 @@
           "answer": "Penyematan menghindari permintaan jaringan terpisah, yang berguna untuk ikon kecil di CSS/HTML atau gambar email inline, meskipun menambah ukuran file yang memuatnya."
         },
         {
-          "question": "Bisakah alat ini memberi saya tag <img> atau CSS?",
-          "answer": "Ya. Pilih tag <img>, latar CSS, atau Markdown untuk menyalin cuplikan siap tempel yang sudah menyertakan data URI dan, untuk <img>, lebar dan tinggi gambar."
+          "question": "Bisakah alat ini memberi saya tag '<img>' atau CSS?",
+          "answer": "Ya. Pilih tag '<img>', latar CSS, atau Markdown untuk menyalin cuplikan siap tempel yang sudah menyertakan data URI dan, untuk '<img>', lebar dan tinggi gambar."
         }
       ]
     },

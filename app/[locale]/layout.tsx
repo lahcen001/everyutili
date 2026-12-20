@@ -24,6 +24,7 @@ import "../globals.css";
 import { routing, isRtlLocale, type Locale } from "@/i18n/routing";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { BuyMeCoffee } from "@/components/layout/BuyMeCoffee";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { AmbientBackground } from "@/components/ui/AmbientBackground";
 
@@ -221,28 +222,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
             <BottomNav />
           </ThemeProvider>
         </NextIntlClientProvider>
-        {/*
-          Buy Me a Coffee floating button (bottom-right). The widget only builds itself on
-          DOMContentLoaded/load, which has already fired when next/script injects it, so we
-          re-dispatch those events once it loads.
-        */}
-        <Script
-          id="bmc-widget"
-          src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js"
-          strategy="afterInteractive"
-          data-name="bmc-button"
-          data-slug="lahcen1"
-          data-color="#BD5FFF"
-          data-emoji="☕"
-          data-font="Cookie"
-          data-text="Buy me a coffee"
-          data-outline-color="#000000"
-          data-font-color="#ffffff"
-          data-coffee-color="#FFDD00"
-          onLoad={() => {
-            window.dispatchEvent(new Event("DOMContentLoaded"));
-          }}
-        />
+        <BuyMeCoffee />
       </body>
     </html>
   );

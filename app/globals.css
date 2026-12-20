@@ -479,9 +479,15 @@ html[data-lite="true"] [class*="animate-"]:not([class*="animate-spin"]):not([cla
   animation: none !important;
 }
 
-/* Buy Me a Coffee floating button: keep it above the mobile bottom nav */
+/* Buy Me a Coffee floating button: bottom-right, above the mobile bottom nav */
+.bmc-floating {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 45;
+}
 @media (max-width: 767px) {
-  #bmc-wbtn {
-    bottom: calc(80px + env(safe-area-inset-bottom)) !important;
+  .bmc-floating {
+    bottom: calc(80px + env(safe-area-inset-bottom));
   }
 }

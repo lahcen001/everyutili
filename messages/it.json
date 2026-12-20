@@ -484,7 +484,7 @@
         },
         {
           "question": "Perché il mio browser mostra un'anteprima vuota per i file HEIC prima della conversione?",
-          "answer": "La maggior parte dei browser desktop non riesce a visualizzare nativamente le immagini HEIC in un tag `<img>`, quindi potresti vedere una miniatura vuota o non funzionante finché il file non viene effettivamente convertito."
+          "answer": "La maggior parte dei browser desktop non riesce a visualizzare nativamente le immagini HEIC in un tag `'<img>'`, quindi potresti vedere una miniatura vuota o non funzionante finché il file non viene effettivamente convertito."
         }
       ],
       "comparisonTable": {
@@ -1498,7 +1498,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Codifica e Decodifica Immagini in Base64 – Strumento Online Gratuito",
-      "metaDescription": "Converti le immagini in Base64 come data URI, stringa grezza, tag <img>, CSS o Markdown, e decodifica il Base64 in un'immagine con il tipo di file corretto. Gratuito e privato.",
+      "metaDescription": "Converti le immagini in Base64 come data URI, stringa grezza, tag '<img>', CSS o Markdown, e decodifica il Base64 in un'immagine con il tipo di file corretto. Gratuito e privato.",
       "h1": "Codificatore di Immagini Base64",
       "subheading": "Trasforma le immagini in data URI Base64 e snippet pronti da incollare, oppure decodifica il Base64 in un'immagine, tutto nel tuo browser.",
       "keywords": [
@@ -1558,8 +1558,8 @@
           "answer": "L'incorporamento evita una richiesta di rete separata, utile per piccole icone in CSS/HTML o per immagini inline nelle email, anche se aumenta le dimensioni del file che le contiene."
         },
         {
-          "question": "Può darmi un tag <img> o del CSS?",
-          "answer": "Sì. Scegli tag <img>, sfondo CSS o Markdown per copiare uno snippet pronto da incollare che include già il data URI e, per <img>, la larghezza e l'altezza dell'immagine."
+          "question": "Può darmi un tag '<img>' o del CSS?",
+          "answer": "Sì. Scegli tag '<img>', sfondo CSS o Markdown per copiare uno snippet pronto da incollare che include già il data URI e, per '<img>', la larghezza e l'altezza dell'immagine."
         }
       ]
     },

@@ -484,7 +484,7 @@
         },
         {
           "question": "Pourquoi mon navigateur affiche-t-il un aperçu vide pour les fichiers HEIC avant la conversion ?",
-          "answer": "La plupart des navigateurs de bureau ne peuvent pas afficher nativement les images HEIC dans une balise `<img>`, vous pouvez donc voir une vignette vide ou cassée jusqu'à ce que le fichier soit réellement converti."
+          "answer": "La plupart des navigateurs de bureau ne peuvent pas afficher nativement les images HEIC dans une balise `'<img>'`, vous pouvez donc voir une vignette vide ou cassée jusqu'à ce que le fichier soit réellement converti."
         }
       ],
       "comparisonTable": {
@@ -1498,7 +1498,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Encodeur et décodeur d'images Base64 – Outil en ligne gratuit",
-      "metaDescription": "Convertissez des images en Base64 sous forme d'URI de données, de chaîne brute, de balise <img>, de CSS ou de Markdown, et décodez du Base64 en image avec le bon type de fichier. Gratuit et privé.",
+      "metaDescription": "Convertissez des images en Base64 sous forme d'URI de données, de chaîne brute, de balise '<img>', de CSS ou de Markdown, et décodez du Base64 en image avec le bon type de fichier. Gratuit et privé.",
       "h1": "Encodeur d'images Base64",
       "subheading": "Transformez des images en URI de données Base64 et en extraits prêts à coller, ou décodez du Base64 en image — entièrement dans votre navigateur.",
       "keywords": [
@@ -1558,8 +1558,8 @@
           "answer": "L'intégration évite une requête réseau distincte, ce qui est utile pour de petites icônes dans du CSS/HTML ou des images intégrées à un e-mail, même si cela augmente la taille du fichier qui les contient."
         },
         {
-          "question": "Peut-il me fournir une balise <img> ou du CSS ?",
-          "answer": "Oui. Choisissez balise <img>, arrière-plan CSS ou Markdown pour copier un extrait prêt à coller qui inclut déjà l'URI de données et, pour <img>, la largeur et la hauteur de l'image."
+          "question": "Peut-il me fournir une balise '<img>' ou du CSS ?",
+          "answer": "Oui. Choisissez balise '<img>', arrière-plan CSS ou Markdown pour copier un extrait prêt à coller qui inclut déjà l'URI de données et, pour '<img>', la largeur et la hauteur de l'image."
         }
       ]
     },

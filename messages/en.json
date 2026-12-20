@@ -486,7 +486,7 @@
         },
         {
           "question": "Why does my browser show a blank preview for HEIC files before converting?",
-          "answer": "Most desktop browsers can't natively render HEIC images in an `<img>` tag, so you may see a blank or broken thumbnail until the file is actually converted."
+          "answer": "Most desktop browsers can't natively render HEIC images in an `'<img>'` tag, so you may see a blank or broken thumbnail until the file is actually converted."
         }
       ],
       "comparisonTable": {
@@ -1501,7 +1501,7 @@
     },
     "base64-image-encoder": {
       "seoTitle": "Base64 Image Encoder & Decoder – Free Online Tool",
-      "metaDescription": "Convert images to Base64 as a data URI, raw string, <img> tag, CSS or Markdown, and decode Base64 back to an image with the correct file type. Free and private.",
+      "metaDescription": "Convert images to Base64 as a data URI, raw string, '<img>' tag, CSS or Markdown, and decode Base64 back to an image with the correct file type. Free and private.",
       "h1": "Base64 Image Encoder",
       "subheading": "Turn images into Base64 data URIs and ready-to-paste snippets, or decode Base64 back to an image — entirely in your browser.",
       "keywords": [
@@ -1561,8 +1561,8 @@
           "answer": "Embedding avoids a separate network request, which is useful for small icons in CSS/HTML or inline email images, though it increases the size of the containing file."
         },
         {
-          "question": "Can it give me an <img> tag or CSS?",
-          "answer": "Yes. Choose <img> tag, CSS background or Markdown to copy a ready-to-paste snippet that already includes the data URI and, for <img>, the image's width and height."
+          "question": "Can it give me an '<img>' tag or CSS?",
+          "answer": "Yes. Choose '<img>' tag, CSS background or Markdown to copy a ready-to-paste snippet that already includes the data URI and, for '<img>', the image's width and height."
         }
       ]
     },

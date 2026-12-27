@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { CATEGORIES, type ToolCategory, getToolsByCategory } from "@/config/tools";
 import { routing } from "@/i18n/routing";
+import { toolLabel } from "@/lib/toolLabel";
 import { getLocalizedTool } from "@/lib/tool-content";
 import { buildLanguageAlternates } from "@/lib/alternates";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -40,7 +41,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
   const pathForLocale = (l: string) => `/${l}/tools/${category}`;
 
   return {
-    title: `${t(`${category}.label`)} – Free Online Tools`,
+    title: t(`${category}.metaTitle`),
     description: t(`${category}.description`),
     alternates: {
       canonical: url,
@@ -78,7 +79,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     slug: tool.slug,
     category: tool.category,
     name: tool.name,
-    shortName: tool.shortName,
+    shortName: toolLabel(tool, locale, localizedContents[i].h1),
     subheading: localizedContents[i].subheading,
     keywords: localizedContents[i].keywords,
     featured: tool.featured,
@@ -91,7 +92,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     label,
     description,
     tCrumbs("home"),
-    toolConfigs.map((tool) => ({ name: tool.name, path: `/tools/${tool.category}/${tool.slug}` }))
+    toolConfigs.map((tool, i) => ({ name: localizedContents[i].h1, path: `/tools/${tool.category}/${tool.slug}` }))
   );
 
   return (

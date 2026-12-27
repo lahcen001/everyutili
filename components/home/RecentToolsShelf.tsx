@@ -10,6 +10,7 @@ import { getToolBySlug } from "@/config/tools";
 import { useRecentToolsStore } from "@/lib/stores/useRecentToolsStore";
 import { formatRelativeTime } from "@/lib/formatRelativeTime";
 import { useHasMounted } from "@/hooks/useHasMounted";
+import { useToolLabel } from "@/hooks/useToolLabel";
 
 const container = {
   hidden: {},
@@ -32,6 +33,7 @@ const item = {
  */
 export function RecentToolsShelf() {
   const t = useTranslations("recentTools");
+  const label = useToolLabel();
   const tTime = useTranslations("time");
   const recentTools = useRecentToolsStore((s) => s.recentTools);
   const removeTool = useRecentToolsStore((s) => s.removeTool);
@@ -82,7 +84,7 @@ export function RecentToolsShelf() {
                   <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
                     {Icon && <Icon className="h-4 w-4" />}
                   </span>
-                  <p className="mt-2 truncate text-sm font-medium">{tool.name}</p>
+                  <p className="mt-2 truncate text-sm font-medium">{label(tool.slug)}</p>
                   <p className="mt-0.5 text-xs text-muted-foreground">
                     {formatRelativeTime(tool.lastVisited, (key, values) => tTime(key, values))}
                   </p>

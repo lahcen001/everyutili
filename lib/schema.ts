@@ -20,7 +20,7 @@ export function buildWebApplicationSchema(
   return {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: tool.name,
+    name: content.h1,
     url: `${SITE_URL}/${locale}/tools/${tool.category}/${tool.slug}`,
     inLanguage: locale,
     applicationCategory: isGameTool(tool.slug) ? "GameApplication" : "UtilitiesApplication",
@@ -42,7 +42,7 @@ export function buildHowToSchema(
   return {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: `How to use the ${tool.name}`,
+    name: content.h1,
     inLanguage: locale,
     step: content.howTo.map((step, index) => ({
       "@type": "HowToStep",
@@ -73,7 +73,8 @@ export function buildBreadcrumbSchema(
   tool: ToolConfig,
   locale: string,
   categoryLabel: string,
-  homeLabel: string
+  homeLabel: string,
+  toolName: string = tool.name
 ) {
   return {
     "@context": "https://schema.org",
@@ -90,7 +91,7 @@ export function buildBreadcrumbSchema(
       {
         "@type": "ListItem",
         position: 3,
-        name: tool.name,
+        name: toolName,
         item: `${SITE_URL}/${locale}/tools/${tool.category}/${tool.slug}`,
       },
     ],

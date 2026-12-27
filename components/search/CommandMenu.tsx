@@ -137,7 +137,7 @@ export function CommandMenu() {
                   return (
                     <Command.Item
                       key={tool.slug}
-                      value={`${tool.name} ${tool.shortName} ${keywords}`}
+                      value={`${tool.name} ${toolMessages?.shortName ?? tool.shortName} ${keywords}`}
                       onSelect={() => runCommand(`/tools/${tool.category}/${tool.slug}`)}
                       className="flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 text-sm data-[selected=true]:bg-primary/10 data-[selected=true]:text-primary"
                     >

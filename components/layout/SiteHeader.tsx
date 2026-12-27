@@ -1,4 +1,4 @@
-import { Gamepad2, Puzzle, Wrench } from "lucide-react";
+import { Coffee, Gamepad2, Puzzle, Wrench } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/routing";
@@ -8,6 +8,7 @@ import { LanguageSwitcher } from "@/components/navigation/LanguageSwitcher";
 import { CommandMenu } from "@/components/search/CommandMenu";
 import { CATEGORIES } from "@/config/tools";
 
+const COFFEE_URL = "https://buymeacoffee.com/lahcen1";
 const CHROME_STORE_URL =
   "https://chromewebstore.google.com/detail/plidfaahplllkmlhnnnbmkokkocfcgpc";
 
@@ -59,6 +60,16 @@ export async function SiteHeader() {
             <Gamepad2 className="h-4 w-4" />
             <span className="hidden sm:inline">{tGames("title")}</span>
           </Link>
+          <a
+            href={COFFEE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buy me a coffee"
+            title="Buy me a coffee"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-primary/30 bg-primary/10 text-primary transition-colors hover:bg-primary/15"
+          >
+            <Coffee className="h-4 w-4" />
+          </a>
           <LanguageSwitcher />
           <ThemeToggle />
         </div>

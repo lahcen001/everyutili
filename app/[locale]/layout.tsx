@@ -18,13 +18,14 @@ import {
   Noto_Sans_SC,
 } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+
+import { clientMessages } from "@/lib/clientMessages";
 import "../globals.css";
 
 import { routing, isRtlLocale, type Locale } from "@/i18n/routing";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { SiteHeader } from "@/components/layout/SiteHeader";
-import { BuyMeCoffee } from "@/components/layout/BuyMeCoffee";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { AmbientBackground } from "@/components/ui/AmbientBackground";
 
@@ -129,7 +130,6 @@ export async function generateMetadata({
     applicationName: "EveryUtili",
     icons: { apple: "/icons/apple-touch-icon.png" },
     appleWebApp: { capable: true, title: "EveryUtili", statusBarStyle: "default" },
-    keywords: ["online tools", "file converter", "pdf tools", "developer tools", "calculators"],
     openGraph: {
       type: "website",
       siteName: "EveryUtili",
@@ -210,7 +210,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       <body className="min-h-full flex flex-col bg-background text-foreground font-sans">
         <AmbientBackground />
         <HistoryCleanup />
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={clientMessages(await getMessages({ locale }), locale)}>
           <ThemeProvider>
             <ReminderNotifier />
             <AppRuntime />
@@ -222,7 +222,6 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
             <BottomNav />
           </ThemeProvider>
         </NextIntlClientProvider>
-        <BuyMeCoffee />
       </body>
     </html>
   );

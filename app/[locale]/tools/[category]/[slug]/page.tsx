@@ -8,6 +8,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { TOOLS, getToolBySlug, getRelatedTools } from "@/config/tools";
 import { TOOL_COMPONENT_LOADERS } from "@/config/tool-components";
 import { routing } from "@/i18n/routing";
+import { toolLabel } from "@/lib/toolLabel";
 import { getLocalizedTool } from "@/lib/tool-content";
 import { generateToolMetadata, generateToolJsonLd } from "@/lib/seo";
 import { ToolLayout } from "@/components/tool-shell/ToolLayout";
@@ -93,7 +94,7 @@ export default async function ToolPage({ params }: ToolPageProps) {
     slug: related.slug,
     category: related.category,
     icon: related.icon,
-    shortName: related.shortName,
+    shortName: toolLabel(related, locale, relatedContents[i].h1),
     subheading: relatedContents[i].subheading,
   }));
 
@@ -110,7 +111,7 @@ export default async function ToolPage({ params }: ToolPageProps) {
         subheading={content.subheading}
         breadcrumbs={[
           { label: categoryLabel, href: `/tools/${tool.category}` },
-          { label: tool.name },
+          { label: content.h1 },
         ]}
         aboveTool={<QuickAnswer locale={locale} answer={content.quickAnswer} />}
         wide={tool.layout === "workspace"}

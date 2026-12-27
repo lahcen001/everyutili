@@ -5,6 +5,7 @@ import { ArrowUpRight, Send } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { getToolBySlug } from "@/config/tools";
+import { useToolLabel } from "@/hooks/useToolLabel";
 import { useRouter } from "@/i18n/routing";
 import { stashHandoff } from "@/lib/storage/toolPipelineDb";
 import { mediaTypeForBlob, pipelineSlugsFor } from "@/lib/pipelineTools";
@@ -25,6 +26,7 @@ interface SendToMenuProps {
  */
 export function SendToMenu({ fromSlug, blob, fileName }: SendToMenuProps) {
   const t = useTranslations("toolHistory");
+  const label = useToolLabel();
   const router = useRouter();
   const [open, setOpen] = React.useState(false);
   const containerRef = React.useRef<HTMLDivElement>(null);
@@ -83,7 +85,7 @@ export function SendToMenu({ fromSlug, blob, fileName }: SendToMenuProps) {
                     className="flex w-full items-center gap-2.5 px-3 py-2 text-left text-sm transition-colors hover:bg-muted"
                   >
                     <Icon className="h-4 w-4 shrink-0 text-primary" />
-                    <span className="min-w-0 flex-1 truncate">{tool.shortName}</span>
+                    <span className="min-w-0 flex-1 truncate">{label(tool.slug)}</span>
                     <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
                   </button>
                 </li>

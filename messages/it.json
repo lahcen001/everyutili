@@ -1,23 +1,23 @@
 {
   "site": {
     "name": "EveryUtili",
-    "tagline": "Strumenti gratuiti che rispettano la tua privacy",
-    "heroDescription": "Converti file, modifica PDF, formatta codice e usa calcolatrici — tutto elaborato localmente nel tuo browser. Nessun caricamento, nessuna registrazione, nessun limite.",
+    "tagline": "Strumenti di tutti i giorni che lasciano i file dove sono",
+    "heroDescription": "Sistema un PDF, alleggerisci una foto, riordina del codice o calcola un prestito. I file restano sul tuo dispositivo e non serve un account.",
     "featureInstant": "Istantaneo, senza attese",
     "featurePrivate": "I tuoi file non lasciano mai il tuo dispositivo",
     "featureNoSignup": "Nessuna registrazione richiesta",
-    "footerCopyright": "EveryUtili. Tutta l'elaborazione avviene localmente nel tuo browser.",
-    "organizationDescription": "Suite di strumenti online incentrata sulla privacy per la conversione di file, la modifica di PDF, gli strumenti per sviluppatori e le calcolatrici.",
+    "footerCopyright": "EveryUtili. I tuoi file restano nel tuo browser.",
+    "organizationDescription": "Sistema un PDF, alleggerisci una foto, riordina del codice o calcola un prestito. I file restano sul tuo dispositivo e non serve un account.",
     "metaTitleTemplate": "%s | EveryUtili",
-    "metaTitleDefault": "EveryUtili – 140+ strumenti, calcolatrici e giochi online gratis",
-    "metaDescription": "140+ strumenti gratuiti nel browser: PDF, immagini, convertitori, calcolatrici, utility per dev, timer di focus e giochi. Senza upload né registrazione.",
-    "heroSearchPlaceholder": "Cerca tra {count} strumenti — immagini, PDF, codice, finanza…"
+    "metaTitleDefault": "Strumenti per PDF, immagini e calcoli senza caricare file",
+    "metaDescription": "Unisci un PDF, passa una foto HEIC in JPG, calcola un prestito o avvia un timer per lo studio. I tuoi file restano con te.",
+    "heroSearchPlaceholder": "Cerca tra {count} strumenti: immagini, PDF, codice, finanza…"
   },
   "nav": {
     "viewAll": "Vedi tutto",
     "categoriesMenu": "Menu categorie"
   },
-  "privacyBadge": "Elaborato al 100% localmente nel tuo browser",
+  "privacyBadge": "Funziona nel browser, non viene caricato nulla",
   "breadcrumbs": {
     "home": "Home"
   },
@@ -52,46 +52,53 @@
   "categories": {
     "media": {
       "label": "Convertitori Multimediali",
-      "description": "Converti, comprimi e ridimensiona immagini e video — interamente nel tuo browser.",
-      "navLabel": "Media"
+      "description": "Converti, alleggerisci, ritaglia e ridimensiona foto, taglia video e crea GIF. I file restano sul tuo computer.",
+      "navLabel": "Media",
+      "metaTitle": "Convertire immagini, video e audio senza caricarli"
     },
     "document": {
       "label": "Utilità per Documenti",
-      "description": "Unisci, dividi e modifica PDF senza caricare un solo byte.",
-      "navLabel": "Documenti"
+      "description": "Unisci, dividi, firma e comprimi PDF, oppure converti Word ed Excel, senza inviarli a un server.",
+      "navLabel": "Documenti",
+      "metaTitle": "Strumenti PDF, Word ed Excel senza caricare file"
     },
     "developer": {
       "label": "Strumenti per Sviluppatori",
-      "description": "Formatta, valida e trasforma codice e dati al volo.",
-      "navLabel": "Sviluppo"
+      "description": "Formatta JSON, prova una regex, decodifica un JWT o riordina una query SQL. Quello che incolli resta nella pagina.",
+      "navLabel": "Sviluppo",
+      "metaTitle": "Strumenti JSON, regex, JWT e SQL per sviluppatori"
     },
     "financial": {
       "label": "Calcolatrici Finanziarie",
-      "description": "Calcolatrici rapide e precise per decisioni su stipendio, tasse e budget.",
-      "navLabel": "Finanza"
+      "description": "Calcola la rata di un prestito, lo stipendio netto, una tassa, uno sconto o quanto cresceranno i risparmi.",
+      "navLabel": "Finanza",
+      "metaTitle": "Calcolo rata prestito, mutuo, stipendio e tasse"
     },
     "random-decision": {
       "label": "Strumenti Casuali e di Decisione",
-      "description": "Gira, lancia, tira i dadi e scegli la tua decisione — generatori di squadre, ruote e selettori casuali, tutto offline.",
-      "navLabel": "Casuale"
+      "description": "Estrai un nome, gira la ruota, lancia i dadi, fai testa o croce o dividi un gruppo in squadre.",
+      "navLabel": "Casuale",
+      "metaTitle": "Estrarre nomi, ruota, dadi e squadre casuali"
     },
     "focus-study": {
       "label": "Concentrazione e giochi",
-      "description": "Timer per la concentrazione, suoni ambientali, flashcard e planner, più pause di stretching, giochi di allenamento mentale e giochi casual veloci per ricaricarti tra una sessione e l'altra.",
-      "navLabel": "Focus"
+      "description": "Timer, suoni, flashcard e planner per studiare, e qualche gioco per la pausa.",
+      "navLabel": "Focus",
+      "metaTitle": "Pomodoro, flashcard, suoni per studiare e giochi"
     },
     "math-calculators": {
       "label": "Calcolatrici di matematica e scienze",
-      "description": "Scientifica, grafica, frazioni, matrici, statistica e altro: ogni calcolatrice è semplice, ha la sua tastiera su schermo e funziona anche offline.",
-      "navLabel": "Matematica"
+      "description": "Calcolatrici per la scuola e il lavoro: scientifica, grafica, frazioni, matrici, statistica e altro.",
+      "navLabel": "Matematica",
+      "metaTitle": "Calcolatrice scientifica, grafica, frazioni e matrici"
     }
   },
   "tools": {
     "jpg-to-png": {
-      "seoTitle": "Converti Immagini in PNG Online – 100% Gratis e Sicuro",
-      "metaDescription": "Converti JPG, WebP e altre immagini in PNG, JPG o WebP all'istante nel tuo browser. Imposta qualità e colore di sfondo, controlla la variazione di dimensione. Nessun caricamento né filigrana.",
-      "h1": "Convertitore di Immagini",
-      "subheading": "Converti immagini JPG, PNG e WebP da un formato all'altro, elaborate al 100% in locale nel tuo browser.",
+      "seoTitle": "Convertire JPG in PNG senza caricare le foto",
+      "metaDescription": "Converti JPG, WebP e altre immagini in PNG, JPG o WebP all'istante nel tuo browser. Imposta qualità e colore di sfondo, controlla la variazione di dimensione.",
+      "h1": "Convertire JPG in PNG",
+      "subheading": "Converti immagini JPG, PNG e WebP da un formato all'altro.",
       "keywords": [
         "jpg in png",
         "convertire jpg in png",
@@ -194,10 +201,10 @@
       }
     },
     "merge-pdf": {
-      "seoTitle": "Unisci PDF Online – Riordina, Scegli le Pagine, Gratis e Privato",
-      "metaDescription": "Unisci file PDF in un unico documento direttamente nel browser. Riordina i file, usa solo le pagine che ti servono di ciascuno e disponi le pagine visivamente. Nessun upload, nessuna filigrana, gratis.",
+      "seoTitle": "Unire PDF e scegliere quali pagine tenere",
+      "metaDescription": "Unisci file PDF in un unico documento direttamente nel browser. Riordina i file, usa solo le pagine che ti servono di ciascuno e disponi le pagine visivamente.",
       "h1": "Unisci file PDF",
-      "subheading": "Unisci i PDF in uno solo: riordina i file, scegli le pagine di ciascuno e disponi le pagine visivamente. Tutto viene elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Unisci i PDF in uno solo: riordina i file, scegli le pagine di ciascuno e disponi le pagine visivamente.",
       "keywords": [
         "unire pdf",
         "combinare file pdf",
@@ -255,10 +262,10 @@
       ]
     },
     "json-formatter": {
-      "seoTitle": "Formattatore e Validatore JSON Online – Gratis e Immediato",
+      "seoTitle": "Formattare JSON e trovare la riga dell'errore",
       "metaDescription": "Formatta, convalida, minifica ed esplora JSON in un editor a schermo intero con riga e colonna esatte dell'errore, viste ad albero, tabella e JSONPath, ordinamento chiavi, riparazione e gestione sicura dei numeri grandi. Gratis e privato.",
       "h1": "Formattatore e Validatore JSON",
-      "subheading": "Un editor JSON a schermo intero: formatta, convalida, ripara, ordina le chiavi ed esplora come albero, tabella o query JSONPath — 100% in locale.",
+      "subheading": "Un editor JSON a schermo intero: formatta, convalida, ripara, ordina le chiavi ed esplora come albero, tabella o query JSONPath.",
       "keywords": [
         "formattatore json",
         "validatore json",
@@ -310,7 +317,7 @@
         },
         {
           "question": "Supporta JSON con commenti o virgole finali?",
-          "answer": "Il validatore segue il JSON rigoroso, quindi li segnala — ma con un clic su Ripara elimina commenti e virgole finali, mette tra virgolette i nomi di proprietà privi di apici, trasforma gli apici singoli in doppi e corregge i True, False e None in stile Python."
+          "answer": "Il validatore segue il JSON rigoroso, quindi li segnala: ma con un clic su Ripara elimina commenti e virgole finali, mette tra virgolette i nomi di proprietà privi di apici, trasforma gli apici singoli in doppi e corregge i True, False e None in stile Python."
         },
         {
           "question": "Qual è la differenza tra beautify e minify qui?",
@@ -323,7 +330,7 @@
       ]
     },
     "salary-to-hourly": {
-      "seoTitle": "Calcolatore da Stipendio a Paga Oraria – Converti Subito la Retribuzione Annua",
+      "seoTitle": "Calcolare la paga oraria dallo stipendio con ferie",
       "metaDescription": "Converti lo stipendio annuo in paga oraria o viceversa, con ferie retribuite, festività, settimane di assenza non retribuite e straordinari. Gratuito e privato.",
       "h1": "Calcolatore da Stipendio a Paga Oraria",
       "subheading": "Converti lo stipendio in paga oraria e viceversa, con ferie retribuite, festività e straordinari già inclusi.",
@@ -424,10 +431,10 @@
       }
     },
     "heic-to-jpg": {
-      "seoTitle": "Convertire HEIC in JPG Online – 100% Gratis e Sicuro",
-      "metaDescription": "Converti foto HEIC e HEIF di iPhone in immagini JPG universalmente compatibili istantaneamente nel tuo browser. Nessun caricamento, nessuna filigrana, gratuito per sempre.",
+      "seoTitle": "Convertire foto HEIC di iPhone in JPG sul PC",
+      "metaDescription": "Converti foto HEIC e HEIF di iPhone in immagini JPG universalmente compatibili istantaneamente nel tuo browser.",
       "h1": "Convertitore da HEIC a JPG",
-      "subheading": "Converti foto HEIC e HEIF dal tuo iPhone in file JPG standard — elaborato al 100% localmente.",
+      "subheading": "Converti foto HEIC e HEIF dal tuo iPhone in file JPG standard.",
       "keywords": [
         "heic in jpg",
         "convertire heic in jpg",
@@ -446,7 +453,7 @@
         },
         {
           "name": "Converti localmente",
-          "text": "Clicca su Converti — l'elaborazione avviene interamente nel tuo browser, senza caricamento richiesto."
+          "text": "Clicca su Converti: l'elaborazione avviene interamente nel tuo browser, senza caricamento richiesto."
         },
         {
           "name": "Scarica i tuoi file",
@@ -526,10 +533,10 @@
       }
     },
     "image-compressor": {
-      "seoTitle": "Comprimere Immagini Online – Ottimizzatore di Immagini Gratuito e Istantaneo",
-      "metaDescription": "Riduci la dimensione del file immagine senza perdere qualità. Comprimi immagini JPG, PNG e WebP istantaneamente nel tuo browser — gratuito, privato, nessun caricamento.",
+      "seoTitle": "Ridurre il peso di un'immagine JPG, PNG o WebP",
+      "metaDescription": "Riduci la dimensione del file immagine senza perdere qualità. Comprimi immagini JPG, PNG e WebP istantaneamente nel tuo browser: gratuito, privato, nessun caricamento.",
       "h1": "Compressore di Immagini",
-      "subheading": "Riduci le dimensioni dei file immagine con qualità regolabile — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Riduci le dimensioni dei file immagine con qualità regolabile.",
       "keywords": [
         "compressore di immagini",
         "comprimere jpg online",
@@ -548,7 +555,7 @@
         },
         {
           "name": "Comprimi localmente",
-          "text": "Clicca su Comprimi tutto — le tue immagini vengono elaborate direttamente nel tuo browser."
+          "text": "Clicca su Comprimi tutto: le tue immagini vengono elaborate direttamente nel tuo browser."
         },
         {
           "name": "Scarica i risultati",
@@ -587,10 +594,10 @@
       ]
     },
     "image-resizer": {
-      "seoTitle": "Ridimensionare Immagini Online – Ridimensionatore Gratuito e Istantaneo",
-      "metaDescription": "Ridimensiona immagini JPG, PNG o WebP a dimensioni esatte in pixel istantaneamente nel tuo browser. Gratuito, privato, con blocco proporzioni — nessun caricamento.",
+      "seoTitle": "Ridimensionare un'immagine in pixel esatti",
+      "metaDescription": "Ridimensiona immagini JPG, PNG o WebP a dimensioni esatte in pixel istantaneamente nel tuo browser.",
       "h1": "Ridimensionatore di Immagini",
-      "subheading": "Ridimensiona immagini a dimensioni esatte in pixel con blocco proporzioni facoltativo — elaborato al 100% localmente.",
+      "subheading": "Ridimensiona immagini a dimensioni esatte in pixel con blocco proporzioni facoltativo.",
       "keywords": [
         "ridimensionatore di immagini",
         "ridimensionare immagine online",
@@ -609,7 +616,7 @@
         },
         {
           "name": "Ridimensiona localmente",
-          "text": "Clicca su Ridimensiona tutto — le tue immagini vengono elaborate direttamente nel tuo browser."
+          "text": "Clicca su Ridimensiona tutto: le tue immagini vengono elaborate direttamente nel tuo browser."
         },
         {
           "name": "Scarica i risultati",
@@ -648,8 +655,8 @@
       ]
     },
     "webp-converter": {
-      "seoTitle": "Convertire Immagini in WebP Online – 100% Gratis e Sicuro",
-      "metaDescription": "Converti immagini JPG, PNG o GIF nel moderno formato WebP per dimensioni file più piccole e siti web più veloci. 100% gratuito, elaborato localmente nel tuo browser.",
+      "seoTitle": "Convertire immagini JPG, PNG o GIF in WebP",
+      "metaDescription": "Converti immagini JPG, PNG o GIF nel moderno formato WebP per dimensioni file più piccole e siti web più veloci. gratuito, elaborato localmente nel tuo browser.",
       "h1": "Convertitore da Immagine a WebP",
       "subheading": "Converti immagini JPG, PNG e GIF in WebP per file più piccoli e caricamenti pagina più veloci.",
       "keywords": [
@@ -670,7 +677,7 @@
         },
         {
           "name": "Converti localmente",
-          "text": "Clicca su Converti tutto — la conversione avviene interamente nel tuo browser."
+          "text": "Clicca su Converti tutto: la conversione avviene interamente nel tuo browser."
         },
         {
           "name": "Scarica i tuoi file",
@@ -709,10 +716,10 @@
       ]
     },
     "png-to-jpg": {
-      "seoTitle": "Converti PNG in JPG Online – 100% Gratis e Sicuro",
+      "seoTitle": "Convertire PNG in JPG con sfondo bianco o colorato",
       "metaDescription": "Converti immagini PNG in JPG all'istante nel tuo browser. Scegli il colore di sfondo per le aree trasparenti, imposta la qualità e ridimensiona: nessun caricamento né filigrana.",
       "h1": "Convertitore da PNG a JPG",
-      "subheading": "Converti immagini PNG in file JPG compatti, elaborati al 100% in locale nel tuo browser.",
+      "subheading": "Converti immagini PNG in file JPG compatti.",
       "keywords": [
         "png in jpg",
         "convertire png in jpg",
@@ -808,10 +815,10 @@
       }
     },
     "svg-to-png": {
-      "seoTitle": "Converti SVG in PNG Online – Gratis e Istantaneo",
-      "metaDescription": "Rasterizza icone e illustrazioni SVG in PNG all'istante nel tuo browser. Imposta qualsiasi larghezza di output, trasparenza mantenuta, con anteprima in tempo reale: nessun caricamento.",
+      "seoTitle": "Convertire SVG in PNG con sfondo trasparente",
+      "metaDescription": "Rasterizza icone e illustrazioni SVG in PNG all'istante nel tuo browser.",
       "h1": "Convertitore da SVG a PNG",
-      "subheading": "Rasterizza file SVG in immagini PNG nitide a qualsiasi dimensione, elaborate al 100% in locale nel tuo browser.",
+      "subheading": "Rasterizza file SVG in immagini PNG nitide a qualsiasi dimensione.",
       "keywords": [
         "svg in png",
         "convertire svg in png",
@@ -907,10 +914,10 @@
       }
     },
     "svg-to-jpg": {
-      "seoTitle": "Converti SVG in JPG Online – Gratis e Istantaneo",
+      "seoTitle": "Convertire SVG in JPG scegliendo misura e sfondo",
       "metaDescription": "Rasterizza icone e illustrazioni SVG in JPG all'istante nel tuo browser. Imposta larghezza, qualità e colore di sfondo: nessun caricamento, gratis per sempre.",
       "h1": "Convertitore da SVG a JPG",
-      "subheading": "Rasterizza file SVG in immagini JPG compatte a qualsiasi dimensione, elaborate al 100% in locale nel tuo browser.",
+      "subheading": "Rasterizza file SVG in immagini JPG compatte a qualsiasi dimensione.",
       "keywords": [
         "svg in jpg",
         "convertire svg in jpg",
@@ -1006,10 +1013,10 @@
       }
     },
     "svg-to-webp": {
-      "seoTitle": "Converti SVG in WebP Online – Gratis e Istantaneo",
-      "metaDescription": "Rasterizza icone e illustrazioni SVG in WebP all'istante nel tuo browser. Imposta larghezza e qualità, trasparenza mantenuta: nessun caricamento, gratis per sempre.",
+      "seoTitle": "Convertire SVG in WebP mantenendo la trasparenza",
+      "metaDescription": "Rasterizza icone e illustrazioni SVG in WebP all'istante nel tuo browser.",
       "h1": "Convertitore da SVG a WebP",
-      "subheading": "Rasterizza file SVG in immagini WebP compatte a qualsiasi dimensione, elaborate al 100% in locale nel tuo browser.",
+      "subheading": "Rasterizza file SVG in immagini WebP compatte a qualsiasi dimensione.",
       "keywords": [
         "svg in webp",
         "convertire svg in webp",
@@ -1105,10 +1112,10 @@
       }
     },
     "png-to-webp": {
-      "seoTitle": "Converti PNG in WebP Online – 100% Gratis e Sicuro",
+      "seoTitle": "Convertire PNG in WebP con sfondo trasparente",
       "metaDescription": "Converti immagini PNG in WebP all'istante nel tuo browser. File più piccoli con trasparenza mantenuta, qualità regolabile, anteprima prima/dopo: nessun caricamento.",
       "h1": "Convertitore da PNG a WebP",
-      "subheading": "Converti immagini PNG in file WebP compatti, elaborati al 100% in locale nel tuo browser.",
+      "subheading": "Converti immagini PNG in file WebP compatti.",
       "keywords": [
         "png in webp",
         "convertire png in webp",
@@ -1204,10 +1211,10 @@
       }
     },
     "webp-to-png": {
-      "seoTitle": "Converti WebP in PNG Online – 100% Gratis e Sicuro",
+      "seoTitle": "Convertire WebP in PNG con sfondo trasparente",
       "metaDescription": "Converti immagini WebP in PNG all'istante nel tuo browser. Trasparenza mantenuta, limite di larghezza opzionale, dimensioni prima/dopo: nessun caricamento né filigrana.",
       "h1": "Convertitore da WebP a PNG",
-      "subheading": "Converti immagini WebP in file PNG compatibili con tutto, elaborati al 100% in locale nel tuo browser.",
+      "subheading": "Converti immagini WebP in file PNG compatibili con tutto.",
       "keywords": [
         "webp in png",
         "convertire webp in png",
@@ -1299,10 +1306,10 @@
       }
     },
     "webp-to-jpg": {
-      "seoTitle": "Converti WebP in JPG Online – 100% Gratis e Sicuro",
+      "seoTitle": "Convertire WebP in JPG per aprirlo ovunque",
       "metaDescription": "Converti immagini WebP in JPG all'istante nel tuo browser. Scegli il colore di sfondo per le aree trasparenti, imposta la qualità e ridimensiona: nessun caricamento né filigrana.",
       "h1": "Convertitore da WebP a JPG",
-      "subheading": "Converti immagini WebP in file JPG compatibili con tutto, elaborati al 100% in locale nel tuo browser.",
+      "subheading": "Converti immagini WebP in file JPG compatibili con tutto.",
       "keywords": [
         "webp in jpg",
         "convertire webp in jpg",
@@ -1398,10 +1405,10 @@
       }
     },
     "jpg-to-webp": {
-      "seoTitle": "Converti JPG in WebP Online – 100% Gratis e Sicuro",
+      "seoTitle": "Convertire JPG in WebP e confrontare il peso",
       "metaDescription": "Converti immagini JPG in WebP all'istante nel tuo browser. Qualità regolabile, limite di larghezza opzionale e confronto delle dimensioni prima/dopo: nessun caricamento.",
       "h1": "Convertitore da JPG a WebP",
-      "subheading": "Converti immagini JPG in file WebP compatti, elaborati al 100% in locale nel tuo browser.",
+      "subheading": "Converti immagini JPG in file WebP compatti.",
       "keywords": [
         "jpg in webp",
         "convertire jpg in webp",
@@ -1497,8 +1504,8 @@
       }
     },
     "base64-image-encoder": {
-      "seoTitle": "Codifica e Decodifica Immagini in Base64 – Strumento Online Gratuito",
-      "metaDescription": "Converti le immagini in Base64 come data URI, stringa grezza, tag '<img>', CSS o Markdown, e decodifica il Base64 in un'immagine con il tipo di file corretto. Gratuito e privato.",
+      "seoTitle": "Convertire un'immagine in Base64 per HTML e CSS",
+      "metaDescription": "Converti le immagini in Base64 come data URI, stringa grezza, tag '<img>', CSS o Markdown, e decodifica il Base64 in un'immagine con il tipo di file corretto.",
       "h1": "Codificatore di Immagini Base64",
       "subheading": "Trasforma le immagini in data URI Base64 e snippet pronti da incollare, oppure decodifica il Base64 in un'immagine, tutto nel tuo browser.",
       "keywords": [
@@ -1564,10 +1571,10 @@
       ]
     },
     "favicon-generator": {
-      "seoTitle": "Generatore di Favicon Online – Crea Favicon Multi-Dimensione Gratis",
-      "metaDescription": "Genera favicon.ico, icone PNG (16–512 px), apple-touch-icon, un web manifest e i tag HTML da qualsiasi immagine. Riempi o adatta, margini, angoli arrotondati. ZIP gratuito, senza registrazione.",
+      "seoTitle": "Creare una favicon.ico da un logo",
+      "metaDescription": "Genera favicon. ico, icone PNG (16–512 px), apple-touch-icon, un web manifest e i tag HTML da qualsiasi immagine. Riempi o adatta, margini, angoli arrotondati.",
       "h1": "Generatore di Favicon",
-      "subheading": "Carica un logo e ottieni favicon.ico, tutte le dimensioni PNG, l'icona apple-touch, un manifest e i tag HTML, elaborati al 100% in locale.",
+      "subheading": "Carica un logo e ottieni favicon.ico, tutte le dimensioni PNG, l'icona apple-touch, un manifest e i tag HTML.",
       "keywords": [
         "generatore di favicon",
         "creare favicon online",
@@ -1631,10 +1638,10 @@
       ]
     },
     "qr-code-generator": {
-      "seoTitle": "Generatore di codici QR online – Gratis e istantaneo, senza registrazione",
-      "metaDescription": "Crea codici QR per link, testo, Wi-Fi, email, telefono, SMS e biglietti da visita. 8 stili, forme arrotondate o a punti, sfumature, logo al centro, titolo e cornice, con stampa di più codici su una pagina. Gratis e privato.",
+      "seoTitle": "Creare un QR code con logo per Wi-Fi, link e contatti",
+      "metaDescription": "Crea codici QR per link, testo, Wi-Fi, email, telefono, SMS e biglietti da visita.",
       "h1": "Generatore di codici QR",
-      "subheading": "Crea codici QR personalizzati con il tuo logo e un titolo, scarica in PNG o SVG oppure stampa un'intera pagina di etichette: tutto generato al 100% in locale.",
+      "subheading": "Crea codici QR personalizzati con il tuo logo e un titolo, scarica in PNG o SVG oppure stampa un'intera pagina di etichette.",
       "keywords": [
         "generatore di codici qr",
         "creare codice qr gratis",
@@ -1703,10 +1710,10 @@
       ]
     },
     "color-picker": {
-      "seoTitle": "Selettore di Colore da Immagine Online – Ottieni HEX, RGB e HSL Gratis",
-      "metaDescription": "Carica un'immagine e clicca ovunque per campionare il suo colore pixel esatto come HEX, RGB e HSL. Gratuito, istantaneo ed elaborato al 100% localmente.",
+      "seoTitle": "Trovare il colore HEX o RGB in un'immagine",
+      "metaDescription": "Carica un'immagine e clicca ovunque per campionare il suo colore pixel esatto come HEX, RGB e HSL. Gratuito, istantaneo ed elaborato localmente.",
       "h1": "Selettore di Colore da Immagine",
-      "subheading": "Clicca ovunque su un'immagine caricata per campionare il suo colore pixel esatto — HEX, RGB e HSL istantaneamente.",
+      "subheading": "Clicca ovunque su un'immagine caricata per campionare il suo colore pixel esatto: HEX, RGB e HSL istantaneamente.",
       "keywords": [
         "selettore colore da immagine",
         "selettore colore immagine online",
@@ -1764,10 +1771,10 @@
       ]
     },
     "split-pdf": {
-      "seoTitle": "Dividi PDF Online – Per Intervallo, Ogni N Pagine o Pagine Singole, Gratis",
-      "metaDescription": "Dividi un PDF in pagine singole, intervalli come 1-3, 5, 8-, ogni N pagine, oppure scegli le pagine visivamente, direttamente nel browser. Nessun upload, nessuna filigrana, completamente gratis.",
+      "seoTitle": "Dividere un PDF per intervallo o ogni N pagine",
+      "metaDescription": "Dividi un PDF in pagine singole, intervalli come 1-3, 5, 8-, ogni N pagine, oppure scegli le pagine visivamente, direttamente nel browser.",
       "h1": "Dividi file PDF",
-      "subheading": "Dividi un PDF per intervalli di pagine, ogni N pagine o pagine singole, oppure scegli le pagine visivamente. Tutto viene elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Dividi un PDF per intervalli di pagine, ogni N pagine o pagine singole, oppure scegli le pagine visivamente.",
       "keywords": [
         "dividere pdf",
         "estrarre pagine da pdf",
@@ -1825,10 +1832,10 @@
       ]
     },
     "pdf-to-images": {
-      "seoTitle": "Convertitore da PDF a Immagine – PNG, JPG o WebP fino a 300 DPI, Gratis",
-      "metaDescription": "Converti le pagine PDF in immagini PNG, JPG o WebP direttamente nel browser. Scegli la risoluzione fino a 300 DPI e le pagine che ti servono, poi scarica singolarmente o in un file ZIP. Gratis, nessun upload.",
+      "seoTitle": "Convertire PDF in PNG o JPG a 300 DPI",
+      "metaDescription": "Converti le pagine PDF in immagini PNG, JPG o WebP direttamente nel browser.",
       "h1": "Convertitore da PDF a immagini",
-      "subheading": "Trasforma le pagine PDF in immagini PNG, JPG o WebP, scegliendo risoluzione e pagine. Tutto viene elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Trasforma le pagine PDF in immagini PNG, JPG o WebP, scegliendo risoluzione e pagine.",
       "keywords": [
         "pdf in png",
         "pdf in jpg",
@@ -1886,10 +1893,10 @@
       ]
     },
     "images-to-pdf": {
-      "seoTitle": "Convertire Immagini in PDF Online – 100% Gratis e Sicuro",
-      "metaDescription": "Combina immagini JPG, PNG, WebP, GIF o BMP in un unico PDF nel browser. Scegli pagine A4, Letter o A5, riordina e ruota, senza caricamenti né filigrane. Gratis per sempre.",
+      "seoTitle": "Mettere più foto JPG in un solo PDF",
+      "metaDescription": "Combina immagini JPG, PNG, WebP, GIF o BMP in un unico PDF nel browser. Scegli pagine A4, Letter o A5, riordina e ruota, senza caricamenti né filigrane.",
       "h1": "Convertitore da Immagini a PDF",
-      "subheading": "Combina le immagini in un unico PDF scegliendo il formato pagina — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Combina le immagini in un unico PDF scegliendo il formato pagina.",
       "keywords": [
         "immagini in pdf",
         "jpg in pdf",
@@ -1947,10 +1954,10 @@
       ]
     },
     "rotate-pdf": {
-      "seoTitle": "Ruota Pagine PDF Online – Tutte, Pari/Dispari o Selezionate, Gratis",
-      "metaDescription": "Ruota le pagine PDF direttamente nel browser: tutte le pagine, quelle pari o dispari, oppure una selezione, in senso orario o antiorario di 90° o 180°. Nessun upload, completamente gratis.",
+      "seoTitle": "Ruotare le pagine di un PDF e salvarlo dritto",
+      "metaDescription": "Ruota le pagine PDF direttamente nel browser: tutte le pagine, quelle pari o dispari, oppure una selezione, in senso orario o antiorario di 90° o 180°.",
       "h1": "Ruota pagine PDF",
-      "subheading": "Ruota singole pagine, tutte le pagine, quelle pari o dispari, oppure una selezione, in senso orario o antiorario. Tutto viene elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Ruota singole pagine, tutte le pagine, quelle pari o dispari, oppure una selezione, in senso orario o antiorario.",
       "keywords": [
         "ruotare pdf",
         "ruotare pagine pdf",
@@ -2008,10 +2015,10 @@
       ]
     },
     "delete-pdf-pages": {
-      "seoTitle": "Elimina Pagine da PDF Online – Clicca o Scrivi un Intervallo, Gratis",
-      "metaDescription": "Elimina pagine da un PDF direttamente nel browser: clicca sulle pagine o scrivi intervalli come 2, 5-7, 10-, inverti la selezione e scarica. Nessun upload, completamente gratis.",
+      "seoTitle": "Eliminare pagine da un PDF con un clic",
+      "metaDescription": "Elimina pagine da un PDF direttamente nel browser: clicca sulle pagine o scrivi intervalli come 2, 5-7, 10-, inverti la selezione e scarica.",
       "h1": "Elimina pagine PDF",
-      "subheading": "Rimuovi pagine da un PDF cliccandole o scrivendo un intervallo. Tutto viene elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Rimuovi pagine da un PDF cliccandole o scrivendo un intervallo.",
       "keywords": [
         "eliminare pagine pdf",
         "rimuovere pagine da pdf",
@@ -2069,10 +2076,10 @@
       ]
     },
     "compress-pdf": {
-      "seoTitle": "Comprimere PDF Online – Riduci le Dimensioni del PDF Gratis e in Privato",
-      "metaDescription": "Riduci le dimensioni di un PDF nel browser con tre livelli — senza perdita, bilanciato o forte — e confronta le dimensioni prima e dopo. 100% gratuito, privato, senza caricamenti.",
+      "seoTitle": "Comprimere un PDF per email senza caricarlo",
+      "metaDescription": "Riduci le dimensioni di un PDF nel browser con tre livelli (senza perdita, bilanciato o forte) e confronta le dimensioni prima e dopo.",
       "h1": "Comprimere File PDF",
-      "subheading": "Riduci il tuo PDF con tre livelli di compressione e controlla le dimensioni esatte prima e dopo — elaborato al 100% localmente.",
+      "subheading": "Riduci il tuo PDF con tre livelli di compressione e controlla le dimensioni esatte prima e dopo.",
       "keywords": [
         "comprimere pdf",
         "ridurre dimensioni pdf",
@@ -2129,10 +2136,10 @@
       ]
     },
     "word-counter": {
-      "seoTitle": "Conta Parole Online – Strumento Gratuito per Contare Caratteri e Parole",
+      "seoTitle": "Conta parole con tempo di lettura",
       "metaDescription": "Conta parole, caratteri, frasi e paragrafi mentre scrivi. Scopri il tempo di lettura e di esposizione, le parole più usate, la densità delle parole chiave e i limiti di caratteri per tweet, titoli SEO e altro. Gratuito e privato.",
       "h1": "Conta Parole e Caratteri",
-      "subheading": "Conteggio in tempo reale di parole, caratteri, frasi e paragrafi, tempo di lettura e di esposizione, parole più frequenti, densità delle parole chiave e controllo dei limiti di caratteri — 100% privato.",
+      "subheading": "Conteggio in tempo reale di parole, caratteri, frasi e paragrafi, tempo di lettura e di esposizione, parole più frequenti, densità delle parole chiave e controllo dei limiti di caratteri.",
       "keywords": [
         "conta parole",
         "conta caratteri online",
@@ -2200,10 +2207,10 @@
       ]
     },
     "base64-encoder-decoder": {
-      "seoTitle": "Codifica e Decodifica Base64 Online – Gratis e Istantaneo",
-      "metaDescription": "Codifica testo o file in Base64 e decodifica il Base64 in testo o file. Supporta UTF-8, Base64 URL-safe, data URI e anteprima delle immagini. Gratuito, privato e offline.",
+      "seoTitle": "Decodificare e codificare Base64: testo e file",
+      "metaDescription": "Codifica testo o file in Base64 e decodifica il Base64 in testo o file. Supporta UTF-8, Base64 URL-safe, data URI e anteprima delle immagini.",
       "h1": "Codificatore / Decodificatore Base64",
-      "subheading": "Codifica e decodifica testo e file Base64, con supporto a UTF-8, URL-safe e data: URI — elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Codifica e decodifica testo e file Base64, con supporto a UTF-8, URL-safe e data: URI.",
       "keywords": [
         "codifica base64",
         "decodifica base64",
@@ -2267,10 +2274,10 @@
       ]
     },
     "url-encoder-decoder": {
-      "seoTitle": "Codificatore e Decodificatore URL Online – Gratis e Immediato",
-      "metaDescription": "Codifica o decodifica URL e query string con le modalità Componente, URL completo o modulo (+), e scomponi un URL nelle sue parti e nei suoi parametri. Gratis, privato, senza registrazione.",
+      "seoTitle": "Decodificare un URL e leggere i parametri",
+      "metaDescription": "Codifica o decodifica URL e query string con le modalità Componente, URL completo o modulo (+), e scomponi un URL nelle sue parti e nei suoi parametri.",
       "h1": "Codificatore / Decodificatore URL",
-      "subheading": "Codifica o decodifica con percent-encoding testi e URL in tre modalità e vedi le parti di un URL e i suoi parametri di query — 100% in locale.",
+      "subheading": "Codifica o decodifica con percent-encoding testi e URL in tre modalità e vedi le parti di un URL e i suoi parametri di query.",
       "keywords": [
         "codificatore url",
         "decodificatore url",
@@ -2334,10 +2341,10 @@
       ]
     },
     "jwt-decoder": {
-      "seoTitle": "Decodificatore JWT Online – Gratis e Immediato, Senza Registrazione",
-      "metaDescription": "Decodifica un JWT e verifica la sua firma (algoritmi HS, RS, PS ed ES) nel browser. Parti colorate, scadenza leggibile, avvisi chiari e nulla viene caricato o salvato.",
+      "seoTitle": "Decodificare un JWT e verificare la firma",
+      "metaDescription": "Decodifica un JWT e verifica la sua firma (algoritmi HS, RS, PS ed ES) nel browser.",
       "h1": "Decodificatore JWT",
-      "subheading": "Decodifica un JWT, leggi i suoi claim in linguaggio semplice e verifica la firma con il tuo segreto o la tua chiave pubblica — 100% in locale, mai salvato.",
+      "subheading": "Decodifica un JWT, leggi i suoi claim in linguaggio semplice e verifica la firma con il tuo segreto o la tua chiave pubblica: in locale, mai salvato.",
       "keywords": [
         "decodificatore jwt",
         "decodificare jwt online",
@@ -2401,10 +2408,10 @@
       ]
     },
     "uuid-generator": {
-      "seoTitle": "Generatore UUID Online – UUID v4, v7 e v1 Gratis, in Blocco",
-      "metaDescription": "Genera identificatori UUID v4, v7 o v1 in blocco, nei formati standard, senza trattini, con parentesi graffe, URN o Base64, e convalida UUID esistenti. Gratuito, privato, senza registrazione.",
+      "seoTitle": "Generare UUID v4 e v7 in serie",
+      "metaDescription": "Genera identificatori UUID v4, v7 o v1 in blocco, nei formati standard, senza trattini, con parentesi graffe, URN o Base64, e convalida UUID esistenti.",
       "h1": "Generatore UUID",
-      "subheading": "Genera UUID v4, v7 e v1 in vari formati, scaricali e convalida o ispeziona qualsiasi UUID — 100% in locale.",
+      "subheading": "Genera UUID v4, v7 e v1 in vari formati, scaricali e convalida o ispeziona qualsiasi UUID.",
       "keywords": [
         "generatore uuid",
         "generare uuid online",
@@ -2472,10 +2479,10 @@
       ]
     },
     "hash-generator": {
-      "seoTitle": "Generatore di Hash Online – SHA-1, SHA-256, SHA-512 Gratis",
-      "metaDescription": "Genera hash MD5, SHA-1, SHA-256, SHA-384, SHA-512 e CRC32 di testi o file, confrontali con un checksum atteso e copiali in esadecimale o Base64. Gratis e privato.",
+      "seoTitle": "Calcolare l'hash SHA-256 e MD5 di testo o file",
+      "metaDescription": "Genera hash MD5, SHA-1, SHA-256, SHA-384, SHA-512 e CRC32 di testi o file, confrontali con un checksum atteso e copiali in esadecimale o Base64.",
       "h1": "Generatore di Hash",
-      "subheading": "Genera hash MD5, SHA e CRC32 di testi o file e verifica un checksum — elaborato 100% in locale.",
+      "subheading": "Genera hash MD5, SHA e CRC32 di testi o file e verifica un checksum.",
       "keywords": [
         "generatore di hash online",
         "generatore sha256",
@@ -2489,7 +2496,7 @@
       "howTo": [
         {
           "name": "Inserisci un testo o trascina un file",
-          "text": "Digita un testo — gli hash si aggiornano mentre scrivi — oppure trascina un file qualsiasi."
+          "text": "Digita un testo (gli hash si aggiornano mentre scrivi) oppure trascina un file qualsiasi."
         },
         {
           "name": "Scegli gli algoritmi",
@@ -2540,10 +2547,10 @@
       ]
     },
     "regex-tester": {
-      "seoTitle": "Tester Regex Online – Debugger Gratuito per Espressioni Regolari",
+      "seoTitle": "Provare una regex JavaScript con spiegazione",
       "metaDescription": "Testa espressioni regolari JavaScript con evidenziazione in tempo reale, posizioni dei gruppi di cattura e dei gruppi con nome, modalità sostituzione e divisione, spiegazione in linguaggio semplice, cheat sheet e schemi comuni. Gratis e privato.",
       "h1": "Tester Regex",
-      "subheading": "Testa le espressioni regolari con evidenziazione in tempo reale, gruppi, sostituzione e divisione, una spiegazione del pattern e una libreria di schemi comuni — 100% in locale.",
+      "subheading": "Testa le espressioni regolari con evidenziazione in tempo reale, gruppi, sostituzione e divisione, una spiegazione del pattern e una libreria di schemi comuni.",
       "keywords": [
         "tester regex",
         "tester espressioni regolari online",
@@ -2561,7 +2568,7 @@
         },
         {
           "name": "Imposta i flag",
-          "text": "Attiva g, i, m, s, u, y e d — il flag Globale controlla davvero se vengono trovate tutte le corrispondenze."
+          "text": "Attiva g, i, m, s, u, y e d: il flag Globale controlla davvero se vengono trovate tutte le corrispondenze."
         },
         {
           "name": "Aggiungi il testo di prova",
@@ -2608,10 +2615,10 @@
       ]
     },
     "markdown-previewer": {
-      "seoTitle": "Anteprima Markdown Online – Editor Markdown Live Gratuito",
-      "metaDescription": "Scrivi in Markdown con un'anteprima in tempo reale e scorrimento sincronizzato. Tabelle in stile GitHub, elenchi di attività e blocchi di codice, vista del sorgente HTML ed esportazione in .md o .html. Sanificato e privato.",
+      "seoTitle": "Editor Markdown con anteprima ed export in HTML",
+      "metaDescription": "Scrivi in Markdown con un'anteprima in tempo reale e scorrimento sincronizzato.",
       "h1": "Anteprima Markdown",
-      "subheading": "Scrivi in Markdown con anteprima in tempo reale a scorrimento sincronizzato ed esporta in .md o .html — sanificato e 100% in locale.",
+      "subheading": "Scrivi in Markdown con anteprima in tempo reale a scorrimento sincronizzato ed esporta in .md o .html.",
       "keywords": [
         "anteprima markdown",
         "editor markdown online",
@@ -2671,10 +2678,10 @@
       ]
     },
     "csv-to-json": {
-      "seoTitle": "Convertitore da CSV a JSON Online – Gratis e Bidirezionale",
+      "seoTitle": "Convertire CSV in JSON e JSON in CSV",
       "metaDescription": "Converti CSV in JSON e JSON in CSV in un editor a schermo intero con rilevamento automatico del delimitatore, opzioni per intestazione e tipi, rimozione degli spazi, gestione dei null e anteprima in tabella. Gratis e privato.",
       "h1": "Convertitore da CSV a JSON",
-      "subheading": "Converti CSV in JSON e viceversa, con rilevamento del delimitatore, rilevamento dei tipi e anteprima in tabella — 100% in locale.",
+      "subheading": "Converti CSV in JSON e viceversa, con rilevamento del delimitatore, rilevamento dei tipi e anteprima in tabella.",
       "keywords": [
         "csv in json",
         "convertitore json in csv",
@@ -2773,10 +2780,10 @@
       }
     },
     "lorem-ipsum-generator": {
-      "seoTitle": "Generatore Lorem Ipsum Online – Testo Segnaposto Gratis",
-      "metaDescription": "Genera Lorem Ipsum per paragrafi, frasi o parole (fino a 5.000), come testo semplice, paragrafi HTML o elenco, con conteggio di parole e caratteri. Gratis e privato.",
+      "seoTitle": "Generare Lorem Ipsum per parole o paragrafi",
+      "metaDescription": "Genera Lorem Ipsum per paragrafi, frasi o parole (fino a 5. 000), come testo semplice, paragrafi HTML o elenco, con conteggio di parole e caratteri.",
       "h1": "Generatore Lorem Ipsum",
-      "subheading": "Genera Lorem Ipsum per paragrafi, frasi o parole — come testo, HTML o elenco.",
+      "subheading": "Genera Lorem Ipsum per paragrafi, frasi o parole: come testo, HTML o elenco.",
       "keywords": [
         "generatore lorem ipsum",
         "generatore di testo segnaposto",
@@ -2835,7 +2842,7 @@
       ]
     },
     "percentage-calculator": {
-      "seoTitle": "Calcolatrice Percentuali Online – Gratis e Istantanea",
+      "seoTitle": "Calcolare la percentuale: aumento, sconto, X% di Y",
       "metaDescription": "Sei calcolatori di percentuali in uno: X% di Y, quale percentuale è X di Y, variazione percentuale, aumento o diminuzione di una percentuale, ricerca del totale e valore prima di una variazione. Gratuito e privato.",
       "h1": "Calcolatrice Percentuali",
       "subheading": "Sei calcolatori in uno: percentuale di un numero, quale percentuale, variazione percentuale, aumento o diminuzione, ricerca del totale e valore originale.",
@@ -2901,7 +2908,7 @@
       ]
     },
     "discount-calculator": {
-      "seoTitle": "Calcolatore Sconti Online – Strumento Gratuito e Istantaneo per il Prezzo Scontato",
+      "seoTitle": "Calcolare il prezzo con due sconti consecutivi",
       "metaDescription": "Calcola il prezzo finale dopo uno o più sconti cumulati, trova la percentuale di sconto tra due prezzi o risali al prezzo originale. Gratuito e privato.",
       "h1": "Calcolatore Sconti",
       "subheading": "Cumula gli sconti, aggiungi le imposte, trova la percentuale di sconto tra due prezzi o ricava il prezzo originale da quello scontato.",
@@ -2963,10 +2970,10 @@
       ]
     },
     "tip-calculator": {
-      "seoTitle": "Calcolatrice di Mancia Online – Gratuita e Istantanea, Dividi il Conto",
+      "seoTitle": "Calcolare la mancia e dividere il conto a persona",
       "metaDescription": "Calcola l'importo della mancia e dividi il conto totale tra più persone, istantaneamente nel tuo browser. Gratuita e privata.",
       "h1": "Calcolatrice di Mancia",
-      "subheading": "Calcola la tua mancia e dividi il conto con gli amici — risultati istantanei, nessuna pubblicità, nessuna registrazione.",
+      "subheading": "Calcola la tua mancia e dividi il conto con gli amici: risultati istantanei, nessuna pubblicità, nessuna registrazione.",
       "keywords": [
         "calcolatrice mancia",
         "calcolatrice divisione conto",
@@ -3023,10 +3030,10 @@
       ]
     },
     "loan-emi-calculator": {
-      "seoTitle": "Calcolatrice Rata Prestito Online – Strumento Gratuito per Pagamento Mensile",
+      "seoTitle": "Calcolare la rata di un prestito e gli interessi",
       "metaDescription": "Calcola il tuo pagamento mensile del prestito (rata), l'interesse totale e l'importo totale di rimborso istantaneamente. Gratuita, precisa e privata.",
       "h1": "Calcolatrice Rata Prestito",
-      "subheading": "Calcola il tuo pagamento mensile del prestito, l'interesse totale e il rimborso totale — istantaneamente e in privato.",
+      "subheading": "Calcola il tuo pagamento mensile del prestito, l'interesse totale e il rimborso totale: istantaneamente e in privato.",
       "keywords": [
         "calcolatrice rata prestito",
         "calcolatrice pagamento mensile",
@@ -3083,10 +3090,10 @@
       ]
     },
     "compound-interest-calculator": {
-      "seoTitle": "Calcolatrice di Interesse Composto Online – Gratuita e Istantanea",
+      "seoTitle": "Calcolo interesse composto giornaliero, mensile, annuo",
       "metaDescription": "Calcola il valore futuro di un investimento con interesse composto, a qualsiasi frequenza di capitalizzazione, istantaneamente. Gratuita e privata.",
       "h1": "Calcolatrice di Interesse Composto",
-      "subheading": "Calcola il valore futuro del tuo investimento con interesse composto — istantaneamente e in privato.",
+      "subheading": "Calcola il valore futuro del tuo investimento con interesse composto: istantaneamente e in privato.",
       "keywords": [
         "calcolatrice interesse composto",
         "calcolatrice crescita investimento",
@@ -3143,7 +3150,7 @@
       ]
     },
     "sales-tax-calculator": {
-      "seoTitle": "Calcolatore Sales Tax Online – Gratuito e Istantaneo, in Entrambe le Direzioni",
+      "seoTitle": "Scorporare le tasse dal prezzo totale",
       "metaDescription": "Calcola la sales tax partendo dal prezzo o ricavala da un totale, con quantità e sconto prima delle imposte. Gratuito e privato.",
       "h1": "Calcolatore Sales Tax",
       "subheading": "Aggiungi la sales tax a un prezzo o risali da un totale, con quantità e sconto prima delle imposte.",
@@ -3203,10 +3210,10 @@
       ]
     },
     "bmi-calculator": {
-      "seoTitle": "Calcolatrice BMI Online – Gratuita, Metrica e Imperiale",
-      "metaDescription": "Calcola il tuo Indice di Massa Corporea (BMI) usando unità metriche o imperiali, istantaneamente nel tuo browser. Gratuita, privata, con suddivisione per categoria.",
+      "seoTitle": "Calcolare il BMI per adulti in kg e cm",
+      "metaDescription": "Calcola il tuo Indice di Massa Corporea (BMI) usando unità metriche o imperiali, istantaneamente nel tuo browser.",
       "h1": "Calcolatrice BMI",
-      "subheading": "Calcola il tuo Indice di Massa Corporea in unità metriche o imperiali — risultati istantanei con suddivisione per categoria.",
+      "subheading": "Calcola il tuo Indice di Massa Corporea in unità metriche o imperiali: risultati istantanei con suddivisione per categoria.",
       "keywords": [
         "calcolatrice bmi",
         "calcolatrice indice massa corporea",
@@ -3259,10 +3266,10 @@
       ]
     },
     "age-calculator": {
-      "seoTitle": "Calcolatrice dell'Età Online – Gratuita e Precisa, Per Data di Nascita",
-      "metaDescription": "Calcola la tua età esatta in anni, mesi e giorni dalla tua data di nascita, più i giorni fino al tuo prossimo compleanno — istantaneamente e in privato.",
+      "seoTitle": "Calcolare l'età esatta in anni, mesi e giorni",
+      "metaDescription": "Calcola la tua età esatta in anni, mesi e giorni dalla tua data di nascita, più i giorni fino al tuo prossimo compleanno: istantaneamente e in privato.",
       "h1": "Calcolatrice dell'Età",
-      "subheading": "Calcola la tua età esatta in anni, mesi e giorni dalla tua data di nascita — risultati istantanei, senza registrazione.",
+      "subheading": "Calcola la tua età esatta in anni, mesi e giorni dalla tua data di nascita: risultati istantanei, senza registrazione.",
       "keywords": [
         "calcolatrice età",
         "calcolatrice data di nascita",
@@ -3319,10 +3326,10 @@
       ]
     },
     "text-diff-checker": {
-      "seoTitle": "Confronto Testi Online – Confronta Due Testi Gratis",
+      "seoTitle": "Confrontare due testi e vedere le differenze",
       "metaDescription": "Confronta due testi affiancati o in linea con evidenziazione a livello di parola, opzioni per ignorare spazi e maiuscole, esportazione di patch unificata e caricamento di file. Gratis e privato.",
       "h1": "Confronto Testi (Diff Checker)",
-      "subheading": "Confronta due testi affiancati o in linea con evidenziazione delle parole ed esportazione della patch — 100% in locale.",
+      "subheading": "Confronta due testi affiancati o in linea con evidenziazione delle parole ed esportazione della patch.",
       "keywords": [
         "confronto testi",
         "confrontare testi online",
@@ -3369,7 +3376,7 @@
         },
         {
           "question": "Ignora le differenze di spazi?",
-          "answer": "Sì — seleziona Ignora spazi (e Ignora maiuscole) e quelle modifiche non vengono più contate né mostrate."
+          "answer": "Sì. Seleziona Ignora spazi (e Ignora maiuscole) e quelle modifiche non vengono più contate né mostrate."
         },
         {
           "question": "Posso vedere il diff come patch unificata?",
@@ -3386,10 +3393,10 @@
       ]
     },
     "pdf-page-numberer": {
-      "seoTitle": "Aggiungere Numeri di Pagina al PDF Online – Gratis e Privato",
-      "metaDescription": "Aggiungi i numeri di pagina a un PDF scegliendo posizione, formato, numerazione, dimensione del carattere, colore e intervallo di pagine — elaborato al 100% localmente nel tuo browser.",
+      "seoTitle": "Numerare le pagine di un PDF dove vuoi",
+      "metaDescription": "Aggiungi i numeri di pagina a un PDF scegliendo posizione, formato, numerazione, dimensione del carattere, colore e intervallo di pagine: elaborato localmente nel tuo browser.",
       "h1": "Numeratore di Pagine PDF",
-      "subheading": "Aggiungi i numeri di pagina a un PDF — scegli posizione, stile, dimensione, colore e quali pagine numerare.",
+      "subheading": "Aggiungi i numeri di pagina a un PDF: scegli posizione, stile, dimensione, colore e quali pagine numerare.",
       "keywords": [
         "aggiungere numeri di pagina al pdf",
         "numeratore pagine pdf",
@@ -3447,9 +3454,9 @@
       ]
     },
     "pdf-maker": {
-      "seoTitle": "Crea PDF – Modelli, copertina, indice e filigrana, gratis",
-      "metaDescription": "Crea PDF professionali nel browser: parti da un modello di fattura, curriculum, lettera o relazione, oppure converti Word, Excel, CSV, Markdown e HTML. Copertina, indice, intestazioni, piè di pagina, filigrana e font, senza upload.",
-      "h1": "Crea PDF — Modelli, da Word, Excel e Markdown a PDF",
+      "seoTitle": "Creare una fattura o un CV in PDF da un modello",
+      "metaDescription": "Crea PDF professionali nel browser: parti da un modello di fattura, curriculum, lettera o relazione, oppure converti Word, Excel, CSV, Markdown e HTML.",
+      "h1": "Crea PDF: Modelli, da Word, Excel e Markdown a PDF",
       "subheading": "Uno studio PDF a schermo intero: parti da un modello o da un tuo file, dagli uno stile, aggiungi copertina, indice, intestazioni e una filigrana, e guarda ogni pagina in tempo reale.",
       "keywords": [
         "creare pdf",
@@ -3483,7 +3490,7 @@
       "faq": [
         {
           "question": "Il mio PDF sarà identico al file Word o Excel originale?",
-          "answer": "No. Lo strumento riproduce i tuoi contenuti — testo, titoli, elenchi, tabelle e immagini — nello stile che scegli, ma non copia l'impaginazione, i font o le intestazioni esatte dell'originale. Per un risultato identico al pixel, esporta in PDF direttamente da Word o Excel."
+          "answer": "No. Lo strumento riproduce i tuoi contenuti (testo, titoli, elenchi, tabelle e immagini) nello stile che scegli, ma non copia l'impaginazione, i font o le intestazioni esatte dell'originale. Per un risultato identico al pixel, esporta in PDF direttamente da Word o Excel."
         },
         {
           "question": "Qual è la differenza tra Download PDF e Stampa / Salva come PDF?",
@@ -3520,10 +3527,10 @@
       ]
     },
     "spreadsheet-converter": {
-      "seoTitle": "Convertitore di fogli di calcolo – Excel, CSV, JSON, ODS e HTML, gratis",
-      "metaDescription": "Converti tra Excel (.xlsx, .xls), OpenDocument, CSV, TSV, JSON, tabelle HTML e Markdown direttamente nel browser. Scegli i fogli, imposta i delimitatori e unisci i file, senza upload.",
+      "seoTitle": "Convertire Excel in CSV, JSON, HTML o ODS",
+      "metaDescription": "Converti tra Excel (. xlsx, . xls), OpenDocument, CSV, TSV, JSON, tabelle HTML e Markdown direttamente nel browser.",
       "h1": "Convertitore di fogli di calcolo – Excel, CSV, JSON e altro",
-      "subheading": "Converti fogli di calcolo tra Excel, CSV, TSV, JSON, ODS, HTML e Markdown: scegli fogli, delimitatori e intestazioni, tutto elaborato al 100% in locale.",
+      "subheading": "Converti fogli di calcolo tra Excel, CSV, TSV, JSON, ODS, HTML e Markdown: scegli fogli, delimitatori e intestazioni.",
       "keywords": [
         "excel in csv",
         "csv in excel",
@@ -3583,7 +3590,7 @@
       ]
     },
     "word-maker": {
-      "seoTitle": "Creatore di documenti Word con modelli – Da Markdown e testo a DOCX",
+      "seoTitle": "Convertire Markdown o testo in Word (DOCX)",
       "metaDescription": "Crea un documento Word da Markdown, testo semplice o HTML. Scegli stile, formato carta e margini, aggiungi intestazione, piè di pagina e numeri di pagina e guarda l'anteprima in tempo reale. Gratis, senza upload.",
       "h1": "Creatore di documenti Word con modelli",
       "subheading": "Scrivi in Markdown, testo semplice o HTML, scegli uno stile e scarica un vero file .docx, con anteprima in tempo reale, creato nel tuo browser.",
@@ -3645,8 +3652,8 @@
       ]
     },
     "spreadsheet-studio": {
-      "seoTitle": "Editor, pulizia e unione di fogli di calcolo – Excel e CSV online, gratis",
-      "metaDescription": "Apri file Excel, CSV o JSON e modifica celle, ordina, cerca, rimuovi duplicati e righe vuote, riordina le colonne, unisci file e fogli, poi esporta. Gratis, privato, senza upload.",
+      "seoTitle": "Modificare Excel e CSV e togliere righe duplicate",
+      "metaDescription": "Apri file Excel, CSV o JSON e modifica celle, ordina, cerca, rimuovi duplicati e righe vuote, riordina le colonne, unisci file e fogli, poi esporta.",
       "h1": "Editor, pulizia e unione di fogli di calcolo",
       "subheading": "Visualizza, cerca, modifica e pulisci i fogli di calcolo, unisci più file in uno ed esporta in Excel, CSV, JSON e altro, tutto nel tuo browser.",
       "keywords": [
@@ -3707,10 +3714,10 @@
       ]
     },
     "word-converter": {
-      "seoTitle": "Convertitore da Word a HTML, Markdown e testo – DOCX, gratis",
-      "metaDescription": "Converti un documento Word (.docx) in HTML pulito, Markdown o testo semplice direttamente nel browser, con immagini incorporate e anteprima in tempo reale. Gratis e privato, senza upload.",
+      "seoTitle": "Convertire Word DOCX in HTML pulito o Markdown",
+      "metaDescription": "Converti un documento Word (. docx) in HTML pulito, Markdown o testo semplice direttamente nel browser, con immagini incorporate e anteprima in tempo reale.",
       "h1": "Convertitore da Word a HTML, Markdown e testo",
-      "subheading": "Trasforma un documento Word in HTML pulito, Markdown o testo semplice, con anteprima in tempo reale, elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Trasforma un documento Word in HTML pulito, Markdown o testo semplice, con anteprima in tempo reale.",
       "keywords": [
         "word in html",
         "docx in markdown",
@@ -3768,10 +3775,10 @@
       ]
     },
     "watermark-pdf": {
-      "seoTitle": "Aggiungi Filigrana al PDF Online – Testo o Immagine, Gratis e Privato",
-      "metaDescription": "Applica una filigrana di testo o immagine a un PDF: scegli posizione, dimensione, opacità e rotazione, ripetila su tutta la pagina e seleziona le pagine. Anteprima in tempo reale, nessun upload.",
+      "seoTitle": "Mettere una filigrana di testo o logo su un PDF",
+      "metaDescription": "Applica una filigrana di testo o immagine a un PDF: scegli posizione, dimensione, opacità e rotazione, ripetila su tutta la pagina e seleziona le pagine.",
       "h1": "Aggiungi filigrana al PDF",
-      "subheading": "Aggiungi una filigrana di testo o immagine ad alcune o tutte le pagine di un PDF, con anteprima in tempo reale. Tutto viene elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Aggiungi una filigrana di testo o immagine ad alcune o tutte le pagine di un PDF, con anteprima in tempo reale.",
       "keywords": [
         "aggiungere filigrana a pdf",
         "filigrana pdf online",
@@ -3829,10 +3836,10 @@
       ]
     },
     "pdf-to-text": {
-      "seoTitle": "Convertitore da PDF a Testo – Estrai Testo dal PDF, Gratis e Privato",
+      "seoTitle": "Estrarre il testo da un PDF e salvarlo in TXT",
       "metaDescription": "Estrai il testo da un PDF direttamente nel browser: scegli le pagine, mantieni i marcatori di pagina, unisci le righe spezzate in paragrafi, poi copia o scarica come .txt. Nessun upload.",
       "h1": "Convertitore da PDF a testo",
-      "subheading": "Estrai il testo da un PDF pagina per pagina: copialo o scarica un .txt. Tutto viene elaborato al 100% in locale nel tuo browser.",
+      "subheading": "Estrai il testo da un PDF pagina per pagina: copialo o scarica un .txt.",
       "keywords": [
         "pdf in testo",
         "estrarre testo da pdf",
@@ -3890,8 +3897,8 @@
       ]
     },
     "organize-pdf": {
-      "seoTitle": "Organizza pagine PDF – Riordina, ruota, elimina e duplica, gratis",
-      "metaDescription": "Riordina le pagine PDF con il trascinamento: sposta, ruota, elimina, duplica e inserisci pagine bianche, unisci più PDF o correggi una scansione fronte/retro. Gratis, privato, senza upload.",
+      "seoTitle": "Riordinare le pagine di un PDF trascinandole",
+      "metaDescription": "Riordina le pagine PDF con il trascinamento: sposta, ruota, elimina, duplica e inserisci pagine bianche, unisci più PDF o correggi una scansione fronte/retro.",
       "h1": "Organizza pagine PDF",
       "subheading": "Trascina le pagine nell'ordine che vuoi, ruotale, duplicale o eliminale e aggiungi pagine bianche, tutto nel tuo browser.",
       "keywords": [
@@ -3936,7 +3943,7 @@
         },
         {
           "question": "Quali sono le correzioni rapide per i documenti scansionati?",
-          "answer": "Inverti tutto (Reverse all) capovolge l'intero ordine. Dispari, poi pari (Odd, then even) raggruppa le pagine 1, 3, 5… prima delle 2, 4, 6…. Unisci scansione fronte/retro (Interleave duplex scan) fonde due scansioni — tutti i fronti, poi tutti i retri inseriti in ordine inverso — in un unico documento con l'ordine corretto."
+          "answer": "Inverti tutto (Reverse all) capovolge l'intero ordine. Dispari, poi pari (Odd, then even) raggruppa le pagine 1, 3, 5… prima delle 2, 4, 6…. Unisci scansione fronte/retro (Interleave duplex scan) fonde due scansioni (tutti i fronti, poi tutti i retri inseriti in ordine inverso) in un unico documento con l'ordine corretto."
         },
         {
           "question": "C'è un limite di pagine?",
@@ -3953,8 +3960,8 @@
       ]
     },
     "sign-pdf": {
-      "seoTitle": "Firmare PDF Online – Disegna, Scrivi o Firma Digitalmente con Certificato, Gratis",
-      "metaDescription": "Firma un PDF nel browser: disegna, scrivi o carica una firma, oppure aggiungi una vera firma digitale crittografica con un certificato. Gratis e privato: nulla viene caricato.",
+      "seoTitle": "Firmare un PDF a mano o con certificato digitale",
+      "metaDescription": "Firma un PDF nel browser: disegna, scrivi o carica una firma, oppure aggiungi una vera firma digitale crittografica con un certificato.",
       "h1": "Firma PDF Online",
       "subheading": "Disegna, scrivi o carica la tua firma, oppure aggiungi una firma digitale a prova di manomissione con il tuo certificato: tutto sul tuo dispositivo.",
       "keywords": [
@@ -4030,7 +4037,7 @@
       ]
     },
     "crop-pdf": {
-      "seoTitle": "Ritaglia pagine PDF – Taglia i margini a mano o in automatico, gratis",
+      "seoTitle": "Ritagliare i margini di un PDF e togliere il bianco",
       "metaDescription": "Ritaglia le pagine PDF online: trascina i bordi per tagliare i margini, rileva automaticamente lo spazio bianco, applica a tutte le pagine, a quelle pari, dispari o selezionate e scarica. Gratis e privato, senza upload.",
       "h1": "Ritaglia pagine PDF",
       "subheading": "Taglia i margini trascinando i bordi o rileva automaticamente lo spazio bianco: applica il ritaglio a tutte le pagine o solo ad alcune.",
@@ -4092,8 +4099,8 @@
       ]
     },
     "pdf-metadata": {
-      "seoTitle": "Editor metadati PDF – Visualizza, modifica e rimuovi le proprietà, gratis",
-      "metaDescription": "Visualizza e modifica titolo, autore, oggetto, parole chiave e date di un PDF, oppure elimina tutti i metadati prima di condividerlo. Gratis, privato, elaborato nel browser: nulla viene caricato.",
+      "seoTitle": "Rimuovere autore e metadati da un PDF",
+      "metaDescription": "Visualizza e modifica titolo, autore, oggetto, parole chiave e date di un PDF, oppure elimina tutti i metadati prima di condividerlo.",
       "h1": "Editor metadati PDF",
       "subheading": "Scopri titolo, autore e date nascosti nel tuo PDF, modificali o rimuovili tutti prima di condividere il file.",
       "keywords": [
@@ -4155,8 +4162,8 @@
       ]
     },
     "pdf-to-word": {
-      "seoTitle": "Convertitore da PDF a Word – .docx modificabile, gratis e privato",
-      "metaDescription": "Converti un PDF in un documento Word modificabile direttamente nel browser. Titoli, paragrafi ed elenchi vengono ricostruiti, intestazioni e piè di pagina ripetuti vengono rimossi. Conversione di base, senza upload né registrazione.",
+      "seoTitle": "Convertire PDF in Word modificabile senza email",
+      "metaDescription": "Converti un PDF in un documento Word modificabile direttamente nel browser.",
       "h1": "Convertitore da PDF a Word",
       "subheading": "Ricostruisci titoli, paragrafi ed elenchi di un PDF in un .docx modificabile: una conversione di base che funziona interamente nel tuo browser.",
       "keywords": [
@@ -4217,10 +4224,10 @@
       ]
     },
     "powerpoint-maker": {
-      "seoTitle": "Creatore di PowerPoint Gratis con Modelli – Crea PPTX Online",
-      "metaDescription": "Crea una presentazione PowerPoint nel browser: scegli un modello, modifica le diapositive con anteprima in tempo reale, importa Markdown o testo e scarica un vero file .pptx — senza registrazione, senza caricamenti.",
+      "seoTitle": "Creare un PowerPoint da Markdown o da un modello",
+      "metaDescription": "Crea una presentazione PowerPoint nel browser: scegli un modello, modifica le diapositive con anteprima in tempo reale, importa Markdown o testo e scarica un vero file .pptx, senza registrazione, senza caricamenti.",
       "h1": "Creatore di PowerPoint con Modelli",
-      "subheading": "Scegli un modello, modifica le diapositive con anteprima in tempo reale e scarica un vero file .pptx — creato interamente nel tuo browser.",
+      "subheading": "Scegli un modello, modifica le diapositive con anteprima in tempo reale e scarica un vero file .pptx: creato interamente nel tuo browser.",
       "keywords": [
         "creare powerpoint online",
         "creare pptx online gratis",
@@ -4250,7 +4257,7 @@
       "faq": [
         {
           "question": "Quali modelli sono disponibili?",
-          "answer": "Otto modelli già progettati — Classic, Midnight, Sunrise, Forest, Ocean, Slate, Rose e Mono — ciascuno con colori e font propri. Cambiando modello, tutte le diapositive cambiano stile in un attimo."
+          "answer": "Otto modelli già progettati (Classic, Midnight, Sunrise, Forest, Ocean, Slate, Rose e Mono) ciascuno con colori e font propri. Cambiando modello, tutte le diapositive cambiano stile in un attimo."
         },
         {
           "question": "Posso importare Markdown o testo semplice?",
@@ -4279,10 +4286,10 @@
       ]
     },
     "password-generator": {
-      "seoTitle": "Generatore di Password Online – Gratis, Sicuro e Immediato",
+      "seoTitle": "Generare una password sicura o una passphrase",
       "metaDescription": "Genera password casuali robuste o passphrase con la wordlist EFF, con entropia reale e stime dei tempi di violazione, lunghezza fino a 128, esclusione dei caratteri simili e modalità batch. Privato: nulla viene salvato.",
       "h1": "Generatore di Password",
-      "subheading": "Crea password e passphrase robuste con entropia e stime dei tempi di violazione in tempo reale — generate in modo sicuro nel tuo browser e mai salvate.",
+      "subheading": "Crea password e passphrase robuste con entropia e stime dei tempi di violazione in tempo reale: generate in modo sicuro nel tuo browser e mai salvate.",
       "keywords": [
         "generatore di password",
         "generatore di password casuali",
@@ -4349,10 +4356,10 @@
       ]
     },
     "image-cropper": {
-      "seoTitle": "Ritaglia Immagini Online – Gratuito e Privato, Senza Caricamento",
-      "metaDescription": "Ritaglia qualsiasi immagine direttamente nel tuo browser trascinando un riquadro di selezione — gratuito, privato ed elaborato al 100% localmente.",
+      "seoTitle": "Ritagliare un'immagine quadrata o su misura",
+      "metaDescription": "Ritaglia qualsiasi immagine direttamente nel tuo browser trascinando un riquadro di selezione: gratuito, privato ed elaborato localmente.",
       "h1": "Ritaglia Immagini",
-      "subheading": "Ritaglia qualsiasi immagine trascinando un riquadro di selezione, poi scarica il risultato — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Ritaglia qualsiasi immagine trascinando un riquadro di selezione, poi scarica il risultato.",
       "keywords": [
         "ritaglia immagini",
         "ritagliare immagine online",
@@ -4388,7 +4395,7 @@
         },
         {
           "question": "Posso ritagliare in un rapporto d'aspetto specifico come 16:9 o 1:1?",
-          "answer": "Il ritaglio è libero: trascina per selezionare qualsiasi rettangolo, oppure inserisci valori X/Y/larghezza/altezza esatti. Non ci sono rapporti d'aspetto predefiniti fissi né un blocco del rapporto."
+          "answer": "Sì. Scegli Square (1:1) o un'altra delle proporzioni, oppure trascina il riquadro liberamente e inserisci i valori esatti di X, Y, larghezza e altezza."
         },
         {
           "question": "Posso ruotare l'immagine prima di ritagliarla?",
@@ -4405,10 +4412,10 @@
       ]
     },
     "text-case-converter": {
-      "seoTitle": "Convertitore Maiuscole e Minuscole – MAIUSCOLO, minuscolo, Title Case e Altro",
-      "metaDescription": "Converti il testo in MAIUSCOLO, minuscolo, Iniziali Maiuscole, Frase, camelCase, PascalCase, snake_case, CONSTANT_CASE, kebab-case, Train-Case, dot.case, path/case e altro — in tempo reale, compatibile con Unicode, riga per riga. Gratis e privato.",
+      "seoTitle": "Convertire testo in maiuscolo, minuscolo o camelCase",
+      "metaDescription": "Converti il testo in MAIUSCOLO, minuscolo, Iniziali Maiuscole, Frase, camelCase, PascalCase, snake_case, CONSTANT_CASE, kebab-case, Train-Case, dot.",
       "h1": "Convertitore Maiuscole e Minuscole",
-      "subheading": "Converti il testo tra 14 stili di scrittura in tempo reale — compatibile con Unicode, riga per riga e ideale per gli identificatori.",
+      "subheading": "Converti il testo tra 14 stili di scrittura in tempo reale: compatibile con Unicode, riga per riga e ideale per gli identificatori.",
       "keywords": [
         "convertitore maiuscole minuscole",
         "da maiuscolo a minuscolo",
@@ -4425,7 +4432,7 @@
         },
         {
           "name": "Scegli uno stile",
-          "text": "Clicca su un pulsante qualsiasi — MAIUSCOLO, minuscolo, Title Case, camelCase e altri."
+          "text": "Clicca su un pulsante qualsiasi: MAIUSCOLO, minuscolo, Title Case, camelCase e altri."
         },
         {
           "name": "Guarda il risultato",
@@ -4468,8 +4475,8 @@
       ]
     },
     "unit-converter": {
-      "seoTitle": "Convertitore di Unità Online – Lunghezza, Peso e Temperatura",
-      "metaDescription": "Converti tra unità di lunghezza, peso e temperatura istantaneamente — gratuito, preciso ed elaborato al 100% localmente nel tuo browser.",
+      "seoTitle": "Convertire cm in pollici, kg in libbre e °C in °F",
+      "metaDescription": "Converti tra unità di lunghezza, peso e temperatura istantaneamente: gratuito, preciso ed elaborato localmente nel tuo browser.",
       "h1": "Convertitore di Unità",
       "subheading": "Converti tra unità di lunghezza, peso e temperatura istantaneamente e con precisione.",
       "keywords": [
@@ -4529,7 +4536,7 @@
       ]
     },
     "exif-stripper": {
-      "seoTitle": "Rimuovi Metadati EXIF e GPS – Gratis e Privato, Senza Caricamento",
+      "seoTitle": "Togliere posizione GPS e dati EXIF dalle foto",
       "metaDescription": "Rimuovi EXIF, GPS, XMP e altri metadati nascosti dalle foto JPG, PNG e WebP senza ricomprimerle. Gratuito, privato, senza caricamento.",
       "h1": "Rimozione Metadati EXIF e GPS",
       "subheading": "Scopri i metadati nascosti nelle tue foto e rimuovili senza perdita di qualità (JPG, PNG e WebP) prima di condividerle.",
@@ -4587,7 +4594,7 @@
       ]
     },
     "zero-width-remover": {
-      "seoTitle": "Rimuovi Spazi a Larghezza Zero e Caratteri Invisibili – Gratis Online",
+      "seoTitle": "Rimuovere spazi e caratteri invisibili da un testo",
       "metaDescription": "Trova e rimuovi spazi a larghezza zero, marcatori bidi, trattini soft, caratteri tag e altri caratteri Unicode invisibili, vedi esattamente dove si trovano e mantieni intatti emoji e testo persiano. Gratis e privato.",
       "h1": "Pulizia di Spazi a Larghezza Zero e Caratteri Invisibili",
       "subheading": "Trova e rimuovi i caratteri Unicode invisibili, scopri dove si nascondono e mantieni intatti emoji e testo non latino.",
@@ -4648,8 +4655,8 @@
       ]
     },
     "hmac-generator": {
-      "seoTitle": "Generatore HMAC Online – SHA-1/256/384/512, Gratuito e Sicuro",
-      "metaDescription": "Genera un HMAC con SHA-1, SHA-256, SHA-384 o SHA-512 in formato esadecimale, Base64 o Base64URL, usa una chiave esadecimale e verifica una firma ricevuta. Calcolato in locale nel tuo browser.",
+      "seoTitle": "Generare HMAC-SHA256 e verificare una firma",
+      "metaDescription": "Genera un HMAC con SHA-1, SHA-256, SHA-384 o SHA-512 in formato esadecimale, Base64 o Base64URL, usa una chiave esadecimale e verifica una firma ricevuta.",
       "h1": "Generatore HMAC (hash con chiave)",
       "subheading": "Genera un HMAC in esadecimale o Base64 e verifica una firma ricevuta, calcolato in locale nel tuo browser.",
       "keywords": [
@@ -4709,8 +4716,8 @@
       ]
     },
     "json-to-typescript": {
-      "seoTitle": "Convertitore da JSON a TypeScript – Interfacce e Schemi Zod, Gratis",
-      "metaDescription": "Genera interfacce TypeScript, alias di tipo o schemi Zod da JSON in un editor a schermo intero. Rileva campi opzionali e tipi unione tra gli elementi di un array. Gratis e privato.",
+      "seoTitle": "Convertire JSON in interfaccia TypeScript o Zod",
+      "metaDescription": "Genera interfacce TypeScript, alias di tipo o schemi Zod da JSON in un editor a schermo intero.",
       "h1": "Da JSON a TypeScript e Schema Zod",
       "subheading": "Genera interfacce TypeScript, alias di tipo e schemi Zod da JSON, con campi opzionali e unioni rilevati automaticamente.",
       "keywords": [
@@ -4762,7 +4769,7 @@
         },
         {
           "question": "L'output dello schema Zod include validazioni come min/max?",
-          "answer": "No — lo schema riflette solo la forma (tipi, opzionali, nullable, unioni), più una riga di import e un tipo dedotto. Regole come .min() e .email() vanno aggiunte a mano."
+          "answer": "No. Lo schema riflette solo la forma (tipi, opzionali, nullable, unioni), più una riga di import e un tipo dedotto. Regole come .min() e .email() vanno aggiunte a mano."
         },
         {
           "question": "Posso rinominare il tipo radice o aggiungere export e readonly?",
@@ -4808,10 +4815,10 @@
       }
     },
     "json-to-yaml": {
-      "seoTitle": "Convertitore da JSON a YAML Online – Gratis, Immediato, Bidirezionale",
+      "seoTitle": "Convertire JSON in YAML e YAML in JSON",
       "metaDescription": "Converti JSON in YAML e YAML in JSON in un editor a schermo intero. Gestisce ancore, alias, stringhe multilinea, commenti e documenti multipli, con posizione esatta degli errori. Gratis e privato.",
       "h1": "Convertitore JSON ↔ YAML",
-      "subheading": "Converti tra JSON e YAML in un editor a schermo intero — ancore, stringhe multilinea e file multi-documento inclusi.",
+      "subheading": "Converti tra JSON e YAML in un editor a schermo intero: ancore, stringhe multilinea e file multi-documento inclusi.",
       "keywords": [
         "json in yaml",
         "yaml in json",
@@ -4907,10 +4914,10 @@
       }
     },
     "sql-formatter": {
-      "seoTitle": "Formattatore SQL Online – Formatta e Minifica Query SQL, Gratis",
+      "seoTitle": "Formattare SQL per MySQL, PostgreSQL e SQL Server",
       "metaDescription": "Formatta SQL per PostgreSQL, MySQL, SQL Server, BigQuery, Snowflake e altri, con opzioni per maiuscole/minuscole delle parole chiave, rientro e virgola in testa. I commenti vengono mantenuti; minifica in sicurezza. Gratis e privato.",
       "h1": "Formattatore di Query SQL",
-      "subheading": "Formatta SQL per 16 dialetti con opzioni per maiuscole delle parole chiave, rientro e posizione delle virgole — commenti preservati, 100% in locale.",
+      "subheading": "Formatta SQL per 16 dialetti con opzioni per maiuscole delle parole chiave, rientro e posizione delle virgole: commenti preservati.",
       "keywords": [
         "formattatore sql",
         "formattare sql",
@@ -4968,7 +4975,7 @@
       ]
     },
     "json-to-csv": {
-      "seoTitle": "Convertitore da JSON a CSV Online – Gratis, Immediato, Senza Upload",
+      "seoTitle": "Convertire JSON annidato in CSV per Excel",
       "metaDescription": "Converti un array JSON in CSV scegliendo il delimitatore, valori annidati appiattiti o in JSON, array uniti, virgolette su tutto, BOM per Excel e protezione dalle formule, con anteprima in tabella. Gratis e privato.",
       "h1": "Convertitore da JSON a CSV",
       "subheading": "Converti JSON in CSV con opzioni per delimitatore, annidamento, array, Excel e sicurezza delle formule, più anteprima in tabella.",
@@ -5068,10 +5075,10 @@
       }
     },
     "code-minifier": {
-      "seoTitle": "Minificatore HTML e CSS Online – Gratis, Immediato, Senza Upload",
-      "metaDescription": "Minifica HTML, CSS, JavaScript, JSON e SVG nel browser e vedi il risparmio esatto di dimensione più la dimensione gzip. Formatta anche CSS e JSON. Gratis, privato, senza upload.",
+      "seoTitle": "Minificare HTML, CSS e JavaScript e vedere il risparmio",
+      "metaDescription": "Minifica HTML, CSS, JavaScript, JSON e SVG nel browser e vedi il risparmio esatto di dimensione più la dimensione gzip. Formatta anche CSS e JSON.",
       "h1": "Minificatore HTML e CSS",
-      "subheading": "Minifica HTML, CSS, JavaScript, JSON e SVG — con dimensione prima/dopo e stima gzip, 100% in locale.",
+      "subheading": "Minifica HTML, CSS, JavaScript, JSON e SVG: con dimensione prima/dopo e stima gzip.",
       "keywords": [
         "minificare css",
         "minificare html",
@@ -5134,8 +5141,8 @@
       ]
     },
     "html-entity-encoder": {
-      "seoTitle": "Codificatore / Decodificatore di Entità HTML – Gratis, Immediato, Senza Upload",
-      "metaDescription": "Codifica il testo in entità HTML o decodifica le entità — con nome, decimali o esadecimali, minime o per tutti i caratteri — con un riferimento delle entità ricercabile. Gratis, privato, senza trucchi con il DOM.",
+      "seoTitle": "Codificare e decodificare entità HTML",
+      "metaDescription": "Codifica il testo in entità HTML o decodifica le entità (con nome, decimali o esadecimali, minime o per tutti i caratteri) con un riferimento delle entità ricercabile. Gratis, privato, senza trucchi con il DOM.",
       "h1": "Codificatore / Decodificatore di Entità HTML",
       "subheading": "Codifica e decodifica le entità HTML con stili per nome, decimali o esadecimali e un riferimento ricercabile.",
       "keywords": [
@@ -5194,10 +5201,10 @@
       ]
     },
     "title-case-converter": {
-      "seoTitle": "Convertitore Title Case – Stile APA, Chicago, MLA e AP, Gratis",
+      "seoTitle": "Title Case inglese secondo AP, APA, Chicago e MLA",
       "metaDescription": "Converti i titoli in title case con le regole AP, APA, Chicago/MLA o con l'iniziale maiuscola su ogni parola, mantenendo acronimi e marchi come NASA e iPhone, riga per riga. Gratis e privato.",
       "h1": "Title Case e Maiuscole nei Titoli",
-      "subheading": "Metti le maiuscole nei titoli con le regole AP, APA o Chicago / MLA — acronimi e marchi mantenuti, un titolo per riga.",
+      "subheading": "Metti le maiuscole nei titoli con le regole AP, APA o Chicago / MLA: acronimi e marchi mantenuti, un titolo per riga.",
       "keywords": [
         "convertitore title case",
         "maiuscole nei titoli",
@@ -5250,10 +5257,10 @@
       ]
     },
     "url-slug-generator": {
-      "seoTitle": "Generatore di Slug URL Online – SEO-Friendly, Gratis e Immediato",
+      "seoTitle": "Trasformare un titolo in slug URL senza accenti",
       "metaDescription": "Trasforma i titoli in slug URL puliti con traslitterazione di accenti, cirillico, greco e arabo, slug Unicode opzionali, rimozione delle stop word, lunghezza massima e conversione in blocco. Gratis e privato.",
       "h1": "Generatore di Slug URL per la SEO",
-      "subheading": "Trasforma i titoli in slug URL puliti e ottimizzati per la SEO — traslitterazione, stop word, lunghezza massima e conversione in blocco.",
+      "subheading": "Trasforma i titoli in slug URL puliti e ottimizzati per la SEO: traslitterazione, stop word, lunghezza massima e conversione in blocco.",
       "keywords": [
         "generatore di slug",
         "slugify url",
@@ -5315,7 +5322,7 @@
       ]
     },
     "opengraph-generator": {
-      "seoTitle": "Generatore OpenGraph e Meta Tag – Anteprima Live, Gratis",
+      "seoTitle": "Generare tag Open Graph con anteprima Facebook",
       "metaDescription": "Genera meta tag Open Graph e Twitter Card con anteprime in tempo reale per Google, X, Facebook, LinkedIn e Slack, contatori di lunghezza, controlli sulle immagini ed esportazione dei metadata di Next.js. Gratis e privato.",
       "h1": "Generatore OpenGraph e Meta Tag",
       "subheading": "Genera meta tag per la condivisione social con anteprime in tempo reale per Google, X, Facebook, LinkedIn e Slack, più contatori di lunghezza e controlli sulle immagini.",
@@ -5377,10 +5384,10 @@
       ]
     },
     "duplicate-line-remover": {
-      "seoTitle": "Rimuovi Righe Duplicate e Ordina Elenchi – Gratis e Immediato",
-      "metaDescription": "Rimuovi le righe duplicate, mostra solo i duplicati o le righe uniche, conta le occorrenze e ordina in modo naturale, per lunghezza, al contrario o in ordine casuale — con statistiche in tempo reale. Gratis e privato.",
+      "seoTitle": "Rimuovere righe duplicate e ordinare un elenco",
+      "metaDescription": "Rimuovi le righe duplicate, mostra solo i duplicati o le righe uniche, conta le occorrenze e ordina in modo naturale, per lunghezza, al contrario o in ordine casuale: con statistiche in tempo reale. Gratis e privato.",
       "h1": "Rimuovi Righe Duplicate e Ordina Elenchi",
-      "subheading": "Rimuovi le righe duplicate, trova i duplicati, conta le occorrenze e ordina — con statistiche in tempo reale.",
+      "subheading": "Rimuovi le righe duplicate, trova i duplicati, conta le occorrenze e ordina: con statistiche in tempo reale.",
       "keywords": [
         "rimuovere righe duplicate",
         "eliminare duplicati da elenco",
@@ -5438,8 +5445,8 @@
       ]
     },
     "svg-optimizer": {
-      "seoTitle": "Ottimizzatore SVG Online – Gratuito, Istantaneo, Senza Upload",
-      "metaDescription": "Ottimizza e pulisci il markup SVG rimuovendo commenti, metadati e ID inutilizzati, e arrotondando la precisione dei path — elaborato al 100% localmente nel tuo browser.",
+      "seoTitle": "Ridurre il peso di un SVG e pulire il codice",
+      "metaDescription": "Ottimizza e pulisci il markup SVG rimuovendo commenti, metadati e ID inutilizzati, e arrotondando la precisione dei path: elaborato localmente nel tuo browser.",
       "h1": "Ottimizzatore SVG & Pulizia Path",
       "subheading": "Pulisci e riduci il markup SVG rimuovendo commenti, metadati e ID inutilizzati.",
       "keywords": [
@@ -5493,10 +5500,10 @@
       ]
     },
     "screen-recorder": {
-      "seoTitle": "Registratore Schermo Online Gratuito – Senza Installazione, Senza Watermark",
-      "metaDescription": "Registra il tuo schermo, una finestra o una scheda del browser con audio del microfono opzionale, direttamente nel tuo browser — senza installazione, senza watermark, senza limiti di tempo.",
+      "seoTitle": "Registrare lo schermo del PC senza programmi",
+      "metaDescription": "Registra il tuo schermo, una finestra o una scheda del browser con audio del microfono opzionale, direttamente nel tuo browser: senza installazione, senza watermark, senza limiti di tempo.",
       "h1": "Registratore Schermo & Audio nel Browser",
-      "subheading": "Registra il tuo schermo, una finestra o una scheda del browser con audio del microfono opzionale — nessuna installazione richiesta.",
+      "subheading": "Registra il tuo schermo, una finestra o una scheda del browser con audio del microfono opzionale: nessuna installazione richiesta.",
       "keywords": [
         "registratore schermo online",
         "registrare schermo senza installazione",
@@ -5552,8 +5559,8 @@
       ]
     },
     "wcag-contrast-checker": {
-      "seoTitle": "Verificatore di Contrasto Colori WCAG – Gratuito, Preciso, Istantaneo",
-      "metaDescription": "Verifica se i tuoi colori di testo e sfondo soddisfano i requisiti di contrasto per l'accessibilità WCAG AA e AAA — elaborato al 100% localmente nel tuo browser.",
+      "seoTitle": "Verificare il contrasto dei colori WCAG AA e AAA",
+      "metaDescription": "Verifica se i tuoi colori di testo e sfondo soddisfano i requisiti di contrasto per l'accessibilità WCAG AA e AAA: elaborato localmente nel tuo browser.",
       "h1": "Verificatore di Contrasto Colori WCAG",
       "subheading": "Verifica se i tuoi colori di testo e sfondo soddisfano i requisiti di contrasto per l'accessibilità WCAG.",
       "keywords": [
@@ -5607,8 +5614,8 @@
       ]
     },
     "aspect-ratio-calculator": {
-      "seoTitle": "Calcolatrice di Proporzioni Online – Gratuita e Istantanea",
-      "metaDescription": "Calcola una larghezza o altezza scalata che preservi le proporzioni della tua immagine o video, con preset di proporzioni comuni — istantaneamente nel tuo browser.",
+      "seoTitle": "Calcolare le proporzioni 16:9, 4:3 o 9:16",
+      "metaDescription": "Calcola una larghezza o altezza scalata che preservi le proporzioni della tua immagine o video, con preset di proporzioni comuni: istantaneamente nel tuo browser.",
       "h1": "Calcolatrice di Proporzioni & Dimensioni",
       "subheading": "Calcola una larghezza o altezza scalata che preservi le proporzioni originali.",
       "keywords": [
@@ -5623,7 +5630,7 @@
         },
         {
           "name": "Inserisci una dimensione target",
-          "text": "Inserisci una larghezza o un'altezza target — l'altra si aggiorna automaticamente per preservare le proporzioni."
+          "text": "Inserisci una larghezza o un'altezza target: l'altra si aggiorna automaticamente per preservare le proporzioni."
         },
         {
           "name": "Usa un preset se necessario",
@@ -5662,10 +5669,10 @@
       ]
     },
     "screen-studio": {
-      "seoTitle": "Registratore Schermo con Webcam – Gratuito, Senza Watermark",
-      "metaDescription": "Registra il tuo schermo con una webcam in picture-in-picture opzionale e audio del microfono, direttamente nel tuo browser. Visualizzatore audio dal vivo, pausa/riprendi, nessuna installazione.",
+      "seoTitle": "Registrare schermo e webcam insieme",
+      "metaDescription": "Registra il tuo schermo con una webcam in picture-in-picture opzionale e audio del microfono, direttamente nel tuo browser.",
       "h1": "Registratore Schermo & Webcam Studio",
-      "subheading": "Registra il tuo schermo con una sovrapposizione webcam in picture-in-picture e audio del microfono — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Registra il tuo schermo con una sovrapposizione webcam in picture-in-picture e audio del microfono.",
       "keywords": [
         "registratore schermo con webcam",
         "registrazione con sovrapposizione webcam",
@@ -5722,10 +5729,10 @@
       ]
     },
     "screen-to-gif": {
-      "seoTitle": "Registratore Schermo in GIF Animata – Gratuito, Senza Caricamento",
-      "metaDescription": "Registra il tuo schermo ed esportalo direttamente come GIF animata, interamente nel tuo browser. Scegli frame rate e durata — senza installazione, senza watermark.",
+      "seoTitle": "Registrare lo schermo in GIF",
+      "metaDescription": "Registra il tuo schermo ed esportalo direttamente come GIF animata, interamente nel tuo browser.",
       "h1": "Schermo in GIF Animata",
-      "subheading": "Registra il tuo schermo ed esportalo come GIF animata — codificata al 100% localmente nel tuo browser.",
+      "subheading": "Registra il tuo schermo ed esportalo come GIF animata.",
       "keywords": [
         "registratore schermo in gif",
         "registrare schermo come gif",
@@ -5743,7 +5750,7 @@
         },
         {
           "name": "Ferma ed effettua l'encoding",
-          "text": "La registrazione si ferma automaticamente al raggiungimento della durata massima, oppure clicca su Ferma — poi la GIF viene codificata localmente."
+          "text": "La registrazione si ferma automaticamente al raggiungimento della durata massima, oppure clicca su Ferma: poi la GIF viene codificata localmente."
         },
         {
           "name": "Anteprima e download",
@@ -5819,10 +5826,10 @@
       }
     },
     "audio-recorder": {
-      "seoTitle": "Registratore di Voce e Note Audio Online – Gratuito e Privato",
-      "metaDescription": "Registra note vocali e clip audio direttamente nel tuo browser con un misuratore di livello dal vivo. Registra più take, riproducili e scaricali — senza caricamento, senza account.",
+      "seoTitle": "Registrare la voce nel browser e scaricare l'audio",
+      "metaDescription": "Registra note vocali e clip audio direttamente nel tuo browser con un misuratore di livello dal vivo.",
       "h1": "Registratore di Voce & Note Audio",
-      "subheading": "Registra note vocali con un misuratore di livello audio dal vivo — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Registra note vocali con un misuratore di livello audio dal vivo.",
       "keywords": [
         "registratore vocale online",
         "registratore di note audio",
@@ -5879,10 +5886,10 @@
       ]
     },
     "screenshot-beautifier": {
-      "seoTitle": "Screenshot Beautifier & Mockup con Cornice – Strumento Online Gratuito",
-      "metaDescription": "Aggiungi una cornice finestra macOS o Windows, padding, angoli arrotondati, ombra e sfondo a qualsiasi screenshot — istantaneamente nel tuo browser. Esporta in PNG o WebP fino a 4x.",
+      "seoTitle": "Aggiungere una cornice Mac o Windows a uno screenshot",
+      "metaDescription": "Aggiungi una cornice finestra macOS o Windows, padding, angoli arrotondati, ombra e sfondo a qualsiasi screenshot: istantaneamente nel tuo browser.",
       "h1": "Screenshot Beautifier & Mockup con Cornice",
-      "subheading": "Incornicia i tuoi screenshot con barre finestra realistiche, padding e sfondi — renderizzato al 100% localmente nel tuo browser.",
+      "subheading": "Incornicia i tuoi screenshot con barre finestra realistiche, padding e sfondi.",
       "keywords": [
         "screenshot beautifier",
         "generatore di mockup screenshot",
@@ -5939,10 +5946,10 @@
       ]
     },
     "image-annotator": {
-      "seoTitle": "Annotatore di Immagini & Redazione con Pixelatura – Strumento Online Gratuito",
-      "metaDescription": "Annota screenshot con frecce, riquadri, testo e badge numerati, oppure oscura informazioni sensibili con un pennello di pixelatura — interamente nel tuo browser.",
+      "seoTitle": "Oscurare dati e aggiungere frecce a uno screenshot",
+      "metaDescription": "Annota screenshot con frecce, riquadri, testo e badge numerati, oppure oscura informazioni sensibili con un pennello di pixelatura: interamente nel tuo browser.",
       "h1": "Annotatore di Immagini & Redazione con Pixelatura",
-      "subheading": "Contrassegna le immagini con frecce, forme, testo e badge numerati, oppure oscura i dettagli privati con la pixelatura — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Contrassegna le immagini con frecce, forme, testo e badge numerati, oppure oscura i dettagli privati con la pixelatura.",
       "keywords": [
         "strumento di annotazione immagini",
         "annotatore screenshot",
@@ -6000,10 +6007,10 @@
       ]
     },
     "image-filters": {
-      "seoTitle": "Filtri Immagine su Canvas & Color Grading – Strumento Online Gratuito",
-      "metaDescription": "Regola luminosità, contrasto, saturazione, tonalità e altro, oppure applica look preimpostati con un clic come Vivido, B&N e Vintage — istantaneamente nel tuo browser.",
+      "seoTitle": "Regolare luminosità, contrasto e colore di una foto",
+      "metaDescription": "Regola luminosità, contrasto, saturazione, tonalità e altro, oppure applica look preimpostati con un clic come Vivido, B&N e Vintage: istantaneamente nel tuo browser.",
       "h1": "Filtri Immagine su Canvas & Color Grading",
-      "subheading": "Perfeziona luminosità, contrasto, saturazione e colore, oppure applica un look preimpostato — renderizzato al 100% localmente nel tuo browser.",
+      "subheading": "Perfeziona luminosità, contrasto, saturazione e colore, oppure applica un look preimpostato.",
       "keywords": [
         "editor di filtri immagine online",
         "strumento di color grading foto",
@@ -6060,10 +6067,10 @@
       ]
     },
     "watermark-maker": {
-      "seoTitle": "Watermark in Batch per Immagini – Strumento Online Gratuito",
-      "metaDescription": "Aggiungi un watermark testuale o un logo a più immagini contemporaneamente, con posizione, opacità e dimensione personalizzate — elaborato localmente, scarica tutto in un file ZIP.",
+      "seoTitle": "Mettere una filigrana su tante foto insieme",
+      "metaDescription": "Aggiungi un watermark testuale o un logo a più immagini contemporaneamente, con posizione, opacità e dimensione personalizzate: elaborato localmente, scarica tutto in un file ZIP.",
       "h1": "Watermark in Batch per Immagini",
-      "subheading": "Applica un watermark testuale o un logo a molte immagini contemporaneamente — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Applica un watermark testuale o un logo a molte immagini contemporaneamente.",
       "keywords": [
         "watermark in batch per immagini",
         "aggiungere watermark online gratis",
@@ -6120,10 +6127,10 @@
       ]
     },
     "image-collage": {
-      "seoTitle": "Creatore di Collage & Griglia Foto – Strumento Online Gratuito",
-      "metaDescription": "Combina più foto in un collage a griglia con spaziatura, arrotondamento degli angoli e colore di sfondo regolabili — istantaneamente nel tuo browser.",
+      "seoTitle": "Fare un collage di foto a griglia senza app",
+      "metaDescription": "Combina più foto in un collage a griglia con spaziatura, arrotondamento degli angoli e colore di sfondo regolabili: istantaneamente nel tuo browser.",
       "h1": "Creatore di Collage & Griglia Foto",
-      "subheading": "Disponi più foto in un collage a griglia — composto al 100% localmente nel tuo browser.",
+      "subheading": "Disponi più foto in un collage a griglia.",
       "keywords": [
         "creatore di collage foto online",
         "creatore di griglia foto",
@@ -6137,7 +6144,7 @@
         },
         {
           "name": "Scegli un layout a griglia",
-          "text": "Scegli un layout preimpostato — da una semplice griglia 2x2 a disposizioni più grandi con molte foto."
+          "text": "Scegli un layout preimpostato: da una semplice griglia 2x2 a disposizioni più grandi con molte foto."
         },
         {
           "name": "Riordina e personalizza lo stile",
@@ -6180,10 +6187,10 @@
       ]
     },
     "video-trimmer": {
-      "seoTitle": "Taglia Video Online – Gratuito, Senza Watermark",
-      "metaDescription": "Taglia e ritaglia video MP4, WebM o MOV con una timeline visiva e timestamp esatti — interamente nel tuo browser. Senza caricamento, senza watermark.",
+      "seoTitle": "Tagliare video MP4 o MOV senza filigrana",
+      "metaDescription": "Taglia e ritaglia video MP4, WebM o MOV con una timeline visiva e timestamp esatti: interamente nel tuo browser. Senza caricamento, senza watermark.",
       "h1": "Taglia Video",
-      "subheading": "Riduci il tuo video esattamente alla clip di cui hai bisogno — tagliato al 100% localmente nel tuo browser.",
+      "subheading": "Riduci il tuo video esattamente alla clip di cui hai bisogno.",
       "keywords": [
         "taglia video online",
         "tagliare video online gratis",
@@ -6240,10 +6247,10 @@
       ]
     },
     "video-to-gif": {
-      "seoTitle": "Convertitore da Video a GIF – Gratuito, Senza Watermark",
-      "metaDescription": "Converti una clip da qualsiasi video MP4, WebM o MOV in una GIF animata, con frame rate e dimensione regolabili — interamente nel tuo browser.",
+      "seoTitle": "Trasformare un pezzo di video MP4 in GIF",
+      "metaDescription": "Converti una clip da qualsiasi video MP4, WebM o MOV in una GIF animata, con frame rate e dimensione regolabili: interamente nel tuo browser.",
       "h1": "Convertitore da Video a GIF",
-      "subheading": "Trasforma qualsiasi clip video in una GIF animata — codificata al 100% localmente nel tuo browser.",
+      "subheading": "Trasforma qualsiasi clip video in una GIF animata.",
       "keywords": [
         "convertitore da video a gif",
         "convertire mp4 in gif online",
@@ -6337,10 +6344,10 @@
       }
     },
     "video-audio-remover": {
-      "seoTitle": "Silenziatore Video & Estrattore Audio – Strumento Online Gratuito",
-      "metaDescription": "Silenzia la traccia audio di un video, oppure estrai solo l'audio come file separato — interamente nel tuo browser. Senza caricamento, senza watermark.",
+      "seoTitle": "Togliere l'audio da un video o estrarlo",
+      "metaDescription": "Silenzia la traccia audio di un video, oppure estrai solo l'audio come file separato: interamente nel tuo browser. Senza caricamento, senza watermark.",
       "h1": "Silenziatore Video & Estrattore Audio",
-      "subheading": "Rimuovi l'audio di un video oppure estrailo come file a sé stante — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Rimuovi l'audio di un video oppure estrailo come file a sé stante.",
       "keywords": [
         "rimuovere audio da video online",
         "silenziare video online gratis",
@@ -6397,10 +6404,10 @@
       ]
     },
     "video-speed": {
-      "seoTitle": "Controller Velocità Video – Slow Motion e Avanti Veloce, Gratuito",
-      "metaDescription": "Rallenta o accelera qualsiasi video da 0.25x a 4x, visualizza l'anteprima all'istante ed esporta il risultato — interamente nel tuo browser. Senza caricamento, senza watermark.",
+      "seoTitle": "Rallentare o velocizzare un video da 0,25x a 4x",
+      "metaDescription": "Rallenta o accelera qualsiasi video da 0. 25x a 4x, visualizza l'anteprima all'istante ed esporta il risultato: interamente nel tuo browser.",
       "h1": "Controller Velocità Video",
-      "subheading": "Rallenta il tuo video per un effetto drammatico, oppure accelera per risparmiare tempo — renderizzato al 100% localmente nel tuo browser.",
+      "subheading": "Rallenta il tuo video per un effetto drammatico, oppure accelera per risparmiare tempo.",
       "keywords": [
         "cambia velocità video online",
         "video slow motion online gratis",
@@ -6457,8 +6464,8 @@
       ]
     },
     "iptv-player": {
-      "seoTitle": "Player IPTV Gratuito – Guarda la TV in Diretta Online, Senza Installazioni",
-      "metaDescription": "Sfoglia migliaia di canali TV gratuiti in diretta da tutto il mondo e guardali subito nel tuo browser. Cerca per paese, categoria o nome — nessun account, nessuna installazione.",
+      "seoTitle": "Guardare canali IPTV gratis per paese nel browser",
+      "metaDescription": "Sfoglia migliaia di canali TV gratuiti in diretta da tutto il mondo e guardali subito nel tuo browser.",
       "h1": "Player IPTV Gratuito per la TV in Diretta",
       "subheading": "Cerca e guarda migliaia di canali TV gratuiti in diretta da tutto il mondo, in streaming direttamente nel tuo browser.",
       "keywords": [
@@ -6478,7 +6485,7 @@
         },
         {
           "name": "Guarda all'istante",
-          "text": "Lo streaming parte direttamente nel player integrato — nessuna installazione o plugin necessari."
+          "text": "Lo streaming parte direttamente nel player integrato: nessuna installazione o plugin necessari."
         },
         {
           "name": "Salva i preferiti",
@@ -6488,15 +6495,15 @@
       "faq": [
         {
           "question": "Da dove provengono questi canali?",
-          "answer": "L'elenco e i flussi provengono in tempo reale da iptv-org, un ampio catalogo di canali pubblicamente disponibili mantenuto dalla community — questo strumento è solo un player basato su browser che si appoggia a quella fonte, non ospita alcuno stream."
+          "answer": "L'elenco e i flussi provengono in tempo reale da iptv-org, un ampio catalogo di canali pubblicamente disponibili mantenuto dalla community: questo strumento è solo un player basato su browser che si appoggia a quella fonte, non ospita alcuno stream."
         },
         {
           "question": "Perché alcuni canali non si avviano?",
-          "answer": "Si tratta di flussi non ufficiali, forniti dalla community: i singoli link possono andare offline, cambiare indirizzo o essere soggetti a restrizioni geografiche in qualsiasi momento — prova un altro canale se uno non si carica."
+          "answer": "Si tratta di flussi non ufficiali, forniti dalla community: i singoli link possono andare offline, cambiare indirizzo o essere soggetti a restrizioni geografiche in qualsiasi momento, prova un altro canale se uno non si carica."
         },
         {
           "question": "È legale da usare?",
-          "answer": "La disponibilità e la legalità di ogni singolo canale dipendono dalla tua area geografica e dai diritti di distribuzione della relativa emittente — questo strumento si limita a elencare ciò che iptv-org pubblica e non ospita, modifica o garantisce alcuno stream."
+          "answer": "La disponibilità e la legalità di ogni singolo canale dipendono dalla tua area geografica e dai diritti di distribuzione della relativa emittente: questo strumento si limita a elencare ciò che iptv-org pubblica e non ospita, modifica o garantisce alcuno stream."
         },
         {
           "question": "Serve un account o un abbonamento?",
@@ -6504,7 +6511,7 @@
         },
         {
           "question": "I miei preferiti vengono salvati da qualche parte?",
-          "answer": "I preferiti vengono salvati solo nella memoria locale del tuo browser su questo dispositivo — non vengono caricati né sincronizzati con alcun account."
+          "answer": "I preferiti vengono salvati solo nella memoria locale del tuo browser su questo dispositivo: non vengono caricati né sincronizzati con alcun account."
         },
         {
           "question": "Posso guardare da smartphone?",
@@ -6512,15 +6519,15 @@
         },
         {
           "question": "Perché mancano alcuni canali rispetto all'elenco completo di iptv-org?",
-          "answer": "Questo strumento esclude i canali chiusi, segnalati come contenuto per adulti, o il cui flusso richiede intestazioni personalizzate che un browser non può inviare — così ogni canale mostrato qui dovrebbe essere riproducibile direttamente."
+          "answer": "Questo strumento esclude i canali chiusi, segnalati come contenuto per adulti, o il cui flusso richiede intestazioni personalizzate che un browser non può inviare: così ogni canale mostrato qui dovrebbe essere riproducibile direttamente."
         }
       ]
     },
     "mortgage-calculator": {
-      "seoTitle": "Calcolatore Mutuo Online – Gratuito e Stima Rata Mensile Istantanea",
+      "seoTitle": "Calcolare la rata del mutuo con tasse e assicurazione",
       "metaDescription": "Calcola la tua rata mensile stimata del mutuo, incluso capitale, interessi, tasse sulla casa e assicurazione, istantaneamente nel tuo browser.",
       "h1": "Calcolatore Mutuo",
-      "subheading": "Stima la rata mensile del tuo mutuo — capitale, interessi, tasse e assicurazione — risultati istantanei, senza registrazione.",
+      "subheading": "Stima la rata mensile del tuo mutuo (capitale, interessi, tasse e assicurazione) risultati istantanei, senza registrazione.",
       "keywords": [
         "calcolatore mutuo",
         "calcolo rata mutuo mensile",
@@ -6553,7 +6560,7 @@
         },
         {
           "question": "È inclusa la PMI (assicurazione ipotecaria privata)?",
-          "answer": "No, l'assicurazione ipotecaria privata non è inclusa — aggiungila al campo assicurazione se si applica al tuo prestito."
+          "answer": "No, l'assicurazione ipotecaria privata non è inclusa: aggiungila al campo assicurazione se si applica al tuo prestito."
         },
         {
           "question": "È un preventivo esatto di un istituto di credito?",
@@ -6565,20 +6572,20 @@
         },
         {
           "question": "Posso confrontare durate diverse, ad esempio 15 anni contro 30?",
-          "answer": "Sì, regola il cursore della durata del prestito — durate più brevi comportano rate mensili più alte ma un totale interessi pagati significativamente inferiore."
+          "answer": "Sì, regola il cursore della durata del prestito: durate più brevi comportano rate mensili più alte ma un totale interessi pagati significativamente inferiore."
         },
         {
           "question": "Cosa faccio se non conosco ancora le tasse sulla casa o l'assicurazione?",
-          "answer": "Usa una stima ragionevole basata sulla tua zona o chiedi al tuo istituto di credito/agente — puoi modificare entrambi i campi in qualsiasi momento e la rata si ricalcola istantaneamente."
+          "answer": "Usa una stima ragionevole basata sulla tua zona o chiedi al tuo istituto di credito/agente: puoi modificare entrambi i campi in qualsiasi momento e la rata si ricalcola istantaneamente."
         },
         {
           "question": "Questo calcolo tiene conto delle spese condominiali?",
-          "answer": "No, le spese condominiali non sono incluse — aggiungile manualmente alla rata mensile stimata se il tuo immobile ne prevede."
+          "answer": "No, le spese condominiali non sono incluse: aggiungile manualmente alla rata mensile stimata se il tuo immobile ne prevede."
         }
       ]
     },
     "simple-interest-calculator": {
-      "seoTitle": "Calcolatore Interesse Semplice Online – Gratuito e Istantaneo",
+      "seoTitle": "Calcolo interesse semplice con tabella annuale",
       "metaDescription": "Calcola l'interesse semplice, l'importo totale e un piano anno per anno per qualsiasi capitale, tasso e durata. Gratuito e privato.",
       "h1": "Calcolatore Interesse Semplice",
       "subheading": "Calcola l'interesse semplice e visualizzalo anno per anno.",
@@ -6643,8 +6650,8 @@
       ]
     },
     "gpa-calculator": {
-      "seoTitle": "Calcolatore GPA Online – Media dei Voti Gratuita e Istantanea",
-      "metaDescription": "Calcola la tua GPA con voti con più/meno inclusa la D−, ponderazione Honors e AP, scala 4.0 o 4.3, GPA cumulativa e pianificatore di obiettivi. Gratuito e privato.",
+      "seoTitle": "Calcolare il GPA con corsi AP e honors",
+      "metaDescription": "Calcola la tua GPA con voti con più/meno inclusa la D−, ponderazione Honors e AP, scala 4. 0 o 4. 3, GPA cumulativa e pianificatore di obiettivi.",
       "h1": "Calcolatore GPA",
       "subheading": "Calcola la GPA non ponderata e ponderata, uniscila alla tua GPA precedente e scopri cosa ti serve nel prossimo semestre.",
       "keywords": [
@@ -6714,10 +6721,10 @@
       ]
     },
     "currency-converter": {
-      "seoTitle": "Convertitore Valute Online – Gratuito e Stima Tasso di Cambio Istantanea",
+      "seoTitle": "Convertitore di valuta offline con tassi di riferimento",
       "metaDescription": "Converti tra le principali valute mondiali usando tassi di cambio di riferimento fissi, istantaneamente nel tuo browser. Gratuito e privato.",
       "h1": "Convertitore Valute",
-      "subheading": "Converti tra le principali valute mondiali — stime istantanee, senza registrazione, senza tracciamento.",
+      "subheading": "Converti tra le principali valute mondiali: stime istantanee, senza registrazione, senza tracciamento.",
       "keywords": [
         "convertitore valute",
         "calcolatore tasso di cambio",
@@ -6750,7 +6757,7 @@
         },
         {
           "question": "Perché non recupera tassi in tempo reale?",
-          "answer": "Questo sito funziona al 100% localmente nel tuo browser senza richieste di rete, quindi i tassi sono un'istantanea aggiornata periodicamente invece di un feed live."
+          "answer": "Questo sito funziona localmente nel tuo browser senza richieste di rete, quindi i tassi sono un'istantanea aggiornata periodicamente invece di un feed live."
         },
         {
           "question": "Quali valute sono supportate?",
@@ -6758,7 +6765,7 @@
         },
         {
           "question": "Con quale frequenza vengono aggiornati i tassi?",
-          "answer": "I tassi sono un'istantanea fissa inclusa nello strumento, non aggiornata automaticamente — controlla la data mostrata nell'avviso per sapere quando sono stati impostati l'ultima volta."
+          "answer": "I tassi sono un'istantanea fissa inclusa nello strumento, non aggiornata automaticamente: controlla la data mostrata nell'avviso per sapere quando sono stati impostati l'ultima volta."
         },
         {
           "question": "Posso scambiare rapidamente le valute di partenza e destinazione?",
@@ -6766,7 +6773,7 @@
         },
         {
           "question": "È adatto per grandi transazioni finanziarie?",
-          "answer": "No — per qualsiasi cosa oltre una stima approssimativa, controlla i tassi in tempo reale della tua banca o di un fornitore di dati finanziari, poiché i tassi di mercato effettivi fluttuano costantemente."
+          "answer": "No. Per qualsiasi cosa oltre una stima approssimativa, controlla i tassi in tempo reale della tua banca o di un fornitore di dati finanziari, poiché i tassi di mercato effettivi fluttuano costantemente."
         },
         {
           "question": "Perché il tasso effettivo della banca potrebbe differire da questa stima?",
@@ -6775,10 +6782,10 @@
       ]
     },
     "body-fat-calculator": {
-      "seoTitle": "Calcolatore Grasso Corporeo Online – Gratuito e Stima Metodo Navy Istantanea",
+      "seoTitle": "Calcolare la massa grassa con il metodo US Navy",
       "metaDescription": "Stima la tua percentuale di grasso corporeo usando il metodo delle circonferenze della Marina statunitense, istantaneamente nel tuo browser. Gratuito e privato.",
       "h1": "Calcolatore Grasso Corporeo",
-      "subheading": "Stima la tua percentuale di grasso corporeo con semplici misurazioni corporee — risultati istantanei, senza registrazione.",
+      "subheading": "Stima la tua percentuale di grasso corporeo con semplici misurazioni corporee: risultati istantanei, senza registrazione.",
       "keywords": [
         "calcolatore grasso corporeo",
         "calcolatore percentuale grasso corporeo",
@@ -6789,7 +6796,7 @@
       "howTo": [
         {
           "name": "Seleziona il tuo sesso",
-          "text": "Scegli maschio o femmina — la formula differisce leggermente."
+          "text": "Scegli maschio o femmina: la formula differisce leggermente."
         },
         {
           "name": "Inserisci le tue misure",
@@ -6815,7 +6822,7 @@
         },
         {
           "question": "Dove esattamente devo misurare vita e collo?",
-          "answer": "Misura il collo appena sotto la laringe e la vita nel punto più stretto (o all'altezza dell'ombelico se usi il protocollo standard) — misura in modo aderente ma senza comprimere la pelle."
+          "answer": "Misura il collo appena sotto la laringe e la vita nel punto più stretto (o all'altezza dell'ombelico se usi il protocollo standard): misura in modo aderente ma senza comprimere la pelle."
         },
         {
           "question": "Perché la misura dei fianchi serve solo per le donne?",
@@ -6827,15 +6834,15 @@
         },
         {
           "question": "Posso monitorare la mia percentuale di grasso corporeo nel tempo con questo strumento?",
-          "answer": "Sì, misura di nuovo periodicamente e salva ogni risultato — poiché il metodo è lo stesso ogni volta, i cambiamenti relativi nel tempo tendono a essere più significativi di qualsiasi singola lettura assoluta."
+          "answer": "Sì, misura di nuovo periodicamente e salva ogni risultato: poiché il metodo è lo stesso ogni volta, i cambiamenti relativi nel tempo tendono a essere più significativi di qualsiasi singola lettura assoluta."
         }
       ]
     },
     "date-difference-calculator": {
-      "seoTitle": "Calcolatore Differenza Date Online – Gratuito e Giorni tra Date Istantanei",
+      "seoTitle": "Calcolare i giorni tra due date e i giorni lavorativi",
       "metaDescription": "Calcola il numero esatto di giorni, settimane, mesi e giorni lavorativi tra due date, istantaneamente nel tuo browser.",
       "h1": "Calcolatore Differenza tra Date",
-      "subheading": "Calcola il tempo esatto tra due date — giorni, settimane, mesi e giorni lavorativi, istantaneamente.",
+      "subheading": "Calcola il tempo esatto tra due date: giorni, settimane, mesi e giorni lavorativi, istantaneamente.",
       "keywords": [
         "calcolatore differenza date",
         "calcolo giorni tra due date",
@@ -6850,7 +6857,7 @@
         },
         {
           "name": "Inserisci la data di fine",
-          "text": "Scegli la seconda data — l'ordine non conta."
+          "text": "Scegli la seconda data: l'ordine non conta."
         },
         {
           "name": "Visualizza la differenza",
@@ -6864,7 +6871,7 @@
         },
         {
           "question": "L'ordine delle date conta?",
-          "answer": "No, inserisci una data qualsiasi come inizio o fine — il calcolatore mostra sempre la differenza assoluta."
+          "answer": "No, inserisci una data qualsiasi come inizio o fine: il calcolatore mostra sempre la differenza assoluta."
         },
         {
           "question": "Posso calcolare una differenza con una data futura?",
@@ -6872,15 +6879,15 @@
         },
         {
           "question": "Cosa conta come giorno lavorativo?",
-          "answer": "Qualsiasi giorno che non sia sabato o domenica — questo calcolatore non esclude i giorni festivi, poiché variano da paese a paese e da regione a regione."
+          "answer": "Qualsiasi giorno che non sia sabato o domenica: questo calcolatore non esclude i giorni festivi, poiché variano da paese a paese e da regione a regione."
         },
         {
           "question": "Posso calcolare la differenza tra due date in anni diversi?",
-          "answer": "Sì, non c'è limite all'intervallo di date — il calcolatore funziona su qualsiasi intervallo di anni."
+          "answer": "Sì, non c'è limite all'intervallo di date: il calcolatore funziona su qualsiasi intervallo di anni."
         },
         {
           "question": "Perché il totale mesi e (anni × 12 + mesi) a volte sembrano diversi?",
-          "answer": "Dovrebbero sempre coincidere — il totale mesi è calcolato direttamente come anni per 12 più i mesi rimanenti mostrati nel dettaglio."
+          "answer": "Dovrebbero sempre coincidere: il totale mesi è calcolato direttamente come anni per 12 più i mesi rimanenti mostrati nel dettaglio."
         },
         {
           "question": "Questo gestisce i fusi orari?",
@@ -6889,10 +6896,10 @@
       ]
     },
     "investment-return-calculator": {
-      "seoTitle": "Calcolatore Rendimento Investimenti Online – Gratuito e Proiezione Crescita Istantanea",
+      "seoTitle": "Simulare un investimento con versamenti mensili",
       "metaDescription": "Proietta la crescita del tuo investimento con un importo iniziale, contributi mensili e tasso di rendimento atteso, istantaneamente nel tuo browser.",
       "h1": "Calcolatore Rendimento Investimenti",
-      "subheading": "Proietta la crescita del tuo investimento con contributi mensili — risultati istantanei, senza registrazione.",
+      "subheading": "Proietta la crescita del tuo investimento con contributi mensili: risultati istantanei, senza registrazione.",
       "keywords": [
         "calcolatore rendimento investimenti",
         "calcolatore crescita investimenti",
@@ -6925,19 +6932,19 @@
         },
         {
           "question": "È un rendimento garantito?",
-          "answer": "No, questa è una proiezione basata sul tasso di rendimento che inserisci — i rendimenti reali degli investimenti variano e non sono mai garantiti."
+          "answer": "No, questa è una proiezione basata sul tasso di rendimento che inserisci: i rendimenti reali degli investimenti variano e non sono mai garantiti."
         },
         {
           "question": "Posso simulare una somma forfettaria senza contributi?",
           "answer": "Sì, imposta il contributo mensile a 0 € per vedere la pura crescita composta sul tuo investimento iniziale."
         },
         {
-          "question": "Quando vengono aggiunti i contributi mensili — a inizio o fine mese?",
+          "question": "Quando vengono aggiunti i contributi mensili: a inizio o fine mese?",
           "answer": "I contributi vengono aggiunti alla fine di ogni mese, dopo che la crescita di quel mese è stata applicata al saldo esistente."
         },
         {
           "question": "Quale tasso di rendimento dovrei usare per una proiezione realistica?",
-          "answer": "Dipende interamente dal tuo tipo di investimento e dalla tua tolleranza al rischio — lo strumento non presuppone un tasso specifico, quindi usa un tasso coerente con la tua strategia di investimento reale o con parametri storici di cui ti fidi."
+          "answer": "Dipende interamente dal tuo tipo di investimento e dalla tua tolleranza al rischio: lo strumento non presuppone un tasso specifico, quindi usa un tasso coerente con la tua strategia di investimento reale o con parametri storici di cui ti fidi."
         },
         {
           "question": "Posso simulare contributi irregolari?",
@@ -6945,13 +6952,13 @@
         },
         {
           "question": "La proiezione tiene conto delle commissioni o delle tasse sugli investimenti?",
-          "answer": "No, il rendimento proiettato è lordo — commissioni, tasse e altri costi non vengono sottratti dai risultati mostrati."
+          "answer": "No, il rendimento proiettato è lordo: commissioni, tasse e altri costi non vengono sottratti dai risultati mostrati."
         }
       ]
     },
     "paycheck-calculator": {
-      "seoTitle": "Calcolatore Busta Paga Online – Stima Gratuita dello Stipendio Netto USA",
-      "metaDescription": "Stima il tuo stipendio netto negli USA con gli scaglioni federali 2026, Social Security, Medicare, 401(k), benefit e imposte statali. Stima gratuita e privata, senza registrazione.",
+      "seoTitle": "Calcolare lo stipendio netto negli USA nel 2026",
+      "metaDescription": "Stima il tuo stipendio netto negli USA con gli scaglioni federali 2026, Social Security, Medicare, 401(k), benefit e imposte statali.",
       "h1": "Calcolatore Busta Paga",
       "subheading": "Stima la tua retribuzione netta per ogni busta paga usando gli scaglioni federali USA 2026, FICA, 401(k), benefit e un'aliquota statale a tua scelta.",
       "keywords": [
@@ -7012,10 +7019,10 @@
       ]
     },
     "team-generator": {
-      "seoTitle": "Generatore di Squadre – Dividi una Lista in Squadre Casuali",
-      "metaDescription": "Incolla una lista di nomi e dividili in squadre o gruppi casuali ed equilibrati — elaborato al 100% localmente nel tuo browser.",
+      "seoTitle": "Creare squadre casuali da un elenco di nomi",
+      "metaDescription": "Incolla una lista di nomi e dividili in squadre o gruppi casuali ed equilibrati: elaborato localmente nel tuo browser.",
       "h1": "Generatore di Squadre",
-      "subheading": "Dividi una lista di nomi in squadre o gruppi casuali — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Dividi una lista di nomi in squadre o gruppi casuali.",
       "keywords": [
         "generatore di squadre",
         "generatore squadre casuali",
@@ -7050,11 +7057,11 @@
         },
         {
           "question": "Posso dividere in base alla dimensione della squadra invece che al numero di squadre?",
-          "answer": "Sì, passa alla modalità \"Persone per squadra\" e imposta la dimensione del gruppo desiderata — il numero di squadre viene calcolato automaticamente."
+          "answer": "Sì, passa alla modalità \"Persone per squadra\" e imposta la dimensione del gruppo desiderata: il numero di squadre viene calcolato automaticamente."
         },
         {
           "question": "La mia lista viene caricata da qualche parte?",
-          "answer": "No, tutto avviene localmente nel tuo browser — i tuoi nomi non vengono mai inviati da nessuna parte."
+          "answer": "No, tutto avviene localmente nel tuo browser: i tuoi nomi non vengono mai inviati da nessuna parte."
         },
         {
           "question": "Cosa succede se i nomi non si dividono in modo uniforme?",
@@ -7062,7 +7069,7 @@
         },
         {
           "question": "Posso rigenerare se non mi piace la divisione?",
-          "answer": "Sì, clicca di nuovo su Genera squadre per un nuovo mescolamento casuale — non c'è limite a quante volte puoi rigenerare."
+          "answer": "Sì, clicca di nuovo su Genera squadre per un nuovo mescolamento casuale: non c'è limite a quante volte puoi rigenerare."
         },
         {
           "question": "Rimuove i nomi duplicati?",
@@ -7075,8 +7082,8 @@
       ]
     },
     "wheel-spinner": {
-      "seoTitle": "Ruota Casuale – Gira per Scegliere una Risposta",
-      "metaDescription": "Inserisci le tue opzioni e gira una ruota casuale per sceglierne una — ideale per decisioni, giveaway e sorteggi in classe. 100% gratis, senza registrazione.",
+      "seoTitle": "Ruota da girare con nomi o scelte personali",
+      "metaDescription": "Inserisci le tue opzioni e gira una ruota casuale per sceglierne una: ideale per decisioni, giveaway e sorteggi in classe. gratis, senza registrazione.",
       "h1": "Ruota Casuale",
       "subheading": "Inserisci le tue opzioni, gira la ruota e ottieni un vincitore casuale.",
       "keywords": [
@@ -7109,7 +7116,7 @@
       "faq": [
         {
           "question": "Il giro è davvero casuale?",
-          "answer": "Sì, la voce vincente viene scelta con un generatore di numeri casuali prima che l'animazione inizi — l'animazione del giro si ferma sempre su quel risultato pre-selezionato."
+          "answer": "Sì, la voce vincente viene scelta con un generatore di numeri casuali prima che l'animazione inizi: l'animazione del giro si ferma sempre su quel risultato pre-selezionato."
         },
         {
           "question": "Quante voci può contenere la ruota?",
@@ -7121,15 +7128,15 @@
         },
         {
           "question": "Serve un numero minimo di voci per girare?",
-          "answer": "Sì, sono richieste almeno 2 voci — il pulsante di rotazione resta disabilitato finché non ne hai due o più."
+          "answer": "Sì, sono richieste almeno 2 voci: il pulsante di rotazione resta disabilitato finché non ne hai due o più."
         },
         {
           "question": "Posso modificare la lista dopo aver girato?",
-          "answer": "Sì, modifica il campo di testo in qualsiasi momento — la ruota si aggiorna immediatamente per riflettere le tue modifiche al prossimo giro."
+          "answer": "Sì, modifica il campo di testo in qualsiasi momento: la ruota si aggiorna immediatamente per riflettere le tue modifiche al prossimo giro."
         },
         {
           "question": "La ruota ricorda i risultati passati?",
-          "answer": "Solo se clicchi su Salva dopo un giro, il che aggiunge quel risultato alla tua cronologia locale — altrimenti il risultato di ogni giro non viene conservato una volta che giri di nuovo."
+          "answer": "Solo se clicchi su Salva dopo un giro, il che aggiunge quel risultato alla tua cronologia locale: altrimenti il risultato di ogni giro non viene conservato una volta che giri di nuovo."
         },
         {
           "question": "Perché a volte la ruota si ferma vicino al bordo di uno spicchio?",
@@ -7138,10 +7145,10 @@
       ]
     },
     "random-name-picker": {
-      "seoTitle": "Selettore Nomi Casuale – Scegli Uno o Più Nomi Istantaneamente",
-      "metaDescription": "Incolla una lista di nomi ed estrai casualmente uno o più vincitori — perfetto per estrazioni, giveaway e appelli in classe. 100% gratis e privato.",
+      "seoTitle": "Estrarre un nome a caso da un elenco",
+      "metaDescription": "Incolla una lista di nomi ed estrai casualmente uno o più vincitori: perfetto per estrazioni, giveaway e appelli in classe. gratis e privato.",
       "h1": "Selettore Nomi Casuale",
-      "subheading": "Incolla una lista di nomi e scegline uno o più a caso — elaborato al 100% localmente nel tuo browser.",
+      "subheading": "Incolla una lista di nomi e scegline uno o più a caso.",
       "keywords": [
         "selettore nomi casuale",
         "ruota selettore nomi",
@@ -7172,7 +7179,7 @@
       "faq": [
         {
           "question": "Lo stesso nome può essere estratto due volte?",
-          "answer": "No, l'estrazione avviene senza reinserimento — ogni estrazione rimuove quella voce dal sorteggio in corso, quindi un nome non può essere selezionato due volte nella stessa estrazione."
+          "answer": "No, l'estrazione avviene senza reinserimento: ogni estrazione rimuove quella voce dal sorteggio in corso, quindi un nome non può essere selezionato due volte nella stessa estrazione."
         },
         {
           "question": "Cosa fa l'opzione \"rimuovi i nomi estratti dalla lista\"?",
@@ -7180,7 +7187,7 @@
         },
         {
           "question": "Cosa succede se scelgo più nomi di quelli nella mia lista?",
-          "answer": "Al massimo verranno estratti tutti i nomi della tua lista — non puoi selezionare più nomi di quelli inseriti."
+          "answer": "Al massimo verranno estratti tutti i nomi della tua lista: non puoi selezionare più nomi di quelli inseriti."
         },
         {
           "question": "È adatto per l'appello casuale in classe?",
@@ -7192,7 +7199,7 @@
         },
         {
           "question": "I miei nomi vengono memorizzati da qualche parte?",
-          "answer": "No, tutto avviene localmente nella scheda del tuo browser — nulla viene caricato o trasmesso."
+          "answer": "No, tutto avviene localmente nella scheda del tuo browser: nulla viene caricato o trasmesso."
         },
         {
           "question": "Posso salvare più estrazioni nel tempo?",
@@ -7201,10 +7208,10 @@
       ]
     },
     "random-number-generator": {
-      "seoTitle": "Generatore di Numeri Casuali – Intervallo Personalizzato, Risultati Istantanei",
-      "metaDescription": "Genera uno o più numeri casuali in qualsiasi intervallo, con o senza duplicati — gratuito, istantaneo e 100% privato.",
+      "seoTitle": "Generare numeri casuali senza ripetizioni",
+      "metaDescription": "Genera uno o più numeri casuali in qualsiasi intervallo, con o senza duplicati: gratuito, istantaneo e privato.",
       "h1": "Generatore di Numeri Casuali",
-      "subheading": "Genera numeri casuali all'interno di qualsiasi intervallo tu scelga — istantaneamente e in privato.",
+      "subheading": "Genera numeri casuali all'interno di qualsiasi intervallo tu scelga: istantaneamente e in privato.",
       "keywords": [
         "generatore numeri casuali",
         "selettore numeri casuali",
@@ -7242,7 +7249,7 @@
         },
         {
           "question": "È adatto per una vera estrazione di lotteria o sorteggio?",
-          "answer": "È adatto per estrazioni informali e a basso rischio — per sorteggi regolamentati o ufficiali, verifica se la tua giurisdizione richiede una fonte di numeri casuali certificata."
+          "answer": "È adatto per estrazioni informali e a basso rischio: per sorteggi regolamentati o ufficiali, verifica se la tua giurisdizione richiede una fonte di numeri casuali certificata."
         },
         {
           "question": "Quanti numeri posso generare in una volta?",
@@ -7250,7 +7257,7 @@
         },
         {
           "question": "\"Consenti duplicati\" influisce sulle prestazioni?",
-          "answer": "No, entrambe le modalità generano istantaneamente — i duplicati significano solo che ogni numero viene estratto in modo indipendente invece di essere rimosso da un pool che si riduce."
+          "answer": "No, entrambe le modalità generano istantaneamente: i duplicati significano solo che ogni numero viene estratto in modo indipendente invece di essere rimosso da un pool che si riduce."
         },
         {
           "question": "Posso generare numeri negativi?",
@@ -7263,8 +7270,8 @@
       ]
     },
     "yes-no-decision-maker": {
-      "seoTitle": "Sì o No Decisione Casuale – Risposta Istantanea",
-      "metaDescription": "Non riesci a decidere? Ottieni una risposta casuale istantanea sì o no — gratuito, senza registrazione, elaborato interamente nel tuo browser.",
+      "seoTitle": "Sì o no: una risposta a caso per decidere",
+      "metaDescription": "Non riesci a decidere? Ottieni una risposta casuale istantanea sì o no: gratuito, senza registrazione, elaborato interamente nel tuo browser.",
       "h1": "Decisore Sì o No",
       "subheading": "Ottieni una risposta casuale istantanea sì o no per qualsiasi domanda su cui sei bloccato.",
       "keywords": [
@@ -7301,11 +7308,11 @@
         },
         {
           "question": "Devo per forza scrivere una domanda?",
-          "answer": "No, il campo domanda è facoltativo — serve solo per aiutarti a ricordare su cosa stavi decidendo e non influisce sul risultato casuale."
+          "answer": "No, il campo domanda è facoltativo: serve solo per aiutarti a ricordare su cosa stavi decidendo e non influisce sul risultato casuale."
         },
         {
           "question": "Posso ottenere una risposta diversa se non mi piace?",
-          "answer": "Sì, clicca di nuovo sul pulsante per una nuova risposta casuale indipendente — non c'è memoria dei risultati precedenti che influenzi il successivo."
+          "answer": "Sì, clicca di nuovo sul pulsante per una nuova risposta casuale indipendente: non c'è memoria dei risultati precedenti che influenzi il successivo."
         },
         {
           "question": "La mia domanda viene memorizzata o inviata da qualche parte?",
@@ -7313,20 +7320,20 @@
         },
         {
           "question": "Perché c'è un breve ritardo prima che appaia la risposta?",
-          "answer": "Viene riprodotta una breve animazione di circa mezzo secondo prima di rivelare la risposta, puramente per effetto visivo — il risultato stesso è già determinato istantaneamente."
+          "answer": "Viene riprodotta una breve animazione di circa mezzo secondo prima di rivelare la risposta, puramente per effetto visivo: il risultato stesso è già determinato istantaneamente."
         },
         {
           "question": "Posso usarlo per più di due opzioni?",
-          "answer": "No, questo strumento è specificamente binario (sì/no) — usa la Ruota Casuale o il Selettore Nomi Casuale per scegliere tra più di due opzioni."
+          "answer": "No, questo strumento è specificamente binario (sì/no): usa la Ruota Casuale o il Selettore Nomi Casuale per scegliere tra più di due opzioni."
         },
         {
           "question": "Tiene un conteggio delle risposte sì contro no?",
-          "answer": "No, viene mostrata solo la risposta attuale — per un conteggio nel tempo, controlla invece la tua cronologia salvata."
+          "answer": "No, viene mostrata solo la risposta attuale: per un conteggio nel tempo, controlla invece la tua cronologia salvata."
         }
       ]
     },
     "coin-flip": {
-      "seoTitle": "Lancio della Moneta – Testa o Croce Online Gratis",
+      "seoTitle": "Testa o croce con conteggio dei lanci",
       "metaDescription": "Lancia una moneta virtuale online: testa o croce all'istante con un conteggio progressivo. Gratuito, senza registrazione, elaborato interamente nel tuo browser.",
       "h1": "Lancio della Moneta",
       "subheading": "Lancia una moneta virtuale e tieni il conteggio progressivo di testa e croce.",
@@ -7389,8 +7396,8 @@
       ]
     },
     "dice-roller": {
-      "seoTitle": "Lanciadadi – Tira Dadi Virtuali Online (da d4 a d20)",
-      "metaDescription": "Tira uno o più dadi virtuali — d4, d6, d8, d10, d12 o d20 — con totali istantanei. Gratuito, senza registrazione, 100% privato.",
+      "seoTitle": "Lanciare dadi D4, D6, D8, D10, D12 e D20",
+      "metaDescription": "Tira uno o più dadi virtuali (d4, d6, d8, d10, d12 o d20) con totali istantanei. Gratuito, senza registrazione, privato.",
       "h1": "Lanciadadi",
       "subheading": "Tira dadi virtuali di qualsiasi dimensione comune, con totale istantaneo e cronologia dei tiri.",
       "keywords": [
@@ -7423,7 +7430,7 @@
       "faq": [
         {
           "question": "Quali dimensioni di dado sono supportate?",
-          "answer": "d4, d6, d8, d10, d12 e d20 — il set standard usato nella maggior parte dei giochi da tavolo."
+          "answer": "d4, d6, d8, d10, d12 e d20: il set standard usato nella maggior parte dei giochi da tavolo."
         },
         {
           "question": "Quanti dadi posso tirare in una volta?",
@@ -7439,7 +7446,7 @@
         },
         {
           "question": "Posso tirare dadi di dimensioni diverse in un solo tiro?",
-          "answer": "No, tutti i dadi in un singolo tiro usano la stessa dimensione — tira separatamente se devi mescolare dimensioni, come 2d6 più 1d20."
+          "answer": "No, tutti i dadi in un singolo tiro usano la stessa dimensione: tira separatamente se devi mescolare dimensioni, come 2d6 più 1d20."
         },
         {
           "question": "È adatto per giochi di ruolo da tavolo come D&D?",
@@ -7452,8 +7459,8 @@
       ]
     },
     "list-shuffler": {
-      "seoTitle": "Mescolatore di Liste Casuale – Mescola Qualsiasi Lista Online",
-      "metaDescription": "Incolla una lista e mescolala istantaneamente in ordine casuale — gratuito, senza registrazione, elaborato interamente nel tuo browser.",
+      "seoTitle": "Mescolare un elenco in ordine casuale",
+      "metaDescription": "Incolla una lista e mescolala istantaneamente in ordine casuale: gratuito, senza registrazione, elaborato interamente nel tuo browser.",
       "h1": "Mescolatore di Liste Casuale",
       "subheading": "Incolla qualsiasi lista e mescolala in un ordine casuale istantaneamente.",
       "keywords": [
@@ -7489,7 +7496,7 @@
         },
         {
           "question": "Il mescolamento rimuove gli elementi duplicati?",
-          "answer": "No, questo strumento riordina solo la tua lista — non rimuove i duplicati. Usa prima il Rimuovi Righe Duplicate se ti servono entrambe le funzioni."
+          "answer": "No, questo strumento riordina solo la tua lista: non rimuove i duplicati. Usa prima il Rimuovi Righe Duplicate se ti servono entrambe le funzioni."
         },
         {
           "question": "In cosa è diverso dal Generatore di Squadre?",
@@ -7497,7 +7504,7 @@
         },
         {
           "question": "Posso mescolare di nuovo la stessa lista per un ordine diverso?",
-          "answer": "Sì, clicca di nuovo su Mescola — ogni mescolamento è indipendente, quindi in genere otterrai un ordine diverso ogni volta."
+          "answer": "Sì, clicca di nuovo su Mescola: ogni mescolamento è indipendente, quindi in genere otterrai un ordine diverso ogni volta."
         },
         {
           "question": "C'è un limite a quanti elementi posso mescolare?",
@@ -7509,13 +7516,13 @@
         },
         {
           "question": "Posso ripristinare la mia lista originale non mescolata?",
-          "answer": "Se hai salvato prima di mescolare, ripristinare quella voce della cronologia riporta l'input originale — altrimenti, digitala o incollala di nuovo manualmente."
+          "answer": "Se hai salvato prima di mescolare, ripristinare quella voce della cronologia riporta l'input originale: altrimenti, digitala o incollala di nuovo manualmente."
         }
       ]
     },
     "bracket-generator": {
-      "seoTitle": "Generatore di Tabelloni – Creatore di Tabelloni Torneo Casuali",
-      "metaDescription": "Incolla una lista di nomi o squadre e genera un tabellone a eliminazione diretta randomizzato — gratuito, istantaneo, senza registrazione.",
+      "seoTitle": "Creare un tabellone di torneo con sorteggio",
+      "metaDescription": "Incolla una lista di nomi o squadre e genera un tabellone a eliminazione diretta randomizzato: gratuito, istantaneo, senza registrazione.",
       "h1": "Generatore di Tabelloni",
       "subheading": "Trasforma una lista di partecipanti in un tabellone torneo a eliminazione diretta randomizzato.",
       "keywords": [
@@ -7547,7 +7554,7 @@
       "faq": [
         {
           "question": "Come vengono decisi gli accoppiamenti?",
-          "answer": "I partecipanti vengono prima mescolati casualmente, poi accoppiati in sequenza negli incontri — quindi il tabellone è interamente casuale, non basato su alcuna classifica."
+          "answer": "I partecipanti vengono prima mescolati casualmente, poi accoppiati in sequenza negli incontri: quindi il tabellone è interamente casuale, non basato su alcuna classifica."
         },
         {
           "question": "Cosa succede se il numero di partecipanti non è una potenza di due?",
@@ -7555,11 +7562,11 @@
         },
         {
           "question": "Genera anche i turni successivi?",
-          "answer": "No, viene generato solo il primo turno — dovrai registrare i vincitori del primo turno e generare i turni successivi separatamente man mano che il torneo procede."
+          "answer": "No, viene generato solo il primo turno: dovrai registrare i vincitori del primo turno e generare i turni successivi separatamente man mano che il torneo procede."
         },
         {
           "question": "Posso posizionare i partecipanti manualmente invece che a caso?",
-          "answer": "No, questo strumento supporta solo il posizionamento completamente casuale — per un posizionamento manuale, sistema gli accoppiamenti tu stesso dopo la generazione."
+          "answer": "No, questo strumento supporta solo il posizionamento completamente casuale: per un posizionamento manuale, sistema gli accoppiamenti tu stesso dopo la generazione."
         },
         {
           "question": "C'è un diagramma grafico del tabellone?",
@@ -7576,8 +7583,8 @@
       ]
     },
     "raffle-picker": {
-      "seoTitle": "Estrazione Lotteria e Giveaway – Estrai Vincitori Casuali",
-      "metaDescription": "Estrai uno o più vincitori casuali di una lotteria da una lista di partecipazioni, con supporto per partecipazioni ponderate — gratuito, istantaneo, senza registrazione.",
+      "seoTitle": "Estrazione lotteria con più biglietti a persona",
+      "metaDescription": "Estrai uno o più vincitori casuali di una lotteria da una lista di partecipazioni, con supporto per partecipazioni ponderate: gratuito, istantaneo, senza registrazione.",
       "h1": "Estrazione Lotteria e Giveaway",
       "subheading": "Estrai vincitori casuali da una lista di partecipazioni a lotteria o giveaway.",
       "keywords": [
@@ -7592,7 +7599,7 @@
       "howTo": [
         {
           "name": "Aggiungi le tue partecipazioni",
-          "text": "Digita una partecipazione per riga — ripeti un nome per dargli più biglietti."
+          "text": "Digita una partecipazione per riga: ripeti un nome per dargli più biglietti."
         },
         {
           "name": "Imposta il numero di vincitori",
@@ -7610,7 +7617,7 @@
       "faq": [
         {
           "question": "Come do a qualcuno più possibilità di vincere?",
-          "answer": "Elenca il suo nome più volte — ogni riga ripetuta funge da biglietto extra, aumentando proporzionalmente le sue probabilità."
+          "answer": "Elenca il suo nome più volte: ogni riga ripetuta funge da biglietto extra, aumentando proporzionalmente le sue probabilità."
         },
         {
           "question": "La stessa partecipazione può vincere più di una volta nella stessa estrazione?",
@@ -7618,7 +7625,7 @@
         },
         {
           "question": "Se elenco qualcuno 3 volte e vince, vengono rimossi tutti e 3 i suoi biglietti?",
-          "answer": "No, viene rimosso solo il biglietto vincente — gli altri suoi biglietti restano nel pool se estrai altri vincitori nello stesso turno."
+          "answer": "No, viene rimosso solo il biglietto vincente: gli altri suoi biglietti restano nel pool se estrai altri vincitori nello stesso turno."
         },
         {
           "question": "Qual è la differenza tra questo strumento e il Selettore Nomi Casuale?",
@@ -7626,7 +7633,7 @@
         },
         {
           "question": "Quanti vincitori posso estrarre in una volta?",
-          "answer": "Fino al numero totale di partecipazioni elencate — non puoi estrarre più vincitori di quanti siano i biglietti."
+          "answer": "Fino al numero totale di partecipazioni elencate: non puoi estrarre più vincitori di quanti siano i biglietti."
         },
         {
           "question": "La mia lista di partecipazioni è privata?",
@@ -7634,12 +7641,12 @@
         },
         {
           "question": "È adatto per una lotteria legalmente regolamentata?",
-          "answer": "È adatto per giveaway informali e occasionali — verifica le normative locali per qualsiasi cosa che richieda un processo di estrazione certificato o verificato."
+          "answer": "È adatto per giveaway informali e occasionali: verifica le normative locali per qualsiasi cosa che richieda un processo di estrazione certificato o verificato."
         }
       ]
     },
     "pomodoro-timer": {
-      "seoTitle": "Timer Pomodoro Online – Timer Gratis per Concentrazione e Pause con Statistiche",
+      "seoTitle": "Timer Pomodoro 25/5 con suoni e statistiche",
       "metaDescription": "Un timer Pomodoro gratuito per studio e lavoro: cicli di concentrazione e pausa 25/5, pause lunghe, avvio automatico, suoni e notifiche, statistiche giornaliere e modalità focus a schermo intero. Privato, senza registrazione.",
       "h1": "Timer Pomodoro",
       "subheading": "Resta concentrato con sessioni di lavoro a tempo e brevi pause, con modalità focus a schermo intero, statistiche giornaliere e un suono di avviso, tutto nel tuo browser.",
@@ -7703,8 +7710,8 @@
       ]
     },
     "focus-sounds": {
-      "seoTitle": "Suoni per concentrarsi e mixer di rumori – Rumore bianco, marrone e pioggia gratis per studiare",
-      "metaDescription": "Mixa 24 suoni rilassanti — pioggia, tuoni, oceano, uccelli, caffè, treno, fuoco, rumore bianco, rosa e marrone e battiti binaurali — per concentrarti, studiare o dormire. Controlli del tono, timer di spegnimento, mix salvati. Generati nel browser, senza download.",
+      "seoTitle": "Rumore marrone, pioggia e suoni di caffè per studiare",
+      "metaDescription": "Mixa 24 suoni rilassanti (pioggia, tuoni, oceano, uccelli, caffè, treno, fuoco, rumore bianco, rosa e marrone e battiti binaurali) per concentrarti, studiare o dormire. Controlli del tono, timer di spegnimento, mix salvati. Generati nel browser, senza download.",
       "h1": "Suoni per concentrarsi e mixer di rumori",
       "subheading": "Unisci pioggia, tuoni, atmosfera da caffè, rumore marrone, battiti binaurali e altro in un tuo mix di sottofondo per escludere le distrazioni mentre studi, lavori o dormi.",
       "keywords": [
@@ -7767,8 +7774,8 @@
       ]
     },
     "flashcards": {
-      "seoTitle": "Creatore di Flashcard con Ripetizione Spaziata – Carte di Studio Online Gratis",
-      "metaDescription": "Crea mazzi di flashcard, importa carte da testo e studia con un programma a ripetizione spaziata (Leitner). Gira le carte, monitora i progressi, esporta il mazzo. Gratis, privato, funziona offline.",
+      "seoTitle": "Creare flashcard con ripetizione dilazionata",
+      "metaDescription": "Crea mazzi di flashcard, importa carte da testo e studia con un programma a ripetizione spaziata (Leitner).",
       "h1": "Flashcard con Ripetizione Spaziata",
       "subheading": "Crea mazzi, sfoglia le carte e lascia che il programma ti riproponga quelle sbagliate, tutto salvato solo sul tuo dispositivo.",
       "keywords": [
@@ -7831,8 +7838,8 @@
       ]
     },
     "eisenhower-matrix": {
-      "seoTitle": "Matrice di Eisenhower – Matrice delle Priorità e Planner di Attività Online Gratis",
-      "metaDescription": "Ordina le attività nella matrice di Eisenhower: fai subito, pianifica, delega o elimina. Trascina, spunta, copia come testo. Gratis, privato, salvato nel tuo browser.",
+      "seoTitle": "Matrice di Eisenhower da compilare e trascinare",
+      "metaDescription": "Ordina le attività nella matrice di Eisenhower: fai subito, pianifica, delega o elimina. Trascina, spunta, copia come testo.",
       "h1": "Matrice delle Priorità di Eisenhower",
       "subheading": "Decidi cosa fare subito, cosa pianificare, cosa delegare e cosa lasciar perdere: trascina le attività in quattro riquadri.",
       "keywords": [
@@ -7895,8 +7902,8 @@
       ]
     },
     "exam-countdown": {
-      "seoTitle": "Conto alla Rovescia per Esami e Scadenze – Giorni Mancanti Gratis per Studenti",
-      "metaDescription": "Conto alla rovescia per esami, scadenze e viaggi con giorni, ore, minuti e secondi in tempo reale. Aggiungi più eventi, con colori in base all'urgenza. Gratis e privato, salvato nel tuo browser.",
+      "seoTitle": "Conto alla rovescia per più esami",
+      "metaDescription": "Conto alla rovescia per esami, scadenze e viaggi con giorni, ore, minuti e secondi in tempo reale. Aggiungi più eventi, con colori in base all'urgenza.",
       "h1": "Conto alla Rovescia per Esami e Scadenze",
       "subheading": "Scopri esattamente quanto tempo manca al prossimo esame, alla scadenza o al viaggio, con giorni, ore, minuti e secondi in tempo reale.",
       "keywords": [
@@ -7959,8 +7966,8 @@
       ]
     },
     "habit-tracker": {
-      "seoTitle": "Habit Tracker – Tracciatore Gratuito di Abitudini e Serie Giornaliere per Studio e Routine",
-      "metaDescription": "Monitora abitudini quotidiane come studio, lettura o esercizio fisico. Spunta i giorni, guarda serie attuale e migliore, completamento degli ultimi 30 giorni e mappa di calore di 5 settimane. Gratis e privato.",
+      "seoTitle": "Tracciare le abitudini con serie e vista di 5 settimane",
+      "metaDescription": "Monitora abitudini quotidiane come studio, lettura o esercizio fisico.",
       "h1": "Tracciatore di Abitudini e Serie",
       "subheading": "Costruisci una routine un giorno alla volta: spunta le tue abitudini, mantieni viva la serie e guarda i tuoi progressi.",
       "keywords": [
@@ -8023,8 +8030,8 @@
       ]
     },
     "stretch-break": {
-      "seoTitle": "Pausa Stretching alla Scrivania – Esercizi Guidati Gratis per Lavoro e Studio",
-      "metaDescription": "Pause di stretching guidate con timer per ogni movimento: reset alla scrivania, collo e spalle, polsi e mani, riposo degli occhi 20-20-20. Gratis, privato, senza registrazione.",
+      "seoTitle": "Stretching alla scrivania per collo e polsi",
+      "metaDescription": "Pause di stretching guidate con timer per ogni movimento: reset alla scrivania, collo e spalle, polsi e mani, riposo degli occhi 20-20-20.",
       "h1": "Pausa Stretching Guidata",
       "subheading": "Sciogli i muscoli dopo lunghe sessioni con esercizi cronometrati, passo dopo passo, per collo, spalle, polsi e occhi.",
       "keywords": [
@@ -8087,8 +8094,8 @@
       ]
     },
     "breathing-exercise": {
-      "seoTitle": "Timer per Esercizi di Respirazione – Box Breathing e 4-7-8 Gratis per Rilassarsi",
-      "metaDescription": "Un timer di respirazione guidata con cerchio animato: box breathing, 4-7-8, coerente 5-5 ed espirazione lunga. Calmati tra una sessione di studio e l'altra. Gratis e privato.",
+      "seoTitle": "Respirazione quadrata e 4-7-8 con timer",
+      "metaDescription": "Un timer di respirazione guidata con cerchio animato: box breathing, 4-7-8, coerente 5-5 ed espirazione lunga. Calmati tra una sessione di studio e l'altra.",
       "h1": "Esercizio di Respirazione e Timer di Rilassamento",
       "subheading": "Segui il cerchio per inspirare, trattenere ed espirare con un ritmo costante, per calmarti, ritrovare la concentrazione o prepararti al sonno.",
       "keywords": [
@@ -8151,8 +8158,8 @@
       ]
     },
     "memory-match": {
-      "seoTitle": "Gioco Memory – Gioco Online Gratis di Carte da Abbinare per Pause Mentali",
-      "metaDescription": "Gioca gratis a Memory, il gioco delle carte da abbinare, con tre livelli di difficoltà. Gira le carte, trova le coppie, controlla mosse e tempo e batti il tuo record. Ideale per una pausa veloce.",
+      "seoTitle": "Gioco di memoria con le coppie, 3 livelli",
+      "metaDescription": "Gioca gratis a Memory, il gioco delle carte da abbinare, con tre livelli di difficoltà.",
       "h1": "Gioco Memory",
       "subheading": "Gira le carte e trova tutte le coppie uguali con meno mosse possibili: una rapida pausa mentale tra una sessione di studio e l'altra.",
       "keywords": [
@@ -8215,8 +8222,8 @@
       ]
     },
     "reaction-time-test": {
-      "seoTitle": "Test del Tempo di Reazione – Test Online Gratis dei Riflessi in Millisecondi",
-      "metaDescription": "Misura il tuo tempo di reazione in millisecondi. Clicca quando lo schermo diventa verde, gioca cinque round, scopri la tua media e salva il tuo record. Gratis, privato, senza registrazione.",
+      "seoTitle": "Test del tempo di reazione in millisecondi",
+      "metaDescription": "Misura il tuo tempo di reazione in millisecondi. Clicca quando lo schermo diventa verde, gioca cinque round, scopri la tua media e salva il tuo record.",
       "h1": "Test del Tempo di Reazione",
       "subheading": "Clicca appena lo schermo diventa verde. Cinque round ti danno il tuo tempo di reazione medio in millisecondi.",
       "keywords": [
@@ -8279,8 +8286,8 @@
       ]
     },
     "game-2048": {
-      "seoTitle": "Gioco 2048 – Puzzle 2048 Online Gratis con Annulla e Comandi Touch",
-      "metaDescription": "Gioca gratis a 2048 nel browser. Fai scorrere e unisci le tessere per arrivare a 2048 con tastiera, WASD o swipe, con annulla e record salvato. Una pausa rilassante dallo studio.",
+      "seoTitle": "Giocare a 2048 con annulla mossa",
+      "metaDescription": "Gioca gratis a 2048 nel browser. Fai scorrere e unisci le tessere per arrivare a 2048 con tastiera, WASD o swipe, con annulla e record salvato.",
       "h1": "Gioco Puzzle 2048",
       "subheading": "Fai scorrere le tessere, unisci i numeri uguali e prova ad arrivare a 2048: un puzzle classico per una pausa breve e rilassante.",
       "keywords": [
@@ -8343,8 +8350,8 @@
       ]
     },
     "todo-list": {
-      "seoTitle": "Lista di cose da fare online – Elenco attività gratis con priorità e scadenze",
-      "metaDescription": "Una lista di cose da fare online gratuita con priorità, scadenze, filtri e barra di avanzamento. Le attività si salvano automaticamente nel browser: nessun account, nessuna registrazione, privacy garantita.",
+      "seoTitle": "Lista di cose da fare con scadenze, senza account",
+      "metaDescription": "Una lista di cose da fare online gratuita con priorità, scadenze, filtri e barra di avanzamento.",
       "h1": "Lista di cose da fare con priorità",
       "subheading": "Scrivi le tue attività, imposta una priorità e una scadenza, poi spuntale. Tutto si salva automaticamente sul tuo dispositivo.",
       "keywords": [
@@ -8407,8 +8414,8 @@
       ]
     },
     "study-time-tracker": {
-      "seoTitle": "Tracker del tempo di studio – Registro di studio gratis con timer e grafico settimanale",
-      "metaDescription": "Tieni traccia di quanto studi ogni materia con un timer a un clic o con inserimenti manuali. Vedi i totali di oggi, della settimana e complessivi, un grafico a 7 giorni ed esporta in CSV. Privato e salvato in locale.",
+      "seoTitle": "Segnare le ore di studio per materia",
+      "metaDescription": "Tieni traccia di quanto studi ogni materia con un timer a un clic o con inserimenti manuali.",
       "h1": "Tracker del tempo di studio",
       "subheading": "Avvia un timer per una materia, scopri dove vanno le tue ore e ottieni un quadro chiaro della tua settimana.",
       "keywords": [
@@ -8471,8 +8478,8 @@
       ]
     },
     "daily-journal": {
-      "seoTitle": "Diario giornaliero e tracker dell'umore – Diario online privato gratis",
-      "metaDescription": "Un diario giornaliero privato con monitoraggio dell'umore, gratitudine e successi, vista settimanale, ricerca e serie di giorni. Salvato solo nel tuo browser: nessun account, nulla viene caricato. Esporta quando vuoi.",
+      "seoTitle": "Diario personale privato con umore del giorno",
+      "metaDescription": "Un diario giornaliero privato con monitoraggio dell'umore, gratitudine e successi, vista settimanale, ricerca e serie di giorni.",
       "h1": "Diario giornaliero e tracker dell'umore",
       "subheading": "Fai il punto con poche righe al giorno: il tuo umore, per cosa sei grato e cosa è andato bene. Privato e salvato sul tuo dispositivo.",
       "keywords": [
@@ -8535,8 +8542,8 @@
       ]
     },
     "math-speed-trainer": {
-      "seoTitle": "Allenatore di calcolo mentale veloce – Gioco gratis di aritmetica in 60 secondi",
-      "metaDescription": "Esercitati con addizioni, sottrazioni, moltiplicazioni e divisioni contro il tempo. Scegli le operazioni e la difficoltà, controlla punteggio e precisione e batti il tuo record. Gratis, salvato in locale.",
+      "seoTitle": "Allenare il calcolo mentale in 60 secondi",
+      "metaDescription": "Esercitati con addizioni, sottrazioni, moltiplicazioni e divisioni contro il tempo.",
       "h1": "Allenatore di calcolo mentale veloce",
       "subheading": "Rispondi a più calcoli che puoi in 60 secondi. Scegli le operazioni e il livello, e prova a battere il tuo record.",
       "keywords": [
@@ -8599,8 +8606,8 @@
       ]
     },
     "typing-speed-test": {
-      "seoTitle": "Test di velocità di scrittura – Test WPM e precisione gratis con cronologia",
-      "metaDescription": "Misura la tua velocità di scrittura in parole al minuto con test da 30, 60 o 120 secondi. Vedi WPM e precisione in tempo reale e tieni traccia degli ultimi risultati. Gratis, privato, salvato nel tuo browser.",
+      "seoTitle": "Test di battitura in parole al minuto (30, 60, 120 s)",
+      "metaDescription": "Misura la tua velocità di scrittura in parole al minuto con test da 30, 60 o 120 secondi.",
       "h1": "Test di velocità di scrittura",
       "subheading": "Scrivi il brano il più velocemente e accuratamente possibile e scopri le tue parole al minuto e la tua precisione.",
       "keywords": [
@@ -8663,7 +8670,7 @@
       ]
     },
     "snake-game": {
-      "seoTitle": "Gioco Snake – Snake classico gratis online con comandi touch",
+      "seoTitle": "Giocare a Snake classico con tastiera o dito",
       "metaDescription": "Gioca gratis al classico Snake nel browser. Frecce, WASD o swipe, tre velocità, record salvato e schermo intero. Una pausa rilassante dallo studio.",
       "h1": "Gioco Snake",
       "subheading": "Guida il serpente a mangiare il cibo senza sbattere contro i muri o contro te stesso. Un classico, per una pausa veloce.",
@@ -8727,7 +8734,7 @@
       ]
     },
     "minesweeper": {
-      "seoTitle": "Campo minato – Gioco gratis online con comandi touch",
+      "seoTitle": "Campo minato con primo clic sicuro",
       "metaDescription": "Gioca gratis al classico Campo minato nel browser. Tre livelli, primo tocco sicuro, modalità bandierine per telefono, timer e record salvati. Senza download.",
       "h1": "Campo minato",
       "subheading": "Libera il campo senza colpire una mina. Usa i numeri per capire dove si nascondono le mine.",
@@ -8791,8 +8798,8 @@
       ]
     },
     "tic-tac-toe": {
-      "seoTitle": "Tris – Gioca gratis online contro il computer o un amico",
-      "metaDescription": "Gioca gratis a Tris nel browser. Sfida il computer Facile, Medio o Impossibile, oppure gioca in 2 sullo stesso dispositivo. Punteggi salvati, ottimo su telefono.",
+      "seoTitle": "Giocare a tris contro il computer o un amico",
+      "metaDescription": "Gioca gratis a Tris nel browser. Sfida il computer Facile, Medio o Impossibile, oppure gioca in 2 sullo stesso dispositivo.",
       "h1": "Tris",
       "subheading": "Tre in fila vince. Gioca contro il computer a tre livelli di difficoltà o passa il dispositivo a un amico.",
       "keywords": [
@@ -8855,8 +8862,8 @@
       ]
     },
     "connect-four": {
-      "seoTitle": "Forza 4 – Gioco gratis online contro il computer o in 2",
-      "metaDescription": "Gioca gratis a Forza 4 nel browser. Batti il computer Facile, Medio o Difficile, o gioca in 2 sullo stesso dispositivo. Annulla, punteggi salvati e comandi touch.",
+      "seoTitle": "Forza 4 contro il computer, 3 livelli",
+      "metaDescription": "Gioca gratis a Forza 4 nel browser. Batti il computer Facile, Medio o Difficile, o gioca in 2 sullo stesso dispositivo.",
       "h1": "Forza 4",
       "subheading": "Lascia cadere i dischi nella griglia e allinea quattro dischi prima del tuo avversario.",
       "keywords": [
@@ -8919,7 +8926,7 @@
       ]
     },
     "sliding-puzzle": {
-      "seoTitle": "Gioco del 15 – Puzzle scorrevole gratis online (3x3, 4x4, 5x5)",
+      "seoTitle": "Gioco del 15: puzzle scorrevole 3x3, 4x4 e 5x5",
       "metaDescription": "Gioca gratis al classico puzzle con tessere scorrevoli. Scegli 3x3, 4x4 o 5x5, tocca le tessere o usa le frecce e batti i tuoi record di mosse e tempo.",
       "h1": "Puzzle scorrevole",
       "subheading": "Fai scorrere le tessere numerate in ordine, da 1 all'ultimo numero, con lo spazio vuoto nell'angolo in basso a destra.",
@@ -8983,8 +8990,8 @@
       ]
     },
     "block-stacker": {
-      "seoTitle": "Block Stacker – Gioco gratis di blocchi che cadono con comandi touch",
-      "metaDescription": "Gioca gratis a Block Stacker nel browser. Impila i blocchi, completa le righe, tieni i pezzi e sali di livello. Tastiera e pulsanti touch, record salvato, schermo intero.",
+      "seoTitle": "Gioco di blocchi che cadono con riserva e livelli",
+      "metaDescription": "Gioca gratis a Block Stacker nel browser. Impila i blocchi, completa le righe, tieni i pezzi e sali di livello.",
       "h1": "Block Stacker",
       "subheading": "Ruota e posiziona i blocchi che cadono per completare le righe prima che la pila arrivi in cima. Una pausa puzzle classica.",
       "keywords": [
@@ -9047,7 +9054,7 @@
       ]
     },
     "sudoku": {
-      "seoTitle": "Sudoku – Gioco gratis online con note, suggerimenti e record",
+      "seoTitle": "Sudoku con note e suggerimenti: facile, medio, difficile",
       "metaDescription": "Gioca gratis a Sudoku nel browser. Schemi Facile, Medio e Difficile con soluzione unica, note a matita, suggerimenti, annulla, timer e salvataggio automatico.",
       "h1": "Sudoku",
       "subheading": "Riempi la griglia in modo che ogni riga, colonna e riquadro 3x3 contenga le cifre da 1 a 9. Ogni schema ha una sola soluzione.",
@@ -9111,8 +9118,8 @@
       ]
     },
     "schulte-table": {
-      "seoTitle": "Tabella di Schulte – Gioco gratuito per allenare attenzione e visione periferica",
-      "metaDescription": "Allena attenzione e velocità con la tabella di Schulte: trova i numeri da 1 a 25 in ordine il più in fretta possibile. Quattro dimensioni di griglia, timer e migliori tempi salvati. Gratis e privato.",
+      "seoTitle": "Tabella di Schulte 5x5 con cronometro",
+      "metaDescription": "Allena attenzione e velocità con la tabella di Schulte: trova i numeri da 1 a 25 in ordine il più in fretta possibile.",
       "h1": "Tabella di Schulte",
       "subheading": "Trova i numeri in ordine il più velocemente possibile tenendo lo sguardo al centro: un metodo classico per allenare la concentrazione e la visione periferica.",
       "keywords": [
@@ -9175,8 +9182,8 @@
       ]
     },
     "stroop-test": {
-      "seoTitle": "Test di Stroop – Gioco online gratuito su colori e parole per concentrazione e autocontrollo",
-      "metaDescription": "Fai il test di Stroop: una parola appare in un colore e devi toccare il colore dell'inchiostro, non ciò che dice la parola. Round da 30 secondi, punteggio e precisione, record salvato. Gratis e privato.",
+      "seoTitle": "Test di Stroop con colori e parole in 30 secondi",
+      "metaDescription": "Fai il test di Stroop: una parola appare in un colore e devi toccare il colore dell'inchiostro, non ciò che dice la parola.",
       "h1": "Test di Stroop",
       "subheading": "Indica il colore dell'inchiostro, non la parola: un test rapido di concentrazione, attenzione e autocontrollo.",
       "keywords": [
@@ -9239,7 +9246,7 @@
       ]
     },
     "n-back-game": {
-      "seoTitle": "Gioco N-Back – Allenamento gratuito della memoria di lavoro (1-back, 2-back, 3-back)",
+      "seoTitle": "Test N-back: 1-back, 2-back e 3-back",
       "metaDescription": "Allena la memoria di lavoro con il compito n-back: un quadrato si illumina su una griglia 3×3 e premi Corrisponde quando si trova nella stessa posizione di n passi prima. Tre livelli, punteggi salvati. Gratis.",
       "h1": "Gioco N-Back per la memoria di lavoro",
       "subheading": "Osserva i quadrati che si illuminano e premi Corrisponde quando uno si trova nella stessa posizione di n passi fa: un noto esercizio per la memoria di lavoro.",
@@ -9303,8 +9310,8 @@
       ]
     },
     "simon-game": {
-      "seoTitle": "Gioco Simon – Gioco di memoria online gratuito con suoni",
-      "metaDescription": "Gioca online al gioco di memoria Simon: osserva la sequenza di colori e suoni, poi ripetila. La sequenza si allunga a ogni turno. Record salvato, funziona su smartphone. Gratis.",
+      "seoTitle": "Gioco Simon con colori e suoni",
+      "metaDescription": "Gioca online al gioco di memoria Simon: osserva la sequenza di colori e suoni, poi ripetila. La sequenza si allunga a ogni turno.",
       "h1": "Gioco di memoria Simon",
       "subheading": "Osserva la sequenza di luci e suoni, poi ripetila: a ogni turno si aggiunge un passo.",
       "keywords": [
@@ -9367,8 +9374,8 @@
       ]
     },
     "number-memory-game": {
-      "seoTitle": "Test di memoria dei numeri – Gioco online gratuito sulla memoria di cifre",
-      "metaDescription": "Metti alla prova la tua memoria dei numeri: un numero compare sullo schermo e devi riscriverlo. A ogni livello si aggiunge una cifra. Gratis, privato, con livello migliore salvato.",
+      "seoTitle": "Test di memoria dei numeri: quante cifre ricordi?",
+      "metaDescription": "Metti alla prova la tua memoria dei numeri: un numero compare sullo schermo e devi riscriverlo. A ogni livello si aggiunge una cifra.",
       "h1": "Test di memoria dei numeri",
       "subheading": "Un numero compare sullo schermo: ricordalo e riscrivilo. A ogni livello si aggiunge una cifra.",
       "keywords": [
@@ -9431,8 +9438,8 @@
       ]
     },
     "aim-trainer": {
-      "seoTitle": "Aim Trainer – Test online gratuito di precisione e velocità del clic",
-      "metaDescription": "Clicca i bersagli il più velocemente e precisamente possibile per 30 secondi. Vedi colpi, errori, precisione e tempo per bersaglio, e salva il tuo record. Aim trainer gratuito per mouse e touch.",
+      "seoTitle": "Allenare la mira con il mouse e misurare la precisione",
+      "metaDescription": "Clicca i bersagli il più velocemente e precisamente possibile per 30 secondi. Vedi colpi, errori, precisione e tempo per bersaglio, e salva il tuo record.",
       "h1": "Aim Trainer",
       "subheading": "Colpisci più bersagli che puoi in 30 secondi: allena la precisione del mouse, la velocità e la coordinazione occhio-mano.",
       "keywords": [
@@ -9495,8 +9502,8 @@
       ]
     },
     "scientific-calculator": {
-      "seoTitle": "Calcolatrice scientifica online gratis – Trigonometria, logaritmi, potenze e tastiera su schermo",
-      "metaDescription": "Calcolatrice scientifica online gratuita con sin, cos, tan, log, ln, potenze, radici, fattoriale, memoria, cronologia e gradi o radianti. Tasti grandi e digitazione da tastiera. Privata.",
+      "seoTitle": "Calcolatrice scientifica con seno, log e cronologia",
+      "metaDescription": "Calcolatrice scientifica online gratuita con sin, cos, tan, log, ln, potenze, radici, fattoriale, memoria, cronologia e gradi o radianti.",
       "h1": "Calcolatrice scientifica",
       "subheading": "Trigonometria, logaritmi, potenze, radici e molto altro, con tastiera completa su schermo, anteprima del risultato in tempo reale e cronologia salvata.",
       "keywords": [
@@ -9559,8 +9566,8 @@
       ]
     },
     "graphing-calculator": {
-      "seoTitle": "Calcolatrice grafica online – Grafico di funzioni gratis con tastiera",
-      "metaDescription": "Disegna fino a tre funzioni insieme. Trascina per spostarti, scorri per ingrandire, leggi i valori e usa gradi o radianti. Calcolatrice grafica online gratuita con tastiera su schermo.",
+      "seoTitle": "Disegnare tre funzioni nello stesso grafico",
+      "metaDescription": "Disegna fino a tre funzioni insieme. Trascina per spostarti, scorri per ingrandire, leggi i valori e usa gradi o radianti.",
       "h1": "Calcolatrice grafica",
       "subheading": "Scrivi una funzione di x e vedi subito il suo grafico: disegnane fino a tre, ingrandisci, trascina e leggi i valori esatti.",
       "keywords": [
@@ -9623,7 +9630,7 @@
       ]
     },
     "fraction-calculator": {
-      "seoTitle": "Calcolatrice di frazioni – Somma, sottrai, moltiplica e dividi frazioni con i passaggi",
+      "seoTitle": "Calcolare frazioni e numeri misti con passaggi",
       "metaDescription": "Calcolatrice di frazioni gratuita per frazioni e numeri misti. Somma, sottrai, moltiplica e dividi, e ottieni la frazione ridotta ai minimi termini, il numero misto, il decimale e i passaggi. Tastierino su schermo.",
       "h1": "Calcolatrice di frazioni",
       "subheading": "Somma, sottrai, moltiplica e dividi frazioni e numeri misti, con il risultato ridotto ai minimi termini e lo svolgimento passo passo.",
@@ -9687,8 +9694,8 @@
       ]
     },
     "matrix-calculator": {
-      "seoTitle": "Calcolatrice di matrici – Somma, prodotto, determinante e matrice inversa online",
-      "metaDescription": "Calcolatrice di matrici gratuita fino a 4×4: somma, differenza, prodotto, trasposta, determinante, inversa, traccia e moltiplicazione per uno scalare. Tastierino numerico su schermo.",
+      "seoTitle": "Calcolare inversa e determinante di una matrice 4x4",
+      "metaDescription": "Calcolatrice di matrici gratuita fino a 4×4: somma, differenza, prodotto, trasposta, determinante, inversa, traccia e moltiplicazione per uno scalare.",
       "h1": "Calcolatrice di matrici",
       "subheading": "Inserisci due matrici e calcola somma, prodotto, trasposta, determinante o inversa, con un tastierino numerico su schermo.",
       "keywords": [
@@ -9751,8 +9758,8 @@
       ]
     },
     "quadratic-equation-solver": {
-      "seoTitle": "Risolutore di equazioni di secondo grado – Radici, discriminante e vertice con i passaggi",
-      "metaDescription": "Risolvi ax² + bx + c = 0 con soluzioni reali o complesse. Vedi discriminante, vertice, asse di simmetria, forma fattorizzata e passaggi. Gratis, con tastierino su schermo.",
+      "seoTitle": "Risolvere equazioni di secondo grado con passaggi",
+      "metaDescription": "Risolvi ax² + bx + c = 0 con soluzioni reali o complesse. Vedi discriminante, vertice, asse di simmetria, forma fattorizzata e passaggi.",
       "h1": "Risolutore di equazioni di secondo grado",
       "subheading": "Inserisci a, b e c per ottenere entrambe le soluzioni, il discriminante, il vertice e lo svolgimento, anche con radici complesse.",
       "keywords": [
@@ -9815,7 +9822,7 @@
       ]
     },
     "programmer-calculator": {
-      "seoTitle": "Calcolatrice per programmatori – Esadecimale, binario, ottale e operazioni bit a bit online",
+      "seoTitle": "Calcolatrice esadecimale, binaria e bit a bit",
       "metaDescription": "Calcolatrice per programmatori gratuita: converti tra esadecimale, decimale, ottale e binario, usa AND, OR, XOR, NOT, shift e aritmetica con parole da 8 a 64 bit e inverti i singoli bit.",
       "h1": "Calcolatrice per programmatori",
       "subheading": "Lavora in esadecimale, decimale, ottale o binario, con operatori bit a bit, parole fino a 64 bit e bit da invertire con un tocco.",
@@ -9879,7 +9886,7 @@
       ]
     },
     "statistics-calculator": {
-      "seoTitle": "Calcolatrice statistica – Media, mediana, moda e deviazione standard online",
+      "seoTitle": "Calcolare media, mediana, moda e deviazione standard",
       "metaDescription": "Incolla i numeri e ottieni media, mediana, moda, intervallo, quartili, varianza, deviazione standard (campionaria o della popolazione), valori anomali e un istogramma. Gratis, con tastierino su schermo.",
       "h1": "Calcolatrice statistica",
       "subheading": "Inserisci un elenco di numeri e ottieni media, mediana, moda, dispersione, quartili e un grafico della distribuzione in un unico posto.",
@@ -9943,8 +9950,8 @@
       ]
     },
     "gcd-lcm-calculator": {
-      "seoTitle": "Calcolatrice MCD e mcm – Massimo comun divisore, minimo comune multiplo e fattori primi",
-      "metaDescription": "Trova MCD e mcm di due o più numeri, con i passaggi dell'algoritmo di Euclide, la scomposizione in fattori primi, i divisori e la verifica dei numeri primi. Gratis, con tastierino su schermo.",
+      "seoTitle": "Calcolare MCD e mcm con i passaggi",
+      "metaDescription": "Trova MCD e mcm di due o più numeri, con i passaggi dell'algoritmo di Euclide, la scomposizione in fattori primi, i divisori e la verifica dei numeri primi.",
       "h1": "Calcolatrice MCD, mcm e fattori primi",
       "subheading": "Trova il massimo comun divisore e il minimo comune multiplo dei tuoi numeri e vedi i fattori primi e i divisori di ciascuno.",
       "keywords": [
@@ -10015,7 +10022,7 @@
     "hint": "per cercare",
     "close": "Chiudi"
   },
-  "privacyBadgeExtended": "Elaborato al 100% localmente nel tuo browser tramite WebAssembly (nessun caricamento)",
+  "privacyBadgeExtended": "Funziona nel browser, non viene caricato nulla",
   "reminders": {
     "heading": "Promemoria",
     "subheading": "Cose che ti aspettano oggi",
@@ -10124,7 +10131,7 @@
     "shareNothing": "Non è stato condiviso nulla. Torna indietro e riprova.",
     "settingsTitle": "App",
     "settingsInstall": "Installa l'app",
-    "settingsInstalled": "Installata — stai usando l'app",
+    "settingsInstalled": "Installata: stai usando l'app",
     "settingsInstallIos": "Su iPhone o iPad: tocca Condividi, poi “Aggiungi a Home”.",
     "settingsInstallHint": "Apri questo sito in Chrome o Safari per installarlo come app.",
     "settingsOffline": "Funziona offline: gli strumenti che hai aperto vengono salvati su questo dispositivo.",

@@ -32,7 +32,7 @@ export function generateToolJsonLd(
     buildWebApplicationSchema(tool, content, locale),
     buildHowToSchema(tool, content, locale),
     buildFaqSchema(content, locale),
-    buildBreadcrumbSchema(tool, locale, categoryLabel, homeLabel),
+    buildBreadcrumbSchema(tool, locale, categoryLabel, homeLabel, content.h1),
   ];
 }
 

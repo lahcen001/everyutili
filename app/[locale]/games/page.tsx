@@ -10,6 +10,7 @@ import { buildLanguageAlternates } from "@/lib/alternates";
 import { getGameTools } from "@/lib/games";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildCollectionSchema } from "@/lib/schema";
+import { toolLabel } from "@/lib/toolLabel";
 import { getLocalizedTool } from "@/lib/tool-content";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://everyutili.com";
@@ -47,7 +48,7 @@ export default async function GamesPage({ params }: { params: Promise<{ locale: 
     slug: tool.slug,
     category: tool.category,
     name: tool.name,
-    shortName: tool.shortName,
+    shortName: toolLabel(tool, locale, contents[i].h1),
     subheading: contents[i].subheading,
     keywords: contents[i].keywords,
     group: tool.group,
@@ -59,7 +60,7 @@ export default async function GamesPage({ params }: { params: Promise<{ locale: 
     t("title"),
     t("metaDescription"),
     tCrumbs("home"),
-    configs.map((tool) => ({ name: tool.name, path: `/tools/${tool.category}/${tool.slug}` }))
+    configs.map((tool, i) => ({ name: contents[i].h1, path: `/tools/${tool.category}/${tool.slug}` }))
   );
 
   return (

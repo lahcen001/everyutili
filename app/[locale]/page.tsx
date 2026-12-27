@@ -7,6 +7,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { CATEGORIES, TOOLS } from "@/config/tools";
 import { routing } from "@/i18n/routing";
+import { toolLabel } from "@/lib/toolLabel";
 import { getLocalizedTool } from "@/lib/tool-content";
 import { buildLanguageAlternates } from "@/lib/alternates";
 import { Link } from "@/i18n/routing";
@@ -71,7 +72,7 @@ export default async function Home({ params }: HomeProps) {
           const bentoTool: BentoTool = {
             slug: tool.slug,
             category: tool.category,
-            shortName: tool.shortName,
+            shortName: toolLabel(tool, locale, content.h1),
             subheading: content.subheading,
           };
           return bentoTool;

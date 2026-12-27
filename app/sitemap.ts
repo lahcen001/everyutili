@@ -24,7 +24,7 @@ function languageAlternates(pathForLocale: (locale: string) => string) {
  * Date of the last content change. A fixed date (instead of "now") keeps the sitemap stable between
  * builds, so search engines only see a change when we bump this on a real update.
  */
-const LAST_CONTENT_UPDATE = new Date("2026-10-08");
+const LAST_CONTENT_UPDATE = new Date("2026-12-27");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = LAST_CONTENT_UPDATE;

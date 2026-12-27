@@ -1,7 +1,8 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getMessages, getTranslations } from "next-intl/server";
 
 import { Link } from "@/i18n/routing";
 import { CATEGORIES, TOOLS } from "@/config/tools";
+import { toolLabel } from "@/lib/toolLabel";
 
 /** Keep the footer compact: a handful of the most-used tools per category, not all of them. */
 const MAX_TOOLS_PER_COLUMN = 5;
@@ -11,6 +12,8 @@ export async function SiteFooter() {
   const tNav = await getTranslations("nav");
   const tSite = await getTranslations("site");
   const tUi = await getTranslations("ui");
+  const locale = await getLocale();
+  const { tools: copy } = (await getMessages()) as unknown as { tools: Record<string, { h1: string } | undefined> };
 
   return (
     <footer className="site-footer border-t border-border bg-muted/30">
@@ -31,7 +34,7 @@ export async function SiteFooter() {
                       href={`/tools/${tool.category}/${tool.slug}`}
                       className="transition-colors hover:text-foreground"
                     >
-                      {tool.shortName}
+                      {toolLabel(tool, locale, copy[tool.slug]?.h1)}
                     </Link>
                   </li>
                 ))}

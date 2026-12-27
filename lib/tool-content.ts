@@ -22,21 +22,16 @@ export interface LocalizedToolContent {
 
 /**
  * Builds the GEO "Quick Answer" block text: a factual definition of what the
- * tool does (h1 + subheading, which already describe input/output and the
- * "processed 100% locally" privacy model) followed by the first How-To
- * step's action, so it reads as a complete 2-sentence answer an LLM can
- * lift verbatim rather than re-deriving from prose. Deliberately composed
+ * tool does (the subheading) followed by the first How-To step. No connecting
+ * words are added here: they would be English on every translated page. Deliberately composed
  * from existing, human-authored translated fields rather than a separate
  * stored string, so it can never drift out of sync with the tool's actual
  * description and doesn't require 36 x 12 new translation entries.
  */
-function buildQuickAnswer(h1: string, subheading: string, firstStep?: HowToStep): string {
+function buildQuickAnswer(subheading: string, firstStep?: HowToStep): string {
   const stepText = firstStep?.text;
-  const howToSentence =
-    typeof stepText === "string" && stepText.length > 0
-      ? ` To start, ${stepText.charAt(0).toLowerCase()}${stepText.slice(1)}`
-      : "";
-  return `${h1} lets you: ${subheading}${howToSentence}`;
+  const end = /[.!?。।؟！？]$/.test(subheading) ? "" : /[\u3040-\u30ff\u4e00-\u9fff]$/.test(subheading) ? "。" : ".";
+  return `${subheading}${end}${stepText ? ` ${stepText}` : ""}`;
 }
 
 /**
@@ -73,7 +68,7 @@ export async function getLocalizedTool(
     metaDescription: t("metaDescription"),
     h1,
     subheading,
-    quickAnswer: buildQuickAnswer(h1, subheading, howTo?.[0]),
+    quickAnswer: buildQuickAnswer(subheading, howTo?.[0]),
     keywords: t.raw("keywords") as string[],
     howTo,
     faq: t.raw("faq") as FaqItem[],
